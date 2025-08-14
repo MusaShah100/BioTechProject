@@ -1,0 +1,2334 @@
+drugbank_id,name,molecular_weight,logp,protein_id,gene_symbol,disease_name,association_score,is_effective
+DB00115,Cyanocobalamin,1355.3652,-3.2,P42898,MTHFR,Migraine Disorders,0.8,1
+DB00115,Cyanocobalamin,1355.3652,-3.2,P42898,MTHFR,Migraine with Aura,0.75,1
+DB00116,Tetrahydrofolic acid,445.4292,-3.4,P42898,MTHFR,Migraine Disorders,0.8,1
+DB00116,Tetrahydrofolic acid,445.4292,-3.4,P42898,MTHFR,Migraine with Aura,0.75,1
+DB00125,Arginine,174.201,-3.2,P29474,NOS3,Migraine Disorders,0.75,1
+DB00126,Ascorbic acid,176.1241,-1.9,P09172,DBH,Migraine with Aura,0.65,1
+DB00128,Aspartic acid,133.1027,-3.5,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00132,alpha-Linolenic acid,278.4296,6.06,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB00142,Glutamic acid,147.1293,-3.2,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00153,Ergocalciferol,396.6484,7.05,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00155,Citrulline,175.1857,-3.9,P29474,NOS3,Migraine Disorders,0.75,1
+DB00157,NADH,665.441,-6.0,P51648,ALDH3A2,Cerebral Palsy,0.4,1
+DB00157,NADH,665.441,-6.0,P03886,ND1,Migraine Disorders,0.55,1
+DB00157,NADH,665.441,-6.0,P30519,HMOX2,Migraine with Aura,0.5,1
+DB00159,Icosapent,302.451,6.23,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB00168,Aspartame,294.3031,-2.2,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB00170,Menadione,172.18,1.89,P04070,PROC,Cerebral Palsy,0.55,1
+DB00176,Fluvoxamine,318.34,2.8,P31645,HTT,Cerebral Palsy,0.4,1
+DB00182,Amphetamine,135.2062,1.8,P14416,DRD2,Migraine with Aura,0.65,1
+DB00182,Amphetamine,135.2062,1.8,P31645,HTT,Cerebral Palsy,0.4,1
+DB00191,Phentermine,149.2328,2.08,P31645,HTT,Cerebral Palsy,0.4,1
+DB00192,Indecainide,308.4174,3.26,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00193,Tramadol,263.381,2.45,P31645,HTT,Cerebral Palsy,0.4,1
+DB00193,Tramadol,263.381,2.45,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00193,Tramadol,263.381,2.45,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB00215,Citalopram,324.3919,3.76,P31645,HTT,Cerebral Palsy,0.4,1
+DB00216,Eletriptan,382.519,3.77,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00228,Enflurane,184.492,2.8,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00228,Enflurane,184.492,2.8,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00228,Enflurane,184.492,2.8,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00228,Enflurane,184.492,2.8,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00228,Enflurane,184.492,2.8,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00228,Enflurane,184.492,2.8,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00228,Enflurane,184.492,2.8,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00243,Ranolazine,427.5365,2.83,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00243,Ranolazine,427.5365,2.83,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00243,Ranolazine,427.5365,2.83,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00245,Benzatropine,307.4293,4.19,P31645,HTT,Cerebral Palsy,0.4,1
+DB00246,Ziprasidone,412.936,4.3,P14416,DRD2,Migraine with Aura,0.65,1
+DB00246,Ziprasidone,412.936,4.3,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00247,Methysergide,353.458,1.82,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00247,Methysergide,353.458,1.82,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00248,Cabergoline,451.6043,2.58,P14416,DRD2,Migraine with Aura,0.65,1
+DB00248,Cabergoline,451.6043,2.58,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00252,Phenytoin,252.268,2.15,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00252,Phenytoin,252.268,2.15,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00252,Phenytoin,252.268,2.15,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00252,Phenytoin,252.268,2.15,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00252,Phenytoin,252.268,2.15,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00252,Phenytoin,252.268,2.15,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00252,Phenytoin,252.268,2.15,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00252,Phenytoin,252.268,2.15,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00255,Diethylstilbestrol,268.356,5.19,P03372,ESR1,Migraine Disorders,0.9,1
+DB00268,Ropinirole,260.3746,3.06,P14416,DRD2,Migraine with Aura,0.65,1
+DB00269,Chlorotrianisene,380.864,5.43,P03372,ESR1,Migraine Disorders,0.9,1
+DB00270,Isradipine,371.3871,2.0,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00273,Topiramate,339.362,0.13,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00273,Topiramate,339.362,0.13,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00273,Topiramate,339.362,0.13,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00280,Disopyramide,339.4745,3.47,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00281,Lidocaine,234.3373,2.84,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00281,Lidocaine,234.3373,2.84,P00533,EGFR,Cerebral Palsy,0.4,1
+DB00285,Venlafaxine,277.4018,2.74,P31645,HTT,Cerebral Palsy,0.4,1
+DB00289,Atomoxetine,255.3547,3.81,P31645,HTT,Cerebral Palsy,0.4,1
+DB00289,Atomoxetine,255.3547,3.81,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00298,Dapiprazole,325.4512,2.42,P14416,DRD2,Migraine with Aura,0.65,1
+DB00304,Desogestrel,310.473,4.42,P03372,ESR1,Migraine Disorders,0.9,1
+DB00308,Ibutilide,384.576,2.54,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00312,Pentobarbital,226.2722,1.89,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00313,Valproic acid,144.2114,2.8,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00313,Valproic acid,144.2114,2.8,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00315,Zolmitriptan,287.3568,2.04,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00315,Zolmitriptan,287.3568,2.04,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00316,Acetaminophen,151.1626,0.91,P31645,HTT,Cerebral Palsy,0.4,1
+DB00316,Acetaminophen,151.1626,0.91,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB00317,Gefitinib,446.902,3.75,P00533,EGFR,Cerebral Palsy,0.4,1
+DB00320,Dihydroergotamine,583.6774,2.71,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00320,Dihydroergotamine,583.6774,2.71,P14416,DRD2,Migraine with Aura,0.65,1
+DB00320,Dihydroergotamine,583.6774,2.71,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00321,Amitriptyline,277.4033,4.81,P31645,HTT,Cerebral Palsy,0.4,1
+DB00321,Amitriptyline,277.4033,4.81,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00333,Methadone,309.4452,5.01,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00334,Olanzapine,312.432,3.39,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00334,Olanzapine,312.432,3.39,P14416,DRD2,Migraine with Aura,0.65,1
+DB00334,Olanzapine,312.432,3.39,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00343,Diltiazem,414.518,2.73,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00344,Protriptyline,263.3767,4.5,P31645,HTT,Cerebral Palsy,0.4,1
+DB00360,Sapropterin,241.2471,-2.3,P29474,NOS3,Migraine Disorders,0.75,1
+DB00367,Levonorgestrel,312.4458,3.66,P03372,ESR1,Migraine Disorders,0.9,1
+DB00370,Mirtazapine,265.3529,3.21,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00372,Thiethylperazine,399.616,4.66,P14416,DRD2,Migraine with Aura,0.65,1
+DB00379,Mexiletine,179.2588,2.46,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00381,Amlodipine,408.876,1.64,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00388,Phenylephrine,167.205,-0.07,P14416,DRD2,Migraine with Aura,0.65,1
+DB00390,Digoxin,780.9385,2.37,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB00390,Digoxin,780.9385,2.37,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB00391,Sulpiride,341.426,0.22,P14416,DRD2,Migraine with Aura,0.65,1
+DB00393,Nimodipine,418.4403,2.54,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00396,Progesterone,314.4617,4.15,P03372,ESR1,Migraine Disorders,0.9,1
+DB00398,Sorafenib,464.825,4.34,P00533,EGFR,Cerebral Palsy,0.4,1
+DB00398,Sorafenib,464.825,4.34,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB00401,Nisoldipine,388.4144,3.06,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00408,Loxapine,327.808,3.46,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00408,Loxapine,327.808,3.46,P14416,DRD2,Migraine with Aura,0.65,1
+DB00408,Loxapine,327.808,3.46,P31645,HTT,Cerebral Palsy,0.4,1
+DB00409,Remoxipride,371.269,2.34,P14416,DRD2,Migraine with Aura,0.65,1
+DB00409,Remoxipride,371.269,2.34,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00413,Pramipexole,211.327,1.76,P14416,DRD2,Migraine with Aura,0.65,1
+DB00418,Secobarbital,238.2829,2.03,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00420,Promazine,284.419,3.93,P14416,DRD2,Migraine with Aura,0.65,1
+DB00420,Promazine,284.419,3.93,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00421,Spironolactone,416.573,3.64,P03372,ESR1,Migraine Disorders,0.9,1
+DB00421,Spironolactone,416.573,3.64,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00421,Spironolactone,416.573,3.64,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00421,Spironolactone,416.573,3.64,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00421,Spironolactone,416.573,3.64,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00421,Spironolactone,416.573,3.64,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00421,Spironolactone,416.573,3.64,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00431,Lindane,290.83,4.35,P03372,ESR1,Migraine Disorders,0.9,1
+DB00433,Prochlorperazine,373.943,4.38,P14416,DRD2,Migraine with Aura,0.65,1
+DB00434,Cyproheptadine,287.3981,4.38,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00435,Nitric Oxide,30.0061,-0.35,P29474,NOS3,Migraine Disorders,0.75,1
+DB00450,Droperidol,379.4274,3.01,P14416,DRD2,Migraine with Aura,0.65,1
+DB00454,Meperidine,247.3327,2.46,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00454,Meperidine,247.3327,2.46,P31645,HTT,Cerebral Palsy,0.4,1
+DB00458,Imipramine,280.4073,4.28,P31645,HTT,Cerebral Palsy,0.4,1
+DB00458,Imipramine,280.4073,4.28,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00458,Imipramine,280.4073,4.28,P14416,DRD2,Migraine with Aura,0.65,1
+DB00464,Sodium tetradecyl sulfate,316.43,5.04,P04070,PROC,Cerebral Palsy,0.55,1
+DB00472,Fluoxetine,309.3261,4.17,P31645,HTT,Cerebral Palsy,0.4,1
+DB00473,Hexylcaine,261.3593,3.83,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00476,Duloxetine,297.415,4.2,P31645,HTT,Cerebral Palsy,0.4,1
+DB00477,Chlorpromazine,318.864,4.54,P14416,DRD2,Migraine with Aura,0.65,1
+DB00477,Chlorpromazine,318.864,4.54,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00477,Chlorpromazine,318.864,4.54,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00480,Lenalidomide,259.2606,-0.71,P01375,TNF,Migraine Disorders,0.9,1
+DB00480,Lenalidomide,259.2606,-0.71,P01375,TNF,Common Migraine,0.7,1
+DB00481,Raloxifene,473.583,5.46,P03372,ESR1,Migraine Disorders,0.9,1
+DB00490,Buspirone,385.5031,1.78,P14416,DRD2,Migraine with Aura,0.65,1
+DB00502,Haloperidol,375.864,3.66,P14416,DRD2,Migraine with Aura,0.65,1
+DB00502,Haloperidol,375.864,3.66,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00502,Haloperidol,375.864,3.66,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00508,Triflupromazine,352.417,4.81,P14416,DRD2,Migraine with Aura,0.65,1
+DB00514,Dextromethorphan,271.404,3.49,P31645,HTT,Cerebral Palsy,0.4,1
+DB00518,Albendazole,265.331,3.2,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB00527,Cinchocaine,343.4632,3.7,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00530,Erlotinib,393.4357,3.2,P00533,EGFR,Cerebral Palsy,0.4,1
+DB00532,Mephenytoin,218.2518,1.67,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00539,Toremifene,405.96,6.27,P03372,ESR1,Migraine Disorders,0.9,1
+DB00540,Nortriptyline,263.3767,4.43,P31645,HTT,Cerebral Palsy,0.4,1
+DB00540,Nortriptyline,263.3767,4.43,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00540,Nortriptyline,263.3767,4.43,P14416,DRD2,Migraine with Aura,0.65,1
+DB00543,Amoxapine,313.781,3.08,P31645,HTT,Cerebral Palsy,0.4,1
+DB00543,Amoxapine,313.781,3.08,P14416,DRD2,Migraine with Aura,0.65,1
+DB00543,Amoxapine,313.781,3.08,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00555,Lamotrigine,256.091,1.93,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00555,Lamotrigine,256.091,1.93,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00555,Lamotrigine,256.091,1.93,P14416,DRD2,Migraine with Aura,0.65,1
+DB00555,Lamotrigine,256.091,1.93,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00559,Bosentan,551.614,4.94,P25101,EDNRA,Migraine Disorders,0.75,1
+DB00568,Cinnarizine,368.524,5.88,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00568,Cinnarizine,368.524,5.88,P14416,DRD2,Migraine with Aura,0.65,1
+DB00570,Vinblastine,810.9741,4.18,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB00574,Fenfluramine,231.2573,3.47,P31645,HTT,Cerebral Palsy,0.4,1
+DB00574,Fenfluramine,231.2573,3.47,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00579,Mazindol,284.74,3.44,P31645,HTT,Cerebral Palsy,0.4,1
+DB00589,Lisuride,338.4466,2.17,P14416,DRD2,Migraine with Aura,0.65,1
+DB00589,Lisuride,338.4466,2.17,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00603,Medroxyprogesterone acetate,386.5244,4.13,P03372,ESR1,Migraine Disorders,0.9,1
+DB00604,Cisapride,465.945,2.49,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00608,Chloroquine,319.872,3.93,P01375,TNF,Migraine Disorders,0.9,1
+DB00608,Chloroquine,319.872,3.93,P01375,TNF,Common Migraine,0.7,1
+DB00610,Metaraminol,167.205,-0.045,P14416,DRD2,Migraine with Aura,0.65,1
+DB00619,Imatinib,493.6027,4.38,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB00622,Nicardipine,479.525,3.56,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00622,Nicardipine,479.525,3.56,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00622,Nicardipine,479.525,3.56,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00622,Nicardipine,479.525,3.56,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00622,Nicardipine,479.525,3.56,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00622,Nicardipine,479.525,3.56,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00622,Nicardipine,479.525,3.56,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00623,Fluphenazine,437.522,3.97,P14416,DRD2,Migraine with Aura,0.65,1
+DB00623,Fluphenazine,437.522,3.97,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00624,Testosterone,288.4244,3.37,P03372,ESR1,Migraine Disorders,0.9,1
+DB00643,Mebendazole,295.2927,3.26,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB00645,Dyclonine,289.4125,3.68,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00647,Dextropropoxyphene,339.4712,4.9,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00648,Mitotane,320.041,6.11,P03372,ESR1,Migraine Disorders,0.9,1
+DB00653,Magnesium sulfate,120.368,-0.84,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00653,Magnesium sulfate,120.368,-0.84,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00653,Magnesium sulfate,120.368,-0.84,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00653,Magnesium sulfate,120.368,-0.84,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00653,Magnesium sulfate,120.368,-0.84,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00653,Magnesium sulfate,120.368,-0.84,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00655,Estrone,270.3661,4.31,P03372,ESR1,Migraine Disorders,0.9,1
+DB00656,Trazodone,371.864,3.13,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00656,Trazodone,371.864,3.13,P31645,HTT,Cerebral Palsy,0.4,1
+DB00659,Acamprosate,181.21,-2.8,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00661,Verapamil,454.6016,5.04,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00661,Verapamil,454.6016,5.04,P31645,HTT,Cerebral Palsy,0.4,1
+DB00661,Verapamil,454.6016,5.04,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00661,Verapamil,454.6016,5.04,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00662,Trimethobenzamide,388.4574,2.16,P14416,DRD2,Migraine with Aura,0.65,1
+DB00668,Epinephrine,183.2044,-0.43,P01375,TNF,Migraine Disorders,0.9,1
+DB00668,Epinephrine,183.2044,-0.43,P01375,TNF,Common Migraine,0.7,1
+DB00669,Sumatriptan,295.4,0.74,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00675,Tamoxifen,371.5146,6.35,P03372,ESR1,Migraine Disorders,0.9,1
+DB00679,Thioridazine,370.575,5.47,P14416,DRD2,Migraine with Aura,0.65,1
+DB00679,Thioridazine,370.575,5.47,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00680,Moricizine,427.517,3.07,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00692,Phentolamine,281.3523,2.52,P14416,DRD2,Migraine with Aura,0.65,1
+DB00696,Ergotamine,581.6615,2.6,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00696,Ergotamine,581.6615,2.6,P14416,DRD2,Migraine with Aura,0.65,1
+DB00696,Ergotamine,581.6615,2.6,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00714,Apomorphine,267.3224,2.88,P14416,DRD2,Migraine with Aura,0.65,1
+DB00714,Apomorphine,267.3224,2.88,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00715,Paroxetine,329.3654,3.15,P31645,HTT,Cerebral Palsy,0.4,1
+DB00715,Paroxetine,329.3654,3.15,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00715,Paroxetine,329.3654,3.15,P14416,DRD2,Migraine with Aura,0.65,1
+DB00715,Paroxetine,329.3654,3.15,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00715,Paroxetine,329.3654,3.15,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00726,Trimipramine,294.4338,4.76,P31645,HTT,Cerebral Palsy,0.4,1
+DB00726,Trimipramine,294.4338,4.76,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00726,Trimipramine,294.4338,4.76,P14416,DRD2,Migraine with Aura,0.65,1
+DB00727,Nitroglycerin,227.0865,0.26,P00533,EGFR,Cerebral Palsy,0.4,1
+DB00734,Risperidone,410.4845,2.63,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00734,Risperidone,410.4845,2.63,P14416,DRD2,Migraine with Aura,0.65,1
+DB00740,Riluzole,234.198,3.4,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00750,Prilocaine,220.3107,2.68,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00751,Epinastine,249.3104,3.07,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00754,Ethotoin,204.2252,1.07,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00756,Hexachlorophene,406.904,7.08,P03372,ESR1,Migraine Disorders,0.9,1
+DB00776,Oxcarbazepine,252.268,1.82,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00776,Oxcarbazepine,252.268,1.82,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00777,Propiomazine,340.482,4.55,P14416,DRD2,Migraine with Aura,0.65,1
+DB00777,Propiomazine,340.482,4.55,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00783,Estradiol,272.382,3.75,P03372,ESR1,Migraine Disorders,0.9,1
+DB00797,Tolazoline,160.2157,1.2,P14416,DRD2,Migraine with Aura,0.65,1
+DB00805,Minaprine,298.3828,2.19,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00805,Minaprine,298.3828,2.19,P31645,HTT,Cerebral Palsy,0.4,1
+DB00805,Minaprine,298.3828,2.19,P14416,DRD2,Migraine with Aura,0.65,1
+DB00806,Pentoxifylline,278.307,0.23,P01375,TNF,Migraine Disorders,0.9,1
+DB00806,Pentoxifylline,278.307,0.23,P01375,TNF,Common Migraine,0.7,1
+DB00822,Disulfiram,296.539,4.16,P09172,DBH,Migraine with Aura,0.65,1
+DB00822,Disulfiram,296.539,4.16,P51648,ALDH3A2,Cerebral Palsy,0.4,1
+DB00823,Ethynodiol diacetate,384.5085,3.69,P03372,ESR1,Migraine Disorders,0.9,1
+DB00825,Levomenthol,156.2652,2.66,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB00825,Levomenthol,156.2652,2.66,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB00825,Levomenthol,156.2652,2.66,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB00825,Levomenthol,156.2652,2.66,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00825,Levomenthol,156.2652,2.66,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00825,Levomenthol,156.2652,2.66,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00825,Levomenthol,156.2652,2.66,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00825,Levomenthol,156.2652,2.66,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00825,Levomenthol,156.2652,2.66,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00831,Trifluoperazine,407.496,4.66,P14416,DRD2,Migraine with Aura,0.65,1
+DB00836,Loperamide,477.038,4.77,P01189,POMC,Cerebral Palsy,0.4,1
+DB00836,Loperamide,477.038,4.77,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB00836,Loperamide,477.038,4.77,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB00836,Loperamide,477.038,4.77,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB00836,Loperamide,477.038,4.77,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB00836,Loperamide,477.038,4.77,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB00841,Dobutamine,301.3801,2.62,P03372,ESR1,Migraine Disorders,0.9,1
+DB00843,Donepezil,379.492,4.21,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00843,Donepezil,379.492,4.21,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00850,Perphenazine,403.969,3.69,P14416,DRD2,Migraine with Aura,0.65,1
+DB00852,Pseudoephedrine,165.2322,1.32,P14416,DRD2,Migraine with Aura,0.65,1
+DB00852,Pseudoephedrine,165.2322,1.32,P31645,HTT,Cerebral Palsy,0.4,1
+DB00852,Pseudoephedrine,165.2322,1.32,P01375,TNF,Migraine Disorders,0.9,1
+DB00852,Pseudoephedrine,165.2322,1.32,P01375,TNF,Common Migraine,0.7,1
+DB00855,Aminolevulinic acid,131.1299,-3.3,P50336,PPOX,Migraine Disorders,0.4,1
+DB00868,Benzonatate,603.7419,2.35,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00874,Guaifenesin,198.2158,0.34,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00875,Flupentixol,434.52,4.5,P14416,DRD2,Migraine with Aura,0.65,1
+DB00875,Flupentixol,434.52,4.5,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00882,Clomifene,405.96,6.47,P03372,ESR1,Migraine Disorders,0.9,1
+DB00890,Dienestrol,266.34,4.83,P03372,ESR1,Migraine Disorders,0.9,1
+DB00898,Ethanol,46.0684,-0.16,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB00907,Cocaine,303.3529,2.28,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00907,Cocaine,303.3529,2.28,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00907,Cocaine,303.3529,2.28,P31645,HTT,Cerebral Palsy,0.4,1
+DB00908,Quinidine,324.4168,2.51,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00909,Zonisamide,212.226,0.11,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB00909,Zonisamide,212.226,0.11,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB00915,Amantadine,151.2487,1.47,P14416,DRD2,Migraine with Aura,0.65,1
+DB00924,Cyclobenzaprine,275.3874,4.61,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00924,Cyclobenzaprine,275.3874,4.61,P31645,HTT,Cerebral Palsy,0.4,1
+DB00925,Phenoxybenzamine,303.826,4.64,P14416,DRD2,Migraine with Aura,0.65,1
+DB00933,Mesoridazine,386.574,3.57,P14416,DRD2,Migraine with Aura,0.65,1
+DB00933,Mesoridazine,386.574,3.57,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00934,Maprotiline,277.4033,4.37,P28223,HTR2A,Migraine Disorders,0.75,1
+DB00934,Maprotiline,277.4033,4.37,P14416,DRD2,Migraine with Aura,0.65,1
+DB00937,Diethylpropion,205.2961,2.7,P31645,HTT,Cerebral Palsy,0.4,1
+DB00945,Acetylsalicylic acid,180.1574,1.24,P25101,EDNRA,Migraine Disorders,0.75,1
+DB00947,Fulvestrant,606.78,7.57,P03372,ESR1,Migraine Disorders,0.9,1
+DB00949,Felbamate,238.2399,0.68,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB00952,Naratriptan,335.464,1.44,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00953,Rizatriptan,269.3449,1.77,P30939,HTR1F,Migraine Disorders,0.65,1
+DB00957,Norgestimate,369.4971,4.11,P03372,ESR1,Migraine Disorders,0.9,1
+DB00968,Methyldopa,211.2145,-1.4,P14416,DRD2,Migraine with Aura,0.65,1
+DB00977,Ethinylestradiol,296.4034,3.9,P03372,ESR1,Migraine Disorders,0.9,1
+DB00988,Dopamine,153.1784,0.03,P14416,DRD2,Migraine with Aura,0.65,1
+DB00988,Dopamine,153.1784,0.03,P09172,DBH,Migraine with Aura,0.65,1
+DB00988,Dopamine,153.1784,0.03,P31645,HTT,Cerebral Palsy,0.4,1
+DB01023,Felodipine,384.254,3.44,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01028,Methoxyflurane,164.966,2.31,P03886,ND1,Migraine Disorders,0.55,1
+DB01035,Procainamide,235.3253,0.95,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01038,Carphenazine,425.59,3.35,P14416,DRD2,Migraine with Aura,0.65,1
+DB01041,Thalidomide,258.2295,0.016,P01375,TNF,Migraine Disorders,0.9,1
+DB01041,Thalidomide,258.2295,0.016,P01375,TNF,Common Migraine,0.7,1
+DB01043,Memantine,179.3018,2.07,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB01043,Memantine,179.3018,2.07,P14416,DRD2,Migraine with Aura,0.65,1
+DB01046,Lubiprostone,390.468,4.56,P51788,CLCN2,Cerebral Palsy,0.4,1
+DB01054,Nitrendipine,360.3612,2.17,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01054,Nitrendipine,360.3612,2.17,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01054,Nitrendipine,360.3612,2.17,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB01054,Nitrendipine,360.3612,2.17,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB01054,Nitrendipine,360.3612,2.17,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB01054,Nitrendipine,360.3612,2.17,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB01054,Nitrendipine,360.3612,2.17,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB01056,Tocainide,192.2575,1.88,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01063,Acetophenazine,411.56,2.65,P14416,DRD2,Migraine with Aura,0.65,1
+DB01065,Melatonin,232.2783,1.15,P03372,ESR1,Migraine Disorders,0.9,1
+DB01069,Promethazine,284.419,4.29,P14416,DRD2,Migraine with Aura,0.65,1
+DB01069,Promethazine,284.419,4.29,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB01069,Promethazine,284.419,4.29,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01079,Tegaserod,301.394,2.95,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01092,Ouabain,584.6525,-2.8,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB01092,Ouabain,584.6525,-2.8,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB01100,Pimozide,461.5462,5.83,P14416,DRD2,Migraine with Aura,0.65,1
+DB01104,Sertraline,306.23,5.15,P31645,HTT,Cerebral Palsy,0.4,1
+DB01105,Sibutramine,279.848,5.2,P31645,HTT,Cerebral Palsy,0.4,1
+DB01108,Trilostane,329.4333,2.3,P03372,ESR1,Migraine Disorders,0.9,1
+DB01110,Miconazole,416.129,5.96,P29474,NOS3,Migraine Disorders,0.75,1
+DB01110,Miconazole,416.129,5.96,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01114,Chlorpheniramine,274.788,3.58,P31645,HTT,Cerebral Palsy,0.4,1
+DB01115,Nifedipine,346.3346,1.82,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01118,Amiodarone,645.3116,7.64,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01121,Phenacemide,178.1879,0.46,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB01142,Doxepin,279.3761,3.84,P31645,HTT,Cerebral Palsy,0.4,1
+DB01142,Doxepin,279.3761,3.84,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01149,Nefazodone,470.007,4.65,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01149,Nefazodone,470.007,4.65,P31645,HTT,Cerebral Palsy,0.4,1
+DB01151,Desipramine,266.3807,3.9,P31645,HTT,Cerebral Palsy,0.4,1
+DB01151,Desipramine,266.3807,3.9,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01151,Desipramine,266.3807,3.9,P14416,DRD2,Migraine with Aura,0.65,1
+DB01156,Bupropion,239.741,3.27,P31645,HTT,Cerebral Palsy,0.4,1
+DB01159,Halothane,197.382,2.12,P03886,ND1,Migraine Disorders,0.55,1
+DB01161,Chloroprocaine,270.755,2.48,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB01161,Chloroprocaine,270.755,2.48,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01174,Phenobarbital,232.2353,1.41,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB01175,Escitalopram,324.3919,3.76,P31645,HTT,Cerebral Palsy,0.4,1
+DB01175,Escitalopram,324.3919,3.76,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01175,Escitalopram,324.3919,3.76,P14416,DRD2,Migraine with Aura,0.65,1
+DB01182,Propafenone,341.444,3.54,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01183,Naloxone,327.3743,1.62,P03372,ESR1,Migraine Disorders,0.9,1
+DB01184,Domperidone,425.911,2.9,P14416,DRD2,Migraine with Aura,0.65,1
+DB01185,Fluoxymesterone,336.4409,2.38,P03372,ESR1,Migraine Disorders,0.9,1
+DB01186,Pergolide,314.488,4.23,P14416,DRD2,Migraine with Aura,0.65,1
+DB01186,Pergolide,314.488,4.23,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01189,Desflurane,168.0378,2.4,P03886,ND1,Migraine Disorders,0.55,1
+DB01191,Dexfenfluramine,231.2573,3.47,P31645,HTT,Cerebral Palsy,0.4,1
+DB01195,Flecainide,414.3427,3.19,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01196,Estramustine,440.403,5.1,P03372,ESR1,Migraine Disorders,0.9,1
+DB01200,Bromocriptine,654.595,3.89,P14416,DRD2,Migraine with Aura,0.65,1
+DB01200,Bromocriptine,654.595,3.89,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01221,Ketamine,237.725,3.35,P14416,DRD2,Migraine with Aura,0.65,1
+DB01221,Ketamine,237.725,3.35,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01221,Ketamine,237.725,3.35,P30939,HTR1F,Migraine Disorders,0.65,1
+DB01224,Quetiapine,383.507,2.81,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01224,Quetiapine,383.507,2.81,P14416,DRD2,Migraine with Aura,0.65,1
+DB01228,Encainide,352.4699,4.49,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01233,Metoclopramide,299.796,1.4,P14416,DRD2,Migraine with Aura,0.65,1
+DB01235,Levodopa,197.1879,-1.8,P14416,DRD2,Migraine with Aura,0.65,1
+DB01236,Sevoflurane,200.0548,2.27,P03886,ND1,Migraine Disorders,0.55,1
+DB01238,Aripiprazole,448.385,4.9,P14416,DRD2,Migraine with Aura,0.65,1
+DB01238,Aripiprazole,448.385,4.9,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01238,Aripiprazole,448.385,4.9,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB01238,Aripiprazole,448.385,4.9,P31645,HTT,Cerebral Palsy,0.4,1
+DB01239,Chlorprothixene,315.86,5.07,P14416,DRD2,Migraine with Aura,0.65,1
+DB01239,Chlorprothixene,315.86,5.07,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01239,Chlorprothixene,315.86,5.07,P30939,HTR1F,Migraine Disorders,0.65,1
+DB01239,Chlorprothixene,315.86,5.07,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01242,Clomipramine,314.852,4.88,P31645,HTT,Cerebral Palsy,0.4,1
+DB01242,Clomipramine,314.852,4.88,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01244,Bepridil,366.5396,5.49,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB01244,Bepridil,366.5396,5.49,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB01244,Bepridil,366.5396,5.49,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB01244,Bepridil,366.5396,5.49,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB01244,Bepridil,366.5396,5.49,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB01253,Ergometrine,325.4048,1.07,P14416,DRD2,Migraine with Aura,0.65,1
+DB01254,Dasatinib,488.006,4.01,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB01259,Lapatinib,581.058,4.64,P00533,EGFR,Cerebral Palsy,0.4,1
+DB01267,Paliperidone,426.4839,1.76,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01267,Paliperidone,426.4839,1.76,P14416,DRD2,Migraine with Aura,0.65,1
+DB01268,Sunitinib,398.4738,2.93,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB01295,Bevantolol,345.4327,3.03,P14416,DRD2,Migraine with Aura,0.65,1
+DB01320,Fosphenytoin,362.2739,1.67,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01346,Quinidine barbiturate,556.652,2.51,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01357,Mestranol,310.4299,4.04,P03372,ESR1,Migraine Disorders,0.9,1
+DB01364,Ephedrine,165.2322,1.32,P14416,DRD2,Migraine with Aura,0.65,1
+DB01365,Mephentermine,163.2594,2.52,P14416,DRD2,Migraine with Aura,0.65,1
+DB01373,Calcium,40.078,-0.57,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01388,Mibefradil,495.6287,5.16,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB01392,Yohimbine,354.4427,2.1,P14416,DRD2,Migraine with Aura,0.65,1
+DB01392,Yohimbine,354.4427,2.1,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01396,Digitoxin,764.9391,3.6,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB01396,Digitoxin,764.9391,3.6,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB01403,Methotrimeprazine,328.472,4.25,P14416,DRD2,Migraine with Aura,0.65,1
+DB01403,Methotrimeprazine,328.472,4.25,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01406,Danazol,337.4553,3.46,P03372,ESR1,Migraine Disorders,0.9,1
+DB01407,Clenbuterol,277.19,2.33,P01375,TNF,Migraine Disorders,0.9,1
+DB01407,Clenbuterol,277.19,2.33,P01375,TNF,Common Migraine,0.7,1
+DB01411,Pranlukast,481.512,4.67,P01375,TNF,Migraine Disorders,0.9,1
+DB01411,Pranlukast,481.512,4.67,P01375,TNF,Common Migraine,0.7,1
+DB01425,Alizapride,315.3702,1.13,P14416,DRD2,Migraine with Aura,0.65,1
+DB01426,Ajmaline,326.4326,1.85,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01427,Amrinone,187.198,-0.57,P01375,TNF,Migraine Disorders,0.9,1
+DB01427,Amrinone,187.198,-0.57,P01375,TNF,Common Migraine,0.7,1
+DB01428,Oxybenzone,228.2433,3.62,P03372,ESR1,Migraine Disorders,0.9,1
+DB01429,Aprindine,322.487,4.99,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB01431,Allylestrenol,300.4782,4.83,P03372,ESR1,Migraine Disorders,0.9,1
+DB01438,Phenazopyridine,213.2385,2.69,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB01442,MMDA,209.2417,1.27,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01442,MMDA,209.2417,1.27,P31645,HTT,Cerebral Palsy,0.4,1
+DB01445,Bufotenine,204.2682,1.29,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01454,Midomafetamine,193.2423,1.86,P31645,HTT,Cerebral Palsy,0.4,1
+DB01454,Midomafetamine,193.2423,1.86,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01463,Fencamfamin,215.3339,3.21,P14416,DRD2,Migraine with Aura,0.65,1
+DB01488,Dimethyltryptamine,188.2688,2.3,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01497,Etorphine,411.5338,2.47,P01189,POMC,Cerebral Palsy,0.4,1
+DB01509,Tenamfetamine,179.2157,1.43,P31645,HTT,Cerebral Palsy,0.4,1
+DB01520,Tenocyclidine,249.415,4.4,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB01524,Androstenediol,290.4403,2.8,P03372,ESR1,Migraine Disorders,0.9,1
+DB01549,Rolicyclidine,229.3605,4.04,P14416,DRD2,Migraine with Aura,0.65,1
+DB01556,Chlorphentermine,183.678,2.69,P31645,HTT,Cerebral Palsy,0.4,1
+DB01565,Dihydromorphine,287.3535,1.08,P01189,POMC,Cerebral Palsy,0.4,1
+DB01577,Metamfetamine,149.2328,2.24,P14416,DRD2,Migraine with Aura,0.65,1
+DB01577,Metamfetamine,149.2328,2.24,P31645,HTT,Cerebral Palsy,0.4,1
+DB01593,Zinc,65.409,0.16,P03372,ESR1,Migraine Disorders,0.9,1
+DB01593,Zinc,65.409,0.16,P15924,DSP,Migraine Disorders,0.4,1
+DB01595,Nitrazepam,281.2661,2.55,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB01614,Acepromazine,326.456,3.49,P14416,DRD2,Migraine with Aura,0.65,1
+DB01614,Acepromazine,326.456,3.49,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01618,Molindone,276.374,2.04,P14416,DRD2,Migraine with Aura,0.65,1
+DB01618,Molindone,276.374,2.04,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01621,Pipotiazine,475.667,3.13,P14416,DRD2,Migraine with Aura,0.65,1
+DB01621,Pipotiazine,475.667,3.13,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01622,Thioproperazine,446.629,2.83,P14416,DRD2,Migraine with Aura,0.65,1
+DB01623,Thiothixene,443.625,3.36,P14416,DRD2,Migraine with Aura,0.65,1
+DB01623,Thiothixene,443.625,3.36,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01624,Zuclopenthixol,400.965,4.22,P14416,DRD2,Migraine with Aura,0.65,1
+DB01624,Zuclopenthixol,400.965,4.22,P28223,HTR2A,Migraine Disorders,0.75,1
+DB01645,Genistein,270.2369,3.08,P03372,ESR1,Migraine Disorders,0.9,1
+DB01686,"N,N-dimethylarginine",202.2541,-2.7,P29474,NOS3,Migraine Disorders,0.75,1
+DB01708,Prasterone,288.4244,3.36,P03372,ESR1,Migraine Disorders,0.9,1
+DB01708,Prasterone,288.4244,3.36,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB01744,Camphor,152.2334,2.55,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB01744,Camphor,152.2334,2.55,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB01744,Camphor,152.2334,2.55,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB01744,Camphor,152.2334,2.55,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB01833,Canavanine,176.1738,-3.7,P29474,NOS3,Migraine Disorders,0.75,1
+DB01873,Epothilone D,491.683,5.1,P04350,TUBB4A,Cerebral Palsy,0.5,1
+DB01873,Epothilone D,491.683,5.1,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB01878,Benzophenone,182.2179,3.43,P03372,ESR1,Migraine Disorders,0.9,1
+DB01942,Formic acid,46.0254,-0.27,Q9NQX3,GPHN,Cerebral Palsy,0.4,1
+DB01956,Taurine,125.147,-2.6,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB02187,Equilin,268.3502,3.9,P03372,ESR1,Migraine Disorders,0.9,1
+DB02234,S-Ethylisothiourea,104.174,0.67,P29474,NOS3,Migraine Disorders,0.75,1
+DB02325,Isopropyl alcohol,60.095,0.25,P29474,NOS3,Migraine Disorders,0.75,1
+DB02325,Isopropyl alcohol,60.095,0.25,P01375,TNF,Migraine Disorders,0.9,1
+DB02325,Isopropyl alcohol,60.095,0.25,P01375,TNF,Common Migraine,0.7,1
+DB02567,PD173955,443.349,5.76,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB02615,Compound 19,463.588,5.03,P03372,ESR1,Migraine Disorders,0.9,1
+DB02655,D-Aspartic Acid,133.1027,-3.5,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB02709,Resveratrol,228.2433,3.4,P03372,ESR1,Migraine Disorders,0.9,1
+DB02709,Resveratrol,228.2433,3.4,P11166,SLC2A1,Migraine Disorders,0.55,1
+DB02715,Compound 18,463.588,5.03,P03372,ESR1,Migraine Disorders,0.9,1
+DB02746,Phthalic Acid,166.1308,1.29,P03372,ESR1,Migraine Disorders,0.9,1
+DB02757,Pyrazole,68.0773,0.28,P03372,ESR1,Migraine Disorders,0.9,1
+DB02901,Stanolone,290.4403,3.41,P03372,ESR1,Migraine Disorders,0.9,1
+DB02955,Ricinoleic acid,298.467,5.4,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB02994,Cacodylic acid,137.9974,-0.33,P29474,NOS3,Migraine Disorders,0.75,1
+DB03010,Patupilone,507.683,4.12,P04350,TUBB4A,Cerebral Palsy,0.5,1
+DB03010,Patupilone,507.683,4.12,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB03088,Pidolic acid,129.114,-0.89,O43612,PPOX,Migraine Disorders,0.4,1
+DB03366,Imidazole,68.0773,-0.15,Q9NQX3,GPHN,Cerebral Palsy,0.4,1
+DB03467,Naringenin,272.2528,2.84,P03372,ESR1,Migraine Disorders,0.9,1
+DB03496,Alvocidib,401.84,2.09,P00533,EGFR,Cerebral Palsy,0.4,1
+DB03575,Phencyclidine,243.3871,4.49,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB03766,Propanoic acid,74.0785,0.48,Q9NQX3,GPHN,Cerebral Palsy,0.4,1
+DB03852,Eucalyptol,154.2493,2.35,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB03852,Eucalyptol,154.2493,2.35,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB03974,L-homoarginine,188.2275,-2.7,P29474,NOS3,Migraine Disorders,0.75,1
+DB04216,Quercetin,302.2357,2.16,P03372,ESR1,Migraine Disorders,0.9,1
+DB04223,Nitroarginine,219.1985,-3.8,P29474,NOS3,Migraine Disorders,0.75,1
+DB04297,Trichostatin A,302.3682,2.41,P01375,TNF,Migraine Disorders,0.9,1
+DB04297,Trichostatin A,302.3682,2.41,P01375,TNF,Common Migraine,0.7,1
+DB04325,Phenethylamine,121.1796,1.39,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04464,N-Formylmethionine,177.221,-0.16,P03886,ND1,Migraine Disorders,0.55,1
+DB04468,Afimoxifene,387.514,5.48,P03372,ESR1,Migraine Disorders,0.9,1
+DB04573,Estriol,288.3814,2.67,P03372,ESR1,Migraine Disorders,0.9,1
+DB04574,Estrone sulfate,350.429,3.83,P03372,ESR1,Migraine Disorders,0.9,1
+DB04575,Quinestrol,364.5204,5.4,P03372,ESR1,Migraine Disorders,0.9,1
+DB04599,Aniracetam,219.2365,1.11,P14416,DRD2,Migraine with Aura,0.65,1
+DB04599,Aniracetam,219.2365,1.11,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04707,Hydroxyfasudil,307.368,-0.098,P51788,CLCN2,Cerebral Palsy,0.4,1
+DB04813,Bithionol,356.052,5.97,P03372,ESR1,Migraine Disorders,0.9,1
+DB04821,Nomifensine,238.3275,2.62,P14416,DRD2,Migraine with Aura,0.65,1
+DB04821,Nomifensine,238.3275,2.62,P31645,HTT,Cerebral Palsy,0.4,1
+DB04824,Phenolphthalein,318.3228,4.35,P03372,ESR1,Migraine Disorders,0.9,1
+DB04829,Lysergic acid diethylamide,323.432,2.28,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04832,Zimelidine,317.23,3.51,P31645,HTT,Cerebral Palsy,0.4,1
+DB04836,Amineptine,337.463,2.74,P31645,HTT,Cerebral Palsy,0.4,1
+DB04841,Flunarizine,404.4948,6.17,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB04841,Flunarizine,404.4948,6.17,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB04841,Flunarizine,404.4948,6.17,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB04841,Flunarizine,404.4948,6.17,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB04841,Flunarizine,404.4948,6.17,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB04842,Fluspirilene,475.5727,5.78,P14416,DRD2,Migraine with Aura,0.65,1
+DB04842,Fluspirilene,475.5727,5.78,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04844,Tetrabenazine,317.4226,3.4,P14416,DRD2,Migraine with Aura,0.65,1
+DB04855,Dronedarone,556.756,5.18,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB04855,Dronedarone,556.756,5.18,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB04857,Brasofensine,327.25,3.8,P31645,HTT,Cerebral Palsy,0.4,1
+DB04857,Brasofensine,327.25,3.8,P14416,DRD2,Migraine with Aura,0.65,1
+DB04862,Merimepodib,452.4599,1.94,P00533,EGFR,Cerebral Palsy,0.4,1
+DB04869,Olcegepant,869.645,1.62,P06881,CALCA,Migraine Disorders,1.0,1
+DB04869,Olcegepant,869.645,1.62,P06881,CALCA,Common Migraine,0.7,1
+DB04879,Vatalanib,346.813,4.15,P00533,EGFR,Cerebral Palsy,0.4,1
+DB04883,Darusentan,410.4199,4.38,P25101,EDNRA,Migraine Disorders,0.75,1
+DB04888,Bifeprunox,385.4583,4.51,P14416,DRD2,Migraine with Aura,0.65,1
+DB04889,Bicifadine,173.2542,2.06,P31645,HTT,Cerebral Palsy,0.4,1
+DB04889,Bicifadine,173.2542,2.06,P14416,DRD2,Migraine with Aura,0.65,1
+DB04896,Milnacipran,246.354,1.42,P31645,HTT,Cerebral Palsy,0.4,1
+DB04896,Milnacipran,246.354,1.42,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB04908,Flibanserin,390.4021,3.83,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04912,Stannsoporfin,754.3,7.05,P30519,HMOX2,Migraine with Aura,0.5,1
+DB04920,Clevidipine,456.316,4.09,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB04924,Itopride,358.4314,2.32,P14416,DRD2,Migraine with Aura,0.65,1
+DB04930,Permethrin,391.288,5.7,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB04930,Permethrin,391.288,5.7,P03372,ESR1,Migraine Disorders,0.9,1
+DB04938,Ospemifene,378.891,5.56,P03372,ESR1,Migraine Disorders,0.9,1
+DB04946,Iloperidone,426.4806,3.22,P28223,HTR2A,Migraine Disorders,0.75,1
+DB04946,Iloperidone,426.4806,3.22,P14416,DRD2,Migraine with Aura,0.65,1
+DB05232,Tetrodotoxin,319.268,-4.8,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB05232,Tetrodotoxin,319.268,-4.8,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB05252,Fenoxaprop-ethyl,361.776,4.5,P29474,NOS3,Migraine Disorders,0.75,1
+DB05271,Rotigotine,315.48,4.34,P14416,DRD2,Migraine with Aura,0.65,1
+DB05294,Vandetanib,475.354,4.54,P00533,EGFR,Cerebral Palsy,0.4,1
+DB05316,Pimavanserin,427.564,4.01,P28223,HTR2A,Migraine Disorders,0.75,1
+DB05412,Talmapimod,513.004,3.9,P01375,TNF,Migraine Disorders,0.9,1
+DB05412,Talmapimod,513.004,3.9,P01375,TNF,Common Migraine,0.7,1
+DB05414,Pipendoxifene,456.576,5.82,P03372,ESR1,Migraine Disorders,0.9,1
+DB05424,Canertinib,485.938,3.9,P00533,EGFR,Cerebral Palsy,0.4,1
+DB05513,Atiprimod,336.608,5.37,P01375,TNF,Migraine Disorders,0.9,1
+DB05513,Atiprimod,336.608,5.37,P01375,TNF,Common Migraine,0.7,1
+DB05514,Cobiprostone,404.495,4.85,P51788,CLCN2,Cerebral Palsy,0.4,1
+DB05524,Pelitinib,467.93,4.18,P00533,EGFR,Cerebral Palsy,0.4,1
+DB05541,Brivaracetam,212.2887,0.66,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB05541,Brivaracetam,212.2887,0.66,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB05766,Norclozapine,312.797,3.02,P14416,DRD2,Migraine with Aura,0.65,1
+DB05767,Andrographolide,350.455,1.66,P01375,TNF,Migraine Disorders,0.9,1
+DB05767,Andrographolide,350.455,1.66,P01375,TNF,Common Migraine,0.7,1
+DB05869,Ethyl pyruvate,116.1152,0.8,P01375,TNF,Migraine Disorders,0.9,1
+DB05869,Ethyl pyruvate,116.1152,0.8,P01375,TNF,Common Migraine,0.7,1
+DB05944,Varlitinib,466.94,4.67,P00533,EGFR,Cerebral Palsy,0.4,1
+DB05964,Amitifadine,228.12,2.75,P31645,HTT,Cerebral Palsy,0.4,1
+DB05964,Amitifadine,228.12,2.75,P14416,DRD2,Migraine with Aura,0.65,1
+DB05992,Plinabulin,336.395,1.81,P01375,TNF,Migraine Disorders,0.9,1
+DB05992,Plinabulin,336.395,1.81,P01375,TNF,Common Migraine,0.7,1
+DB06016,Cariprazine,427.41,4.06,P14416,DRD2,Migraine with Aura,0.65,1
+DB06016,Cariprazine,427.41,4.06,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06077,Lumateperone,393.506,3.59,P31645,HTT,Cerebral Palsy,0.4,1
+DB06077,Lumateperone,393.506,3.59,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06077,Lumateperone,393.506,3.59,P14416,DRD2,Migraine with Aura,0.65,1
+DB06119,Cenobamate,267.67,1.66,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB06119,Cenobamate,267.67,1.66,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB06144,Sertindole,440.941,4.15,P14416,DRD2,Migraine with Aura,0.65,1
+DB06144,Sertindole,440.941,4.15,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06148,Mianserin,264.3648,3.83,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06148,Mianserin,264.3648,3.83,P31645,HTT,Cerebral Palsy,0.4,1
+DB06148,Mianserin,264.3648,3.83,P30939,HTR1F,Migraine Disorders,0.65,1
+DB06148,Mianserin,264.3648,3.83,P14416,DRD2,Migraine with Aura,0.65,1
+DB06151,Acetylcysteine,163.195,-0.71,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB06153,Pizotifen,295.44,4.49,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06156,Tesofensine,328.28,4.16,P31645,HTT,Cerebral Palsy,0.4,1
+DB06157,Istaroxime,360.498,2.64,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB06157,Istaroxime,360.498,2.64,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB06199,Atrasentan,510.6218,1.76,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06202,Lasofoxifene,413.5512,5.97,P03372,ESR1,Migraine Disorders,0.9,1
+DB06204,Tapentadol,221.3385,2.96,P31645,HTT,Cerebral Palsy,0.4,1
+DB06216,Asenapine,285.77,3.72,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06216,Asenapine,285.77,3.72,P14416,DRD2,Migraine with Aura,0.65,1
+DB06217,Vernakalant,349.471,2.51,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB06229,Ocaperidone,420.488,3.18,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06229,Ocaperidone,420.488,3.18,P14416,DRD2,Migraine with Aura,0.65,1
+DB06249,Arzoxifene,475.6,5.89,P03372,ESR1,Migraine Disorders,0.9,1
+DB06268,Sitaxentan,454.905,3.09,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06288,Amisulpride,369.479,0.25,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06288,Amisulpride,369.479,0.25,P14416,DRD2,Migraine with Aura,0.65,1
+DB06346,Fiboflapon,637.84,7.92,P20292,ALOX5AP,Cerebral Palsy,0.45,1
+DB06374,Elacestrant,458.646,6.23,P03372,ESR1,Migraine Disorders,0.9,1
+DB06401,Bazedoxifene,470.613,6.01,P03372,ESR1,Migraine Disorders,0.9,1
+DB06403,Ambrisentan,378.428,3.5,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06421,Declopramide,269.77,1.55,P14416,DRD2,Migraine with Aura,0.65,1
+DB06436,Semaxanib,238.2845,2.98,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB06444,Dexanabinol,386.576,6.14,P01375,TNF,Migraine Disorders,0.9,1
+DB06444,Dexanabinol,386.576,6.14,P01375,TNF,Common Migraine,0.7,1
+DB06446,Dotarizine,442.5925,5.91,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06446,Dotarizine,442.5925,5.91,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB06446,Dotarizine,442.5925,5.91,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB06446,Dotarizine,442.5925,5.91,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB06446,Dotarizine,442.5925,5.91,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB06446,Dotarizine,442.5925,5.91,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB06454,Sarizotan,348.421,4.29,P14416,DRD2,Migraine with Aura,0.65,1
+DB06460,Enrasentan,506.551,4.38,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06477,Sumanirole,203.245,0.93,P14416,DRD2,Migraine with Aura,0.65,1
+DB06512,Deramciclane,301.474,4.3,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06515,Resiniferatoxin,628.718,5.59,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB06558,Tezosentan,605.625,4.34,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06589,Pazopanib,437.518,3.55,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB06595,Midostaurin,570.649,5.43,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB06616,Bosutinib,530.446,4.09,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB06620,Aplindore,310.353,2.01,P14416,DRD2,Migraine with Aura,0.65,1
+DB06629,Zibotentan,424.44,1.01,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06677,Clazosentan,577.58,2.83,P25101,EDNRA,Migraine Disorders,0.75,1
+DB06678,Esmirtazapine,265.36,3.21,P28223,HTR2A,Migraine Disorders,0.75,1
+DB06684,Vilazodone,441.5249,3.72,P31645,HTT,Cerebral Palsy,0.4,1
+DB06700,Desvenlafaxine,263.3752,2.29,P31645,HTT,Cerebral Palsy,0.4,1
+DB06701,Dexmethylphenidate,233.3062,2.25,P31645,HTT,Cerebral Palsy,0.4,1
+DB06710,Methyltestosterone,302.451,3.65,P03372,ESR1,Migraine Disorders,0.9,1
+DB06711,Naphazoline,210.2744,2.19,P14416,DRD2,Migraine with Aura,0.65,1
+DB06712,Nilvadipine,385.3707,2.24,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB06712,Nilvadipine,385.3707,2.24,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB06731,Seproxetine,295.305,3.74,P31645,HTT,Cerebral Palsy,0.4,1
+DB06732,beta-Naphthoflavone,272.2974,3.96,P03372,ESR1,Migraine Disorders,0.9,1
+DB06735,Enclomiphene,405.97,6.47,P03372,ESR1,Migraine Disorders,0.9,1
+DB06738,Ketobemidone,247.3327,2.49,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB06741,Gavestinel,375.21,4.45,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB06751,Drotaverine,397.5072,4.19,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB06751,Drotaverine,397.5072,4.19,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB06751,Drotaverine,397.5072,4.19,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB06751,Drotaverine,397.5072,4.19,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB06751,Drotaverine,397.5072,4.19,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB06751,Drotaverine,397.5072,4.19,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB06774,Capsaicin,305.4119,3.75,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB06808,Piperacetazine,410.58,3.63,P14416,DRD2,Migraine with Aura,0.65,1
+DB07931,Hexestrol,270.3661,5.37,P03372,ESR1,Migraine Disorders,0.9,1
+DB07933,Erteberel,282.3337,4.11,P03372,ESR1,Migraine Disorders,0.9,1
+DB08653,Tryptamine,160.2157,1.49,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08804,Nandrolone decanoate,428.6472,7.32,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08804,Nandrolone decanoate,428.6472,7.32,P14416,DRD2,Migraine with Aura,0.65,1
+DB08810,Cinitapride,402.4873,2.79,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08815,Lurasidone,492.676,4.56,P14416,DRD2,Migraine with Aura,0.65,1
+DB08815,Lurasidone,492.676,4.56,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08839,Serotonin,176.2151,0.48,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08839,Serotonin,176.2151,0.48,P31645,HTT,Cerebral Palsy,0.4,1
+DB08896,Regorafenib,482.815,4.49,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB08910,Pomalidomide,273.2441,-0.16,P01375,TNF,Migraine Disorders,0.9,1
+DB08910,Pomalidomide,273.2441,-0.16,P01375,TNF,Common Migraine,0.7,1
+DB08911,Trametinib,615.3948,3.18,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB08916,Afatinib,485.938,3.76,P00533,EGFR,Cerebral Palsy,0.4,1
+DB08918,Levomilnacipran,246.348,1.42,P31645,HTT,Cerebral Palsy,0.4,1
+DB08922,Perospirone,426.58,3.74,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08922,Perospirone,426.58,3.74,P14416,DRD2,Migraine with Aura,0.65,1
+DB08927,Amperozide,401.4927,4.12,P28223,HTR2A,Migraine Disorders,0.75,1
+DB08932,Macitentan,588.273,3.69,P25101,EDNRA,Migraine Disorders,0.75,1
+DB08954,Ifenprodil,325.4446,3.57,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB09000,Cyamemazine,323.455,4.27,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09009,Articaine,284.374,3.25,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB09009,Articaine,284.374,3.25,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB09016,Butriptyline,360.8757669334457,5.44,P31645,HTT,Cerebral Palsy,0.4,1
+DB09016,Butriptyline,360.8757669334457,5.44,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09018,Bromopride,344.247,1.56,P14416,DRD2,Migraine with Aura,0.65,1
+DB09020,Bisacodyl,361.3906,3.61,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB09020,Bisacodyl,361.3906,3.61,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB09061,Cannabidiol,314.469,6.33,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09061,Cannabidiol,314.469,6.33,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB09061,Cannabidiol,314.469,6.33,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB09061,Cannabidiol,314.469,6.33,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB09061,Cannabidiol,314.469,6.33,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB09068,Vortioxetine,298.45,4.76,P31645,HTT,Cerebral Palsy,0.4,1
+DB09070,Tibolone,312.453,3.1,P03372,ESR1,Migraine Disorders,0.9,1
+DB09079,Nintedanib,539.6248,2.79,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB09085,Tetracaine,264.369,2.79,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB09085,Tetracaine,264.369,2.79,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB09086,Eugenol,164.2011,2.61,P03372,ESR1,Migraine Disorders,0.9,1
+DB09086,Eugenol,164.2011,2.61,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB09088,Amylocaine,235.327,3.22,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB09088,Amylocaine,235.327,3.22,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB09089,Trimebutine,387.476,4.11,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09089,Trimebutine,387.476,4.11,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09089,Trimebutine,387.476,4.11,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09089,Trimebutine,387.476,4.11,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09089,Trimebutine,387.476,4.11,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09089,Trimebutine,387.476,4.11,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09097,Quinagolide,395.56,2.5,P14416,DRD2,Migraine with Aura,0.65,1
+DB09120,Zucapsaicin,305.4119,3.75,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB09128,Brexpiprazole,433.57,4.65,P14416,DRD2,Migraine with Aura,0.65,1
+DB09128,Brexpiprazole,433.57,4.65,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09130,Copper,63.546,0.16,P42858,HTT,Cerebral Palsy,0.4,1
+DB09131,Cupric Chloride,134.452,0.52,P04070,PROC,Cerebral Palsy,0.55,1
+DB09167,Dosulepin,295.44,4.52,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09167,Dosulepin,295.44,4.52,P31645,HTT,Cerebral Palsy,0.4,1
+DB09186,Nisoxetine,271.36,3.14,P31645,HTT,Cerebral Palsy,0.4,1
+DB09194,Etoperidone,377.92,3.37,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09194,Etoperidone,377.92,3.37,P14416,DRD2,Migraine with Aura,0.65,1
+DB09195,Lorpiprazole,405.469,3.22,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09195,Lorpiprazole,405.469,3.22,P31645,HTT,Cerebral Palsy,0.4,1
+DB09196,Lubazodone,251.301,2.44,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09196,Lubazodone,251.301,2.44,P31645,HTT,Cerebral Palsy,0.4,1
+DB09221,Polaprezinc,289.6,-2.8,P01375,TNF,Migraine Disorders,0.9,1
+DB09221,Polaprezinc,289.6,-2.8,P01375,TNF,Common Migraine,0.7,1
+DB09221,Polaprezinc,289.6,-2.8,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB09223,Blonanserin,367.512,5.67,P14416,DRD2,Migraine with Aura,0.65,1
+DB09223,Blonanserin,367.512,5.67,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09224,Melperone,263.356,3.23,P14416,DRD2,Migraine with Aura,0.65,1
+DB09225,Zotepine,331.86,4.51,P14416,DRD2,Migraine with Aura,0.65,1
+DB09225,Zotepine,331.86,4.51,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09225,Zotepine,331.86,4.51,P31645,HTT,Cerebral Palsy,0.4,1
+DB09227,Barnidipine,491.544,3.51,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09229,Aranidipine,388.376,1.62,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09231,Benidipine,505.571,4.02,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09231,Benidipine,505.571,4.02,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09231,Benidipine,505.571,4.02,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09231,Benidipine,505.571,4.02,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09231,Benidipine,505.571,4.02,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09231,Benidipine,505.571,4.02,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09232,Cilnidipine,492.528,4.1,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09232,Cilnidipine,492.528,4.1,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09232,Cilnidipine,492.528,4.1,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09232,Cilnidipine,492.528,4.1,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09232,Cilnidipine,492.528,4.1,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09232,Cilnidipine,492.528,4.1,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09235,Efonidipine,631.666,5.44,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09235,Efonidipine,631.666,5.44,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09235,Efonidipine,631.666,5.44,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09235,Efonidipine,631.666,5.44,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09235,Efonidipine,631.666,5.44,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09235,Efonidipine,631.666,5.44,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09235,Efonidipine,631.666,5.44,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09235,Efonidipine,631.666,5.44,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09236,Lacidipine,455.551,4.19,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09236,Lacidipine,455.551,4.19,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09236,Lacidipine,455.551,4.19,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09236,Lacidipine,455.551,4.19,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09236,Lacidipine,455.551,4.19,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09236,Lacidipine,455.551,4.19,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09237,Levamlodipine,408.88,1.64,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09237,Levamlodipine,408.88,1.64,P29474,NOS3,Migraine Disorders,0.75,1
+DB09238,Manidipine,610.711,5.19,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09238,Manidipine,610.711,5.19,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB09238,Manidipine,610.711,5.19,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB09238,Manidipine,610.711,5.19,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB09238,Manidipine,610.711,5.19,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB09238,Manidipine,610.711,5.19,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB09238,Manidipine,610.711,5.19,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB09283,Trapidil,205.265,1.25,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB09286,Pipamperone,375.488,1.87,P14416,DRD2,Migraine with Aura,0.65,1
+DB09286,Pipamperone,375.488,1.87,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09288,Propacetamol,264.325,1.42,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB09289,Tianeptine,436.952,1.54,P31645,HTT,Cerebral Palsy,0.4,1
+DB09304,Setiptiline,261.368,3.98,P30939,HTR1F,Migraine Disorders,0.65,1
+DB09304,Setiptiline,261.368,3.98,P28223,HTR2A,Migraine Disorders,0.75,1
+DB09330,Osimertinib,499.619,4.49,P00533,EGFR,Cerebral Palsy,0.4,1
+DB09332,Kappadione,422.084,1.56,P04070,PROC,Cerebral Palsy,0.55,1
+DB09342,Propoxycaine,294.395,2.6,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB09342,Propoxycaine,294.395,2.6,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB09345,Pramocaine,293.407,2.84,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB09345,Pramocaine,293.407,2.84,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB09371,Norethynodrel,298.426,2.81,P03372,ESR1,Migraine Disorders,0.9,1
+DB09409,Magnesium acetate tetrahydrate,214.453,-0.22,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB09481,Magnesium carbonate,84.314,0.25,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB09535,Octocrylene,361.485,6.78,P03372,ESR1,Migraine Disorders,0.9,1
+DB11064,Homosalate,262.349,5.0,P03372,ESR1,Migraine Disorders,0.9,1
+DB11148,Butamben,193.246,2.47,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB11148,Butamben,193.246,2.47,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB11148,Butamben,193.246,2.47,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB11148,Butamben,193.246,2.47,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB11148,Butamben,193.246,2.47,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB11148,Butamben,193.246,2.47,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB11160,Phenyltoloxamine,255.361,3.93,P14416,DRD2,Migraine with Aura,0.65,1
+DB11186,Pentoxyverine,333.472,3.97,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB11186,Pentoxyverine,333.472,3.97,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB11219,Enzacamene,254.373,5.12,P03372,ESR1,Migraine Disorders,0.9,1
+DB11273,Dihydroergocornine,563.699,3.06,P30939,HTR1F,Migraine Disorders,0.65,1
+DB11273,Dihydroergocornine,563.699,3.06,P28223,HTR2A,Migraine Disorders,0.75,1
+DB11275,Epicriptine,577.726,3.5,P14416,DRD2,Migraine with Aura,0.65,1
+DB11288,Borneol,154.2493,1.99,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB11324,Nonivamide,293.4012,3.82,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB11376,Azaperone,327.403,3.21,P14416,DRD2,Migraine with Aura,0.65,1
+DB11478,Zeranol,322.401,4.45,P03372,ESR1,Migraine Disorders,0.9,1
+DB11541,Ractopamine,301.386,2.2,P03372,ESR1,Migraine Disorders,0.9,1
+DB11619,Gestrinone,308.4141,2.85,P03372,ESR1,Migraine Disorders,0.9,1
+DB11633,Isavuconazole,437.47,4.14,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB11633,Isavuconazole,437.47,4.14,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB11669,Ortataxel,871.93,4.13,P01375,TNF,Migraine Disorders,0.9,1
+DB11669,Ortataxel,871.93,4.13,P01375,TNF,Common Migraine,0.7,1
+DB11689,Selumetinib,457.68,4.27,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB11732,Lasmiditan,377.367,3.3,P30939,HTR1F,Migraine Disorders,0.65,1
+DB11737,Icotinib,391.427,3.03,P00533,EGFR,Cerebral Palsy,0.4,1
+DB11741,Famitinib,410.493,2.68,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB11752,Bryostatin 1,905.044,5.04,P01375,TNF,Migraine Disorders,0.9,1
+DB11752,Bryostatin 1,905.044,5.04,P01375,TNF,Common Migraine,0.7,1
+DB11755,Tetrahydrocannabivarin,286.415,5.06,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB11755,Tetrahydrocannabivarin,286.415,5.06,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB11755,Tetrahydrocannabivarin,286.415,5.06,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB11800,Tivozanib,454.863,4.22,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB11815,Tilarginine,188.2275,-2.9,P29474,NOS3,Migraine Disorders,0.75,1
+DB11823,Esketamine,237.73,3.35,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB11823,Esketamine,237.73,3.35,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB11828,Neratinib,557.05,4.47,P00533,EGFR,Cerebral Palsy,0.4,1
+DB11845,Lucitanib,443.503,2.97,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB11907,Rociletinib,555.562,4.1,P00533,EGFR,Cerebral Palsy,0.4,1
+DB11937,Kynurenic Acid,189.1675,1.58,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB11947,Pridopidine,281.41,2.18,P14416,DRD2,Migraine with Aura,0.65,1
+DB11963,Dacomitinib,469.939,4.71,P00533,EGFR,Cerebral Palsy,0.4,1
+DB11967,Binimetinib,441.233,3.81,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB12010,Fostamatinib,580.4595,1.46,P37173,TGFBR2,Migraine Disorders,0.65,1
+DB12010,Fostamatinib,580.4595,1.46,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12010,Fostamatinib,580.4595,1.46,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB12010,Fostamatinib,580.4595,1.46,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB12036,Naquotinib,562.719,3.31,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12061,Pardoprunox,233.271,1.29,P14416,DRD2,Migraine with Aura,0.65,1
+DB12093,Tetrahydropalmatine,355.434,3.15,P14416,DRD2,Migraine with Aura,0.65,1
+DB12110,m-Chlorophenylpiperazine,196.677,2.15,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12114,Poziotinib,491.34,4.5,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12140,Dilmapimod,456.425,3.6,P01375,TNF,Migraine Disorders,0.9,1
+DB12140,Dilmapimod,456.425,3.6,P01375,TNF,Common Migraine,0.7,1
+DB12141,Gilteritinib,552.724,2.79,P30939,HTR1F,Migraine Disorders,0.65,1
+DB12141,Gilteritinib,552.724,2.79,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12147,Erdafitinib,446.555,3.52,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB12163,Sarpogrelate,429.513,1.12,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12177,Eplivanserin,328.387,3.98,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12188,Zicronapine,354.92,5.03,P14416,DRD2,Migraine with Aura,0.65,1
+DB12188,Zicronapine,354.92,5.03,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12193,Lenabasum,400.5509,6.61,P01375,TNF,Migraine Disorders,0.9,1
+DB12193,Lenabasum,400.5509,6.61,P01375,TNF,Common Migraine,0.7,1
+DB12228,Telcagepant,566.523,2.63,P06881,CALCA,Migraine Disorders,1.0,1
+DB12228,Telcagepant,566.523,2.63,P06881,CALCA,Common Migraine,0.7,1
+DB12228,Telcagepant,566.523,2.63,P10092,CALCB,Migraine Disorders,0.75,1
+DB12235,Estetrol,304.3808,1.67,P03372,ESR1,Migraine Disorders,0.9,1
+DB12260,Radiprodil,397.406,3.03,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB12267,Brigatinib,584.1,3.66,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12278,Propiverine,367.4813,4.25,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB12305,Dasotraline,292.2,4.72,P31645,HTT,Cerebral Palsy,0.4,1
+DB12313,Dopexamine,356.5017,2.98,P14416,DRD2,Migraine with Aura,0.65,1
+DB12350,Rostafuroxin,374.521,2.91,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB12350,Rostafuroxin,374.521,2.91,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB12450,Propyl Gallate,212.1993,1.95,P03372,ESR1,Migraine Disorders,0.9,1
+DB12465,Ketanserin,395.434,3.61,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12478,Piribedil,298.346,2.03,P14416,DRD2,Migraine with Aura,0.65,1
+DB12487,Promestriene,328.496,5.41,P03372,ESR1,Migraine Disorders,0.9,1
+DB12518,Raclopride,347.24,2.0,P14416,DRD2,Migraine with Aura,0.65,1
+DB12540,Lecozotan,483.572,3.85,P30939,HTR1F,Migraine Disorders,0.65,1
+DB12548,Sparsentan,592.76,6.06,P25101,EDNRA,Migraine Disorders,0.75,1
+DB12555,Nelotanserin,437.245,4.01,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12598,Nafamostat,347.378,2.52,P01375,TNF,Migraine Disorders,0.9,1
+DB12598,Nafamostat,347.378,2.52,P01375,TNF,Common Migraine,0.7,1
+DB12672,Icaritin,368.385,4.33,P03372,ESR1,Migraine Disorders,0.9,1
+DB12682,Mubritinib,468.48,5.96,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12693,Ritanserin,477.57,5.31,P28223,HTR2A,Migraine Disorders,0.75,1
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,P03886,ND1,Migraine Disorders,0.55,1
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB12710,Perazine,339.5,3.78,P14416,DRD2,Migraine with Aura,0.65,1
+DB12843,Oleandrin,576.727,2.95,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB12843,Oleandrin,576.727,2.95,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB12869,Eliprodil,347.86,4.75,Q13224,GRIN2B,Cerebral Palsy,0.5,1
+DB12875,Mavatrep,422.451,6.28,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB12966,Falnidamol,387.85,2.85,P00533,EGFR,Cerebral Palsy,0.4,1
+DB12978,Pexidartinib,417.82,4.54,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB13025,Tiapride,328.427,0.46,P14416,DRD2,Migraine with Aura,0.65,1
+DB13025,Tiapride,328.427,0.46,P30939,HTR1F,Migraine Disorders,0.65,1
+DB13025,Tiapride,328.427,0.46,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13080,Roluperidone,366.436,2.88,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13094,Pruvanserin,376.435,3.23,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13164,Olmutinib,486.59,5.47,P00533,EGFR,Cerebral Palsy,0.4,1
+DB13182,Daidzein,254.241,2.73,P03372,ESR1,Migraine Disorders,0.9,1
+DB13269,Dichlorobenzyl alcohol,177.02,2.41,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB13269,Dichlorobenzyl alcohol,177.02,2.41,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB13310,Ormeloxifene,457.614,6.03,P03372,ESR1,Migraine Disorders,0.9,1
+DB13345,Dihydroergocristine,611.743,3.83,P30939,HTR1F,Migraine Disorders,0.65,1
+DB13345,Dihydroergocristine,611.743,3.83,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13345,Dihydroergocristine,611.743,3.83,P14416,DRD2,Migraine with Aura,0.65,1
+DB13472,Cyclofenil,364.441,4.86,P03372,ESR1,Migraine Disorders,0.9,1
+DB13511,Clebopride,373.88,2.42,P14416,DRD2,Migraine with Aura,0.65,1
+DB13520,Metergoline,403.526,3.99,P30939,HTR1F,Migraine Disorders,0.65,1
+DB13520,Metergoline,403.526,3.99,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13665,Fluanisone,356.441,3.67,P28223,HTR2A,Migraine Disorders,0.75,1
+DB13665,Fluanisone,356.441,3.67,P14416,DRD2,Migraine with Aura,0.65,1
+DB13746,Bioallethrin,302.414,4.06,P35498,SCN1A,Hemiplegic migraine,0.75,1
+DB13746,Bioallethrin,302.414,4.06,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB13746,Bioallethrin,302.414,4.06,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB13746,Bioallethrin,302.414,4.06,Q13936,CACNA1C,Cerebral Palsy,0.4,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine Disorders,1.0,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Migraine with Aura,0.9,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Hemiplegic migraine,0.75,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,"MIGRAINE,SPORADIC HEMIPLEGIC",0.6,1
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNA1A,Cerebral Palsy,0.4,1
+DB13751,Glycyrrhizic acid,822.942,3.13,P01375,TNF,Migraine Disorders,0.9,1
+DB13751,Glycyrrhizic acid,822.942,3.13,P01375,TNF,Common Migraine,0.7,1
+DB13943,Testosterone cypionate,412.614,6.11,P03372,ESR1,Migraine Disorders,0.9,1
+DB13944,Testosterone enanthate,400.594,6.29,P03372,ESR1,Migraine Disorders,0.9,1
+DB13951,Stanolone acetate,332.484,3.85,P03372,ESR1,Migraine Disorders,0.9,1
+DB13952,Estradiol acetate,314.4186,3.66,P03372,ESR1,Migraine Disorders,0.9,1
+DB13953,Estradiol benzoate,376.488,5.71,P03372,ESR1,Migraine Disorders,0.9,1
+DB13954,Estradiol cypionate,396.5622,6.49,P03372,ESR1,Migraine Disorders,0.9,1
+DB13955,Estradiol dienanthate,496.732,9.06,P03372,ESR1,Migraine Disorders,0.9,1
+DB13956,Estradiol valerate,356.4984,5.78,P03372,ESR1,Migraine Disorders,0.9,1
+DB13981,Nomegestrol acetate,370.489,3.42,P03372,ESR1,Migraine Disorders,0.9,1
+DB14011,Nabiximols,628.938,5.94,P28223,HTR2A,Migraine Disorders,0.75,1
+DB14011,Nabiximols,628.938,5.94,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB14011,Nabiximols,628.938,5.94,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB14011,Nabiximols,628.938,5.94,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB14011,Nabiximols,628.938,5.94,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB14050,Cannabidivarin,286.415,5.44,Q8NER1,TRPV1,Migraine Disorders,0.8,1
+DB14065,Lomerizine,468.545,5.08,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB14123,Menthol,156.269,2.66,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB14123,Menthol,156.269,2.66,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB14174,Dipentamethylenethiuram disulfide,320.55,4.43,P51648,ALDH3A2,Cerebral Palsy,0.4,1
+DB14183,Geraniol,154.253,2.5,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB14183,Geraniol,154.253,2.5,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB14184,Cinnamaldehyde,132.1592,1.98,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB14185,Aripiprazole lauroxil,660.72,9.33,P14416,DRD2,Migraine with Aura,0.65,1
+DB14185,Aripiprazole lauroxil,660.72,9.33,P28223,HTR2A,Migraine Disorders,0.75,1
+DB14187,Hydroxycitronellal,172.2646,1.64,Q7Z2W7,TRPM8,Migraine Disorders,0.8,1
+DB14187,Hydroxycitronellal,172.2646,1.64,Q7Z2W7,TRPM8,Common Migraine,0.5,1
+DB14487,Zinc acetate,183.497,-0.22,P03372,ESR1,Migraine Disorders,0.9,1
+DB14487,Zinc acetate,183.497,-0.22,P15924,DSP,Migraine Disorders,0.4,1
+DB14511,Acetate,59.044,-0.22,P29474,NOS3,Migraine Disorders,0.75,1
+DB14533,Zinc chloride,136.315,0.61,P03372,ESR1,Migraine Disorders,0.9,1
+DB14641,Estriol tripropionate,456.5711,5.57,P03372,ESR1,Migraine Disorders,0.9,1
+DB14840,Ripretinib,510.367,4.39,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB14844,Dordaviprone,386.499,3.05,P14416,DRD2,Migraine with Aura,0.65,1
+DB14904,Pimasertib,431.206,2.32,P36507,MAP2K2,Migraine Disorders,0.4,1
+DB14944,Tarloxotinib,601.87,0.14,P00533,EGFR,Cerebral Palsy,0.4,1
+DB14993,Pyrotinib,583.09,4.93,P00533,EGFR,Cerebral Palsy,0.4,1
+DB15035,Zanubrutinib,471.561,3.42,P00533,EGFR,Cerebral Palsy,0.4,1
+DB15038,Litoxetine,241.334,2.48,P31645,HTT,Cerebral Palsy,0.4,1
+DB15059,Aprocitentan,546.19,2.58,P25101,EDNRA,Migraine Disorders,0.75,1
+DB15288,Etamicastat,311.35,1.69,P09172,DBH,Migraine with Aura,0.65,1
+DB15327,Abivertinib,487.539,4.82,P00533,EGFR,Cerebral Palsy,0.4,1
+DB15348,Ampreloxetine,321.343,4.07,P31645,HTT,Cerebral Palsy,0.4,1
+DB15492,Eticlopride,340.845,2.85,P14416,DRD2,Migraine with Aura,0.65,1
+DB15534,Colchiceine,385.416,1.35,Q71U36,TUBA1A,Cerebral Palsy,0.5,1
+DB15641,Droloxifene,387.523,5.47,P03372,ESR1,Migraine Disorders,0.9,1
+DB15822,Pralsetinib,533.612,3.65,P09619,PDGFRB,Cerebral Palsy,0.4,1
+DB15971,Clorotepine,344.9,4.65,P14416,DRD2,Migraine with Aura,0.65,1
+DB16080,Acolbifene,457.57,4.91,P03372,ESR1,Migraine Disorders,0.9,1
+DB16101,Baicalein,270.24,2.71,P01375,TNF,Migraine Disorders,0.9,1
+DB16101,Baicalein,270.24,2.71,P01375,TNF,Common Migraine,0.7,1
+DB16214,Landipirdine,362.42,2.83,P28223,HTR2A,Migraine Disorders,0.75,1
+DB16216,Lazertinib,554.655,4.55,P00533,EGFR,Cerebral Palsy,0.4,1
+DB16250,Nazartinib,495.02,3.5,P00533,EGFR,Cerebral Palsy,0.4,1
+DB16346,Veliflapon,361.441,4.73,P20292,ALOX5AP,Cerebral Palsy,0.45,1
+DB16351,Volinanserin,373.468,3.59,P28223,HTR2A,Migraine Disorders,0.75,1
+DB16390,Mobocertinib,585.709,5.26,P00533,EGFR,Cerebral Palsy,0.4,1
+DB16404,Carvacrol,150.221,3.43,Q8NET8,TRPV3,Migraine with Aura,0.55,1
+DB16640,Almonertinib,525.657,4.95,P00533,EGFR,Cerebral Palsy,0.4,1
+DB16640,Almonertinib,525.657,4.95,Q504U8,EGFR,Cerebral Palsy,0.4,1
+DB16690,Tegoprazan,387.387,2.32,P50993,ATP1A2,Migraine with Aura,0.85,1
+DB16690,Tegoprazan,387.387,2.32,P50993,ATP1A2,Hemiplegic migraine,0.75,1
+DB16768,Lavendustin A,381.384,4.45,P00533,EGFR,Cerebral Palsy,0.4,1
+DB16927,S-Apomorphine,267.328,2.88,P14416,DRD2,Migraine with Aura,0.65,1
+DB17056,Spiperone,395.478,3.07,P28223,HTR2A,Migraine Disorders,0.75,1
+DB17056,Spiperone,395.478,3.07,P14416,DRD2,Migraine with Aura,0.65,1
+DB17602,Acecainide,277.368,1.02,Q14524,SCN5A,Migraine Disorders,0.5,1
+DB18046,Docarpamine,470.54,2.49,P14416,DRD2,Migraine with Aura,0.65,1
+DB18267,Ferroheme,616.499,6.58,P29474,NOS3,Migraine Disorders,0.75,1
+DB18736,Celastrol,450.619,5.33,P01375,TNF,Migraine Disorders,0.9,1
+DB18736,Celastrol,450.619,5.33,P01375,TNF,Common Migraine,0.7,1
+DB06660,Saredutant,552.54,5.25,P21452,TAC2R,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,Q93050,VPP1,Migraine Disorders,0.0,0
+DB05562,Naluzotan,450.64,2.53,P08908,ADRBRL1,Cerebral Palsy,0.0,0
+DB06436,Semaxanib,238.2845,2.98,P16234,PDGFRA,Migraine Disorders,0.0,0
+DB09238,Manidipine,610.711,5.19,Q13936,CACH2,Migraine Disorders,0.0,0
+DB11629,Laropiprant,435.89,3.87,P43088,PTGFR,Migraine Disorders,0.0,0
+DB12500,Fedratinib,524.678,4.64,P23458,JAK1,Cerebral Palsy,0.0,0
+DB04620,Cycloleucine,129.157,-1.8,Q05586,NMDAR1,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,Q96PR1,KCNC2,Cerebral Palsy,0.0,0
+DB11693,Voclosporin,1214.646,3.78,P49069,CAML,Migraine Disorders,0.0,0
+DB17472,Pirtobrutinib,479.436,3.35,Q06187,BPK,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P21709,EPHA1,Migraine Disorders,0.0,0
+DB03310,Glutathione disulfide,612.631,-10.0,P07203,GPX1,Migraine Disorders,0.0,0
+DB11963,Dacomitinib,469.939,4.71,P04626,NEU,Migraine Disorders,0.0,0
+DB03017,Lauric acid,200.3178,4.48,Q07869,NR1C1,Migraine Disorders,0.0,0
+DB14128,Nadide,663.4251,-11.0,P14061,EDHB17,Migraine Disorders,0.0,0
+DB00171,ATP,507.181,-5.4,P35626,ADRBK2,Cerebral Palsy,0.0,0
+DB14128,Nadide,663.4251,-11.0,P53004,BVR,Cerebral Palsy,0.0,0
+DB03496,Alvocidib,401.84,2.09,Q00535,CDKN5,Cerebral Palsy,0.0,0
+DB09047,Finafloxacin,398.394,-1.1,P11388,TOP2,Migraine Disorders,0.0,0
+DB15106,Surufatinib,480.59,3.17,P17948,FRT,Migraine Disorders,0.0,0
+DB00463,Metharbital,198.2191,0.94,O14764,GABRD,Cerebral Palsy,0.0,0
+DB03120,p-Toluenesulfonic acid,172.202,1.67,P09668,CPSB,Cerebral Palsy,0.0,0
+DB05424,Canertinib,485.938,3.9,P00533,ERBB1,Migraine Disorders,0.0,0
+DB00171,ATP,507.181,-5.4,P36896,ACVRLK4,Migraine Disorders,0.0,0
+DB00603,Medroxyprogesterone acetate,386.5244,4.13,P31644,GABRA5,Cerebral Palsy,0.0,0
+DB08849,Nipecotic acid,129.159,-2.4,P48066,GABT3,Migraine Disorders,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P04271,S100B,Migraine Disorders,0.0,0
+DB00970,Dactinomycin,1255.417,-0.097,P11388,TOP2,Migraine Disorders,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,Q99653,CHP1,Migraine Disorders,0.0,0
+DB04076,Hypoxanthine,136.1115,-0.36,P00491,PNP,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,P98170,IAP3,Migraine Disorders,0.0,0
+DB01520,Tenocyclidine,249.415,4.4,Q8TCU5,GRIN3A,Cerebral Palsy,0.0,0
+DB00188,Bortezomib,384.237,1.53,P28074,MB1,Cerebral Palsy,0.0,0
+DB00131,Adenosine phosphate,347.2212,-4.7,P54646,AMPK,Migraine Disorders,0.0,0
+DB01200,Bromocriptine,654.595,3.89,P34969,HTR7,Cerebral Palsy,0.0,0
+DB08954,Ifenprodil,325.4446,3.57,P48051,KATP2,Migraine Disorders,0.0,0
+DB00603,Medroxyprogesterone acetate,386.5244,4.13,P03372,ESR,Migraine Disorders,0.0,0
+DB12463,Semagacestat,361.442,0.39,Q9NZ42,PEN2,Migraine Disorders,0.0,0
+DB01565,Dihydromorphine,287.3535,1.08,O60858,RFP2,Cerebral Palsy,0.0,0
+DB00398,Sorafenib,464.825,4.34,P17948,FRT,Cerebral Palsy,0.0,0
+DB00801,Halazepam,352.738,4.03,P31644,GABRA5,Cerebral Palsy,0.0,0
+DB06144,Sertindole,440.941,4.15,P28223,HTR2,Cerebral Palsy,0.0,0
+DB01238,Aripiprazole,448.385,4.9,P35372,MOR1,Migraine Disorders,0.0,0
+DB01239,Chlorprothixene,315.86,5.07,P08908,ADRB2RL1,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,Q8TD30,GPT2,Migraine Disorders,0.0,0
+DB02110,Protoporphyrin Ix Containing Co,619.5755,7.37,P99999,CYC,Migraine Disorders,0.0,0
+DB00199,Erythromycin,733.9268,2.6,O43193,MLNR,Migraine Disorders,0.0,0
+DB01184,Domperidone,425.911,2.9,P35462,DRD3,Cerebral Palsy,0.0,0
+DB17097,Vorasidenib,414.74,5.25,O75874,IDH1,Migraine Disorders,0.0,0
+DB05169,AT9283,381.44,0.48,Q96GD4,AIM1,Cerebral Palsy,0.0,0
+DB01239,Chlorprothixene,315.86,5.07,P08172,CHRM2,Migraine Disorders,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,Q92952,SK,Migraine Disorders,0.0,0
+DB01791,Piclamilast,381.253,4.09,P27815,DPDE2,Migraine Disorders,0.0,0
+DB13951,Stanolone acetate,332.484,3.85,P08235,NR3C2,Migraine Disorders,0.0,0
+DB07905,Hypothemycin,378.377,1.63,P28482,PRKM1,Cerebral Palsy,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,Q9P0X4,KIAA1120,Cerebral Palsy,0.0,0
+DB02709,Resveratrol,228.2433,3.4,Q86T13,EGFR5,Migraine Disorders,0.0,0
+DB01429,Aprindine,322.487,4.99,P0DP23,CAM,Migraine Disorders,0.0,0
+DB00867,Ritodrine,287.359,1.82,Q9NPA1,KCNMB3,Cerebral Palsy,0.0,0
+DB00241,Butalbital,224.2563,1.59,P48169,GABRA4,Migraine Disorders,0.0,0
+DB02929,K201 free base,424.599,4.03,P08758,ENX2,Migraine Disorders,0.0,0
+DB13005,Rebastinib,553.5868,5.27,P00519,ABL,Cerebral Palsy,0.0,0
+DB13951,Stanolone acetate,332.484,3.85,P14061,EDHB17,Cerebral Palsy,0.0,0
+DB14672,Oxazepam acetate,328.75,3.36,P78334,GABRE,Cerebral Palsy,0.0,0
+DB00734,Risperidone,410.4845,2.63,P18825,ADRA2L2,Migraine Disorders,0.0,0
+DB01136,Carvedilol,406.4742,3.42,P15692,VEGFA,Migraine Disorders,0.0,0
+DB05351,Dexlansoprazole,369.36,3.03,P20648,ATP4A,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,O43677,NDUFC1,Migraine Disorders,0.0,0
+DB15588,Ursolic acid,456.711,6.58,P01112,HRAS,Migraine Disorders,0.0,0
+DB03900,tert-butanol,74.1216,0.54,P50579,METAP2,Migraine Disorders,0.0,0
+DB01489,Camazepam,371.818,3.34,P14867,GABRA1,Migraine Disorders,0.0,0
+DB13953,Estradiol benzoate,376.488,5.71,Q92731,NR3A2,Migraine Disorders,0.0,0
+DB00867,Ritodrine,287.359,1.82,O75185,SPCA2,Migraine Disorders,0.0,0
+DB06217,Vernakalant,349.471,2.51,Q12809,ERG,Cerebral Palsy,0.0,0
+DB13064,Tramazoline,215.3,2.73,P08913,ADRAR,Cerebral Palsy,0.0,0
+DB01105,Sibutramine,279.848,5.2,Q01959,SLC6A3,Cerebral Palsy,0.0,0
+DB00191,Phentermine,149.2328,2.08,P21397,MAOA,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P53350,PLK,Cerebral Palsy,0.0,0
+DB09099,Somatostatin,1637.9,-8.2,P35346,SSTR5,Migraine Disorders,0.0,0
+DB00746,Deferoxamine,560.684,-3.4,P05067,APP,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,O00222,MGLUR8,Migraine Disorders,0.0,0
+DB04132,S-Hexylglutathione,391.483,-2.4,P0CG29,GSTT2,Migraine Disorders,0.0,0
+DB04884,Dapoxetine,305.4134,4.67,P28335,HTR2C,Cerebral Palsy,0.0,0
+DB00228,Enflurane,184.492,2.8,Q01668,CACN4,Migraine Disorders,0.0,0
+DB15949,Raubasine,352.434,2.55,P08588,ADRB1R,Migraine Disorders,0.0,0
+DB01054,Nitrendipine,360.3612,2.17,Q9NPA1,KCNMB3,Migraine Disorders,0.0,0
+DB13955,Estradiol dienanthate,496.732,9.06,P37059,SDR9C2,Cerebral Palsy,0.0,0
+DB07795,Fisetin,286.2363,1.81,P49327,FAS,Cerebral Palsy,0.0,0
+DB12209,Tirasemtiv,230.271,2.3,P02585,TNNC2,Cerebral Palsy,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,Q01668,CACNL1A2,Migraine Disorders,0.0,0
+DB06182,Talabostat,214.07,-0.2,Q6V1X1,DPRP1,Migraine Disorders,0.0,0
+DB17299,p-Toluenesulfonamide,171.21,1.09,Q16790,G250,Cerebral Palsy,0.0,0
+DB14993,Pyrotinib,583.09,4.93,P00533,EGFR,Migraine Disorders,0.0,0
+DB08889,Carfilzomib,719.9099,4.2,P28074,X,Cerebral Palsy,0.0,0
+DB00131,Adenosine phosphate,347.2212,-4.7,Q9Y478,PRKAB1,Cerebral Palsy,0.0,0
+DB00127,Spermine,202.3402,-1.5,Q9NWM0,UNQ3039/PRO9854,Cerebral Palsy,0.0,0
+DB12332,Rucaparib,323.371,2.45,P09874,PARP1,Cerebral Palsy,0.0,0
+DB00414,Acetohexamide,324.395,1.81,P48048,KCNJ1,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P31943,HNRPH1,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P20851,C4BPB,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P03372,ESR1,Cerebral Palsy,0.0,0
+DB12263,Begacestat,391.73,2.42,Q96BI3,PSF,Cerebral Palsy,0.0,0
+DB02010,Staurosporine,466.531,3.97,P05129,PKCG,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,Q6MZM0,HEPHL1,Cerebral Palsy,0.0,0
+DB08964,Gemeprost,394.552,4.71,P43116,PTGER2,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,O15304,SIVA,Cerebral Palsy,0.0,0
+DB01268,Sunitinib,398.4738,2.93,P17948,VEGFR1,Migraine Disorders,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,Q96I15,SCLY,Migraine Disorders,0.0,0
+DB16101,Baicalein,270.24,2.71,P09917,ALOX5,Cerebral Palsy,0.0,0
+DB00276,Amsacrine,393.459,3.16,Q12809,KCNH2,Cerebral Palsy,0.0,0
+DB12404,Remimazolam,439.313,3.75,P18507,GABRG2,Migraine Disorders,0.0,0
+DB04466,SR12813,504.5336,6.75,P04035,HMGCR,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P42345,FRAP,Migraine Disorders,0.0,0
+DB01262,Decitabine,228.2053,-2.2,Q9UBN7,JM21,Cerebral Palsy,0.0,0
+DB00173,Adenine,135.1267,-0.57,Q13126,MSAP,Migraine Disorders,0.0,0
+DB00412,Rosiglitazone,357.427,2.45,Q03181,NR1C2,Migraine Disorders,0.0,0
+DB01373,Calcium,40.078,-0.57,P98194,HUSSY-28,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P49821,UQOR1,Migraine Disorders,0.0,0
+DB13956,Estradiol valerate,356.4984,5.78,Q14457,GT197,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P07498,CSN10,Migraine Disorders,0.0,0
+DB02482,Phosphonothreonine,199.0991,-2.7,Q04759,PRKCQ,Cerebral Palsy,0.0,0
+DB04522,Dexfosfoserine,185.0725,-3.2,Q9UL54,PSK,Migraine Disorders,0.0,0
+DB04879,Vatalanib,346.813,4.15,P17948,FRT,Migraine Disorders,0.0,0
+DB00481,Raloxifene,473.583,5.46,P04155,TFF1,Migraine Disorders,0.0,0
+DB09017,Brotizolam,393.689,3.9,P18507,GABRG2,Cerebral Palsy,0.0,0
+DB11969,Uprosertib,429.25,2.59,Q9Y243,AKT3,Cerebral Palsy,0.0,0
+DB01161,Chloroprocaine,270.755,2.48,Q99250,SCN2A2,Cerebral Palsy,0.0,0
+DB03496,Alvocidib,401.84,2.09,P50613,CDK7,Migraine Disorders,0.0,0
+DB16825,Itanapraced,325.16,5.24,Q9NZ42,PEN2,Cerebral Palsy,0.0,0
+DB06159,Rubitecan,393.355,1.16,P11387,TOP1,Cerebral Palsy,0.0,0
+DB09462,Glycerin,92.0938,-1.8,O14717,TRDMT1,Cerebral Palsy,0.0,0
+DB00574,Fenfluramine,231.2573,3.47,P28221,HTRL,Migraine Disorders,0.0,0
+DB09235,Efonidipine,631.666,5.44,Q9UBN1,CACNG4,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P54764,EPHA4,Migraine Disorders,0.0,0
+DB01251,Gliquidone,527.632,4.14,Q15842,KCNJ8,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,Q8N8Y2,ATP6V0D2,Migraine Disorders,0.0,0
+DB00127,Spermine,202.3402,-1.5,Q16790,CA9,Cerebral Palsy,0.0,0
+DB09237,Levamlodipine,408.88,1.64,P35228,NOS2A,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P51884,LDC,Migraine Disorders,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P0DP25,CAMC,Cerebral Palsy,0.0,0
+DB11186,Pentoxyverine,333.472,3.97,P35498,SCN1,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,Q05940,SVMT,Cerebral Palsy,0.0,0
+DB00143,Glutathione,307.323,-4.9,Q99735,GST2,Cerebral Palsy,0.0,0
+DB00653,Magnesium sulfate,120.368,-0.84,Q01668,CACNA1D,Cerebral Palsy,0.0,0
+DB14672,Oxazepam acetate,328.75,3.36,P14867,GABRA1,Cerebral Palsy,0.0,0
+DB01110,Miconazole,416.129,5.96,P63252,KCNJ2,Migraine Disorders,0.0,0
+DB11651,Dactolisib,469.548,5.65,P48736,PIK3CG,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P08697,PLI,Cerebral Palsy,0.0,0
+DB15327,Abivertinib,487.539,4.82,Q06187,BPK,Cerebral Palsy,0.0,0
+DB01296,Glucosamine,179.1711,-3.0,P01584,IL1B,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P14550,ALR,Cerebral Palsy,0.0,0
+DB01436,Alfacalcidol,400.6371,5.82,O15528,CYP27B1,Migraine Disorders,0.0,0
+DB12961,Leukotriene B4,336.4657,4.13,Q9NPC1,BLTR2,Cerebral Palsy,0.0,0
+DB00176,Fluvoxamine,318.34,2.8,Q12809,HERG,Migraine Disorders,0.0,0
+DB06677,Clazosentan,577.58,2.83,P25101,EDNRA,Cerebral Palsy,0.0,0
+DB00126,Ascorbic acid,176.1241,-1.9,Q32P28,LEPRE1,Cerebral Palsy,0.0,0
+DB13125,Lusutrombopag,591.54,8.56,P40238,TPOR,Migraine Disorders,0.0,0
+DB05009,Apadenoson,486.529,0.89,P29274,ADORA2A,Migraine Disorders,0.0,0
+DB15499,Cerdulatinib,445.54,1.39,P23458,JAK1,Cerebral Palsy,0.0,0
+DB14185,Aripiprazole lauroxil,660.72,9.33,P28221,HTRL,Migraine Disorders,0.0,0
+DB00129,Ornithine,132.161,-3.7,Q9Y619,SLC25A15,Migraine Disorders,0.0,0
+DB11752,Bryostatin 1,905.044,5.04,P35354,PTGS2,Migraine Disorders,0.0,0
+DB00683,Midazolam,325.767,3.97,Q99928,GABRG3,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9NSY1,BMP2K,Migraine Disorders,0.0,0
+DB08846,Ellagic acid,302.1926,2.32,P0DMV9,HSPA1B,Migraine Disorders,0.0,0
+DB00482,Celecoxib,381.372,4.01,P35354,COX2,Cerebral Palsy,0.0,0
+DB11758,Cenicriviroc,696.95,7.57,P51681,CMKBR5,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,Q92506,RING2,Cerebral Palsy,0.0,0
+DB11712,Tezacaftor,520.505,4.03,P13569,CFTR,Cerebral Palsy,0.0,0
+DB14935,Serabelisib,363.377,0.61,P42336,PIK3CA,Cerebral Palsy,0.0,0
+DB00909,Zonisamide,212.226,0.11,Q9UI33,SCN12A,Cerebral Palsy,0.0,0
+DB00525,Tolnaftate,307.409,5.75,Q14534,SQLE,Cerebral Palsy,0.0,0
+DB01254,Dasatinib,488.006,4.01,Q06187,AGMX1,Cerebral Palsy,0.0,0
+DB02731,Ethylmercurithiosalicylic acid,382.83,2.35,P55809,OXCT1,Cerebral Palsy,0.0,0
+DB09238,Manidipine,610.711,5.19,Q02641,CACNLB1,Migraine Disorders,0.0,0
+DB14541,Hydrocortisone cypionate,486.649,4.02,P14060,HSD3B1,Cerebral Palsy,0.0,0
+DB00136,Calcitriol,416.6365,4.35,P31260,HOX1H,Migraine Disorders,0.0,0
+DB17832,Tinlarebant,456.417,2.52,P02753,RBP4,Cerebral Palsy,0.0,0
+DB00193,Tramadol,263.381,2.45,O15399,GluN2D,Cerebral Palsy,0.0,0
+DB06040,Filanesib,420.48,4.08,P52732,TRIP5,Cerebral Palsy,0.0,0
+DB11813,Mipsagargin,1409.541,-1.1,Q04609,FOLH1,Migraine Disorders,0.0,0
+DB05212,HE3286,330.468,1.8,Q00653,NFKB2,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9UKE5,TNIK,Migraine Disorders,0.0,0
+DB00228,Enflurane,184.492,2.8,P18507,GABRG2,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P51693,APLP1,Cerebral Palsy,0.0,0
+DB00179,Masoprocol,302.3649,4.76,P04626,NEU,Cerebral Palsy,0.0,0
+DB07919,Harmine,212.2472,1.85,Q13627,DYRK,Cerebral Palsy,0.0,0
+DB02757,Pyrazole,68.0773,0.28,P03372,ESR,Cerebral Palsy,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P28676,GCA,Migraine Disorders,0.0,0
+DB01349,Tasosartan,411.4591,4.18,P50052,AGTR2,Cerebral Palsy,0.0,0
+DB03496,Alvocidib,401.84,2.09,P06493,P34CDC2,Migraine Disorders,0.0,0
+DB00121,Biotin,244.311,0.32,O00763,ACCB,Cerebral Palsy,0.0,0
+DB01320,Fosphenytoin,362.2739,1.67,Q14524,SCN5A,Cerebral Palsy,0.0,0
+DB05399,Succinobucol,616.914,10.31,P19320,VCAM1,Migraine Disorders,0.0,0
+DB05119,Rilapladib,735.81,8.08,P04054,PPLA2,Cerebral Palsy,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,P00505,KYAT4,Migraine Disorders,0.0,0
+DB00731,Nateglinide,317.429,4.03,Q09428,HRINS,Cerebral Palsy,0.0,0
+DB01577,Metamfetamine,149.2328,2.24,P08913,ADRA2R,Cerebral Palsy,0.0,0
+DB04795,Thenoyltrifluoroacetone,222.184,2.8,P31040,SDHA,Cerebral Palsy,0.0,0
+DB04216,Quercetin,302.2357,2.16,P17676,PP9092,Migraine Disorders,0.0,0
+DB12946,DPCPX,304.394,2.74,P30542,ADORA1,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P29622,PI4,Cerebral Palsy,0.0,0
+DB00721,Procaine,236.3101,1.88,P47712,PLA2G4A,Cerebral Palsy,0.0,0
+DB06137,Tirbanibulin,431.536,3.21,P07437,TUBB,Migraine Disorders,0.0,0
+DB17026,Ellipticine,246.313,3.89,P11388,TOP2,Cerebral Palsy,0.0,0
+DB00874,Guaifenesin,198.2158,0.34,Q12879,NMDAR2A,Migraine Disorders,0.0,0
+DB00128,Aspartic acid,133.1027,-3.5,P61626,LZM,Cerebral Palsy,0.0,0
+DB14541,Hydrocortisone cypionate,486.649,4.02,P80365,HSD11K,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q8N4C8,B55,Cerebral Palsy,0.0,0
+DB12543,Samidorphan,370.449,0.29,P41145,OPRK,Migraine Disorders,0.0,0
+DB11743,Ipatasertib,457.996,2.92,P31749,RAC,Migraine Disorders,0.0,0
+DB00315,Zolmitriptan,287.3568,2.04,P08908,ADRBRL1,Cerebral Palsy,0.0,0
+DB05383,Pimagedine,74.0851,-1.5,P35228,NOS2A,Migraine Disorders,0.0,0
+DB12486,Elobixibat,695.89,5.83,Q12908,NTCP2,Cerebral Palsy,0.0,0
+DB09116,Calcium carbimide,80.103,-0.25,P48448,ALDH8,Cerebral Palsy,0.0,0
+DB01352,Aprobarbital,210.2298,1.14,P42262,GRIA2,Migraine Disorders,0.0,0
+DB14924,Ritlecitinib,285.351,1.47,P42681,PTK4,Cerebral Palsy,0.0,0
+DB02107,Leucine - Reduced Carbonyl,101.19,1.4,Q6UWN8,SPINK6,Migraine Disorders,0.0,0
+DB05928,Dovitinib,392.438,1.35,O75469,NR1I2,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,P37840,SNCA,Migraine Disorders,0.0,0
+DB00761,Potassium chloride,74.551,0.2,Q9H2X9,KIAA1176,Migraine Disorders,0.0,0
+DB00128,Aspartic acid,133.1027,-3.5,P22234,PAIS,Migraine Disorders,0.0,0
+DB01593,Zinc,65.409,0.16,P29622,PI4,Cerebral Palsy,0.0,0
+DB06442,Avasimibe,501.73,8.67,P23141,CES1,Migraine Disorders,0.0,0
+DB02857,Guanosine,283.2407,-2.7,P00491,PNP,Cerebral Palsy,0.0,0
+DB13014,Hypericin,504.4432,7.7,P08263,GSTA1,Cerebral Palsy,0.0,0
+DB05475,Golotimod,333.3392,-2.0,O00206,TLR4,Cerebral Palsy,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q6IB77,GLYAT,Cerebral Palsy,0.0,0
+DB09202,Cirazoline,216.284,1.67,P18825,ADRA2RL2,Migraine Disorders,0.0,0
+DB02846,L-thioproline,133.169,-2.7,P08758,ANX5,Migraine Disorders,0.0,0
+DB03214,Vinylglycine,101.1039,-2.5,Q96RQ9,FIG1,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,Q16280,CNCG2,Cerebral Palsy,0.0,0
+DB09289,Tianeptine,436.952,1.54,P35372,MOR1,Cerebral Palsy,0.0,0
+DB09235,Efonidipine,631.666,5.44,O00305,CACNB4,Cerebral Palsy,0.0,0
+DB00118,Ademetionine,398.44,-5.3,P17707,AMD1,Cerebral Palsy,0.0,0
+DB01392,Yohimbine,354.4427,2.1,P35462,DRD3,Migraine Disorders,0.0,0
+DB12116,Epigallocatechin gallate,458.3717,3.08,P40763,STAT3,Migraine Disorders,0.0,0
+DB12278,Propiverine,367.4813,4.25,Q13936,CACN2,Cerebral Palsy,0.0,0
+DB16101,Baicalein,270.24,2.71,P01375,TNFSF2,Migraine Disorders,0.0,0
+DB06732,beta-Naphthoflavone,272.2974,3.96,P03372,NR3A1,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P57078,DIK,Cerebral Palsy,0.0,0
+DB00734,Risperidone,410.4845,2.63,P08908,ADRB2RL1,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9HBH9,MNK2,Cerebral Palsy,0.0,0
+DB01107,Methyprylon,183.2475,1.88,P78334,GABRE,Migraine Disorders,0.0,0
+DB00312,Pentobarbital,226.2722,1.89,Q14957,GRIN2C,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,Q13488,TCIRG1,Migraine Disorders,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P08648,FNRA,Cerebral Palsy,0.0,0
+DB09229,Aranidipine,388.376,1.62,P35368,ADRA1B,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P02649,APOE,Cerebral Palsy,0.0,0
+DB07870,Haloxyfop-P,361.7,4.22,O00763,ACC2,Migraine Disorders,0.0,0
+DB00555,Lamotrigine,256.091,1.93,P08588,B1AR,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,O00519,FAAH,Migraine Disorders,0.0,0
+DB14065,Lomerizine,468.545,5.08,P08183,MDR1,Cerebral Palsy,0.0,0
+DB06819,Phenylbutyric acid,164.2011,2.5,Q9UBN7,KIAA0901,Migraine Disorders,0.0,0
+DB09204,Arotinolol,371.53,2.54,P35348,ADRA1A,Migraine Disorders,0.0,0
+DB16217,Leniolisib,450.466,2.01,O00329,PIK3CD,Migraine Disorders,0.0,0
+DB01273,Varenicline,211.268,1.01,P32297,NACHRA3,Migraine Disorders,0.0,0
+DB01196,Estramustine,440.403,5.1,P03372,NR3A1,Migraine Disorders,0.0,0
+DB18515,Revumenib,630.82,3.37,O00255,MEN1,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9UQB9,AIRK3,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,P23975,SLC6A5,Migraine Disorders,0.0,0
+DB04599,Aniracetam,219.2365,1.11,P42263,GRIA3,Migraine Disorders,0.0,0
+DB04728,Lividomycin A,761.7697,-9.4,O14746,TERT,Migraine Disorders,0.0,0
+DB00171,ATP,507.181,-5.4,P13569,CFTR,Cerebral Palsy,0.0,0
+DB01411,Pranlukast,481.512,4.67,Q9Y271,CYSLTR1,Cerebral Palsy,0.0,0
+DB12412,Gemigliptin,489.37,1.72,P27487,CD26,Cerebral Palsy,0.0,0
+DB01588,Prazepam,324.804,3.86,P78334,GABRE,Migraine Disorders,0.0,0
+DB08804,Nandrolone decanoate,428.6472,7.32,P28222,HTR1B,Migraine Disorders,0.0,0
+DB05284,CA4P,334.3637,2.34,P07437,OK/SW-cl.56,Cerebral Palsy,0.0,0
+DB00374,Treprostinil,390.5131,4.0,P43119,PTGIR,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q7L7X3,KIAA1361,Migraine Disorders,0.0,0
+DB09237,Levamlodipine,408.88,1.64,Q13936,CACNL1A1,Cerebral Palsy,0.0,0
+DB17549,Alrizomadlin,642.59,3.9,Q00987,MDM2,Cerebral Palsy,0.0,0
+DB01186,Pergolide,314.488,4.23,P28221,HTR1DA,Migraine Disorders,0.0,0
+DB04552,Niflumic acid,282.218,3.21,P23219,COX1,Migraine Disorders,0.0,0
+DB01901,Sucrosofate,982.802,-4.1,P21802,BEK,Cerebral Palsy,0.0,0
+DB06469,Lestaurtinib,439.471,2.86,P36888,FLT3,Cerebral Palsy,0.0,0
+DB11755,Tetrahydrocannabivarin,286.415,5.06,Q9Y5S1,VRL,Migraine Disorders,0.0,0
+DB00189,Ethchlorvynol,144.6,1.62,Q9UN88,GABRQ,Cerebral Palsy,0.0,0
+DB12378,Apricoxib,356.44,3.82,P35354,PTGS2,Migraine Disorders,0.0,0
+DB02587,Colforsin,410.5012,1.36,P28482,MAPK1,Cerebral Palsy,0.0,0
+DB00170,Menadione,172.18,1.89,Q9BQB6,MSTP576,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,Q99497,PARK7,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,P37840,NACP,Migraine Disorders,0.0,0
+DB12714,Nerispirdine,283.35,3.87,Q12809,ERG,Cerebral Palsy,0.0,0
+DB04743,Nimesulide,308.31,1.79,P35354,COX2,Migraine Disorders,0.0,0
+DB01215,Estazolam,294.738,2.9,P47869,GABRA2,Migraine Disorders,0.0,0
+DB00622,Nicardipine,479.525,3.56,Q9P0X4,KIAA1120,Cerebral Palsy,0.0,0
+DB00402,Eszopiclone,388.808,0.52,P30536,MBR,Migraine Disorders,0.0,0
+DB02187,Equilin,268.3502,3.9,P14061,EDH17B2,Cerebral Palsy,0.0,0
+DB01956,Taurine,125.147,-2.6,P48169,GABRA4,Cerebral Palsy,0.0,0
+DB15581,Chrysin,254.2375,3.01,P11511,CYP19,Migraine Disorders,0.0,0
+DB00160,Alanine,89.0932,-2.8,Q16719,KYNU,Migraine Disorders,0.0,0
+DB12105,Imagabalin,173.256,-0.61,P54289,CCHL2A,Migraine Disorders,0.0,0
+DB12742,Amuvatinib,447.51,3.52,P07949,RET,Migraine Disorders,0.0,0
+DB00870,Suprofen,260.308,3.53,P23219,COX1,Cerebral Palsy,0.0,0
+DB09061,Cannabidiol,314.469,6.33,O75311,GLRA3,Cerebral Palsy,0.0,0
+DB04331,Monastrol,292.353,1.83,P52732,TRIP5,Cerebral Palsy,0.0,0
+DB00605,Sulindac,356.411,2.93,O60218,AKR1B10,Migraine Disorders,0.0,0
+DB12714,Nerispirdine,283.35,3.87,Q12809,HERG,Cerebral Palsy,0.0,0
+DB01018,Guanfacine,246.093,1.74,P18089,ADRA2B,Cerebral Palsy,0.0,0
+DB12184,Gepirone,359.474,1.35,P08908,HTR1A,Cerebral Palsy,0.0,0
+DB06582,Dextofisopam,382.46,3.83,P30536,BZRP,Migraine Disorders,0.0,0
+DB14067,Dofequidar,481.596,3.95,P08183,ABCB1,Migraine Disorders,0.0,0
+DB00346,Alfuzosin,389.4488,1.19,P25100,ADRA1D,Cerebral Palsy,0.0,0
+DB12847,Pyroxamide,265.313,0.79,Q9UKV0,HDAC7B,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,P30837,ALDHX,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,P39086,GRIK1,Migraine Disorders,0.0,0
+DB01782,Pyrazolanthrone,220.2261,2.82,P53779,JNK3A,Migraine Disorders,0.0,0
+DB12332,Rucaparib,323.371,2.45,Q9Y6F1,ADPRT3,Cerebral Palsy,0.0,0
+DB11783,Imidapril,405.4449,-0.23,P12821,ACE,Cerebral Palsy,0.0,0
+DB04871,Lorcaserin,195.69,2.83,P28335,HTR2C,Cerebral Palsy,0.0,0
+DB11694,Ilorasertib,488.54,3.72,Q96GD4,AIRK2,Cerebral Palsy,0.0,0
+DB01195,Flecainide,414.3427,3.19,Q92736,RYR2,Migraine Disorders,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P03372,NR3A1,Migraine Disorders,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P16050,ALOX15,Cerebral Palsy,0.0,0
+DB04156,Aspartate beryllium trifluoride,198.103,-3.5,Q9GZU7,NIF3,Cerebral Palsy,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q14330,GPR18,Cerebral Palsy,0.0,0
+DB01589,Quazepam,386.794,5.06,P31644,GABRA5,Migraine Disorders,0.0,0
+DB01069,Promethazine,284.419,4.29,Q8NCM2,KCNH5,Cerebral Palsy,0.0,0
+DB00270,Isradipine,371.3871,2.0,Q13698,CACN1,Migraine Disorders,0.0,0
+DB14904,Pimasertib,431.206,2.32,P46734,PRKMK3,Migraine Disorders,0.0,0
+DB00179,Masoprocol,302.3649,4.76,P04626,MLN19,Cerebral Palsy,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P0DP24,CALM2,Cerebral Palsy,0.0,0
+DB01645,Genistein,270.2369,3.08,P31749,AKT1,Cerebral Palsy,0.0,0
+DB08231,Myristic acid,228.3709,5.37,P15151,PVR,Cerebral Palsy,0.0,0
+DB03929,D-Serine,105.0926,-3.9,P23415,GLRA1,Migraine Disorders,0.0,0
+DB08846,Ellagic acid,302.1926,2.32,P35218,CA5,Migraine Disorders,0.0,0
+DB06374,Elacestrant,458.646,6.23,P03372,ESR,Migraine Disorders,0.0,0
+DB06176,Romidepsin,540.69,1.08,Q9UKV0,HDAC7B,Migraine Disorders,0.0,0
+DB04326,Dihydroxyacetone phosphate,170.0578,-1.7,P04075,ALDA,Migraine Disorders,0.0,0
+DB03934,Zinc protoporphyrin,626.03,6.58,P99999,CYC,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P08758,ANX5,Cerebral Palsy,0.0,0
+DB13437,Medazepam,270.757,4.21,P48169,GABRA4,Migraine Disorders,0.0,0
+DB01536,Androstenedione,286.4085,3.93,P42330,HSD17B5,Cerebral Palsy,0.0,0
+DB01233,Metoclopramide,299.796,1.4,P11229,CHRM1,Cerebral Palsy,0.0,0
+DB00243,Ranolazine,427.5365,2.83,Q9UI33,SCN11A,Migraine Disorders,0.0,0
+DB00312,Pentobarbital,226.2722,1.89,P43681,CHRNA4,Cerebral Palsy,0.0,0
+DB00135,Tyrosine,181.1885,-1.5,P07101,TH,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,Q16836,SCHAD,Cerebral Palsy,0.0,0
+DB01593,Zinc,65.409,0.16,P29372,ANPG,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,O75340,PDCD6,Cerebral Palsy,0.0,0
+DB00149,Leucine,131.1729,-1.6,P54687,BCT1,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,Q16568,CARTPT,Migraine Disorders,0.0,0
+DB06436,Semaxanib,238.2845,2.98,P17948,VEGFR1,Cerebral Palsy,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P20674,COX5A,Cerebral Palsy,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P21918,DRD1L2,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q13555,CAMK2G,Cerebral Palsy,0.0,0
+DB00956,Hydrocodone,299.3642,1.96,P41143,OPRD,Cerebral Palsy,0.0,0
+DB04797,Triazolopyridine,322.3363,2.85,Q16539,CSBP,Migraine Disorders,0.0,0
+DB02482,Phosphonothreonine,199.0991,-2.7,P50613,CAK1,Migraine Disorders,0.0,0
+DB01501,Difenoxin,424.5341,2.65,P35372,OPRM1,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,P13945,ADRB3R,Migraine Disorders,0.0,0
+DB06641,Perifosine,461.668,3.15,P17252,PRKCA,Cerebral Palsy,0.0,0
+DB11845,Lucitanib,443.503,2.97,P11362,HBGFR,Cerebral Palsy,0.0,0
+DB14511,Acetate,59.044,-0.22,Q9UNI1,ELA1,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,P54687,BCAT1,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,Q15904,ATP6AP1,Cerebral Palsy,0.0,0
+DB02868,Deacetoxyvinzolidine,826.419,5.72,P0DP24,CALM2,Cerebral Palsy,0.0,0
+DB02587,Colforsin,410.5012,1.36,Q08828,ADCY1,Migraine Disorders,0.0,0
+DB00683,Midazolam,325.767,3.97,P30536,BZRP,Migraine Disorders,0.0,0
+DB00937,Diethylpropion,205.2961,2.7,Q01959,SLC6A3,Cerebral Palsy,0.0,0
+DB16162,Exicorilant,589.57,3.42,P04150,GRL,Cerebral Palsy,0.0,0
+DB09235,Efonidipine,631.666,5.44,O95180,CACNA1H,Migraine Disorders,0.0,0
+DB00867,Ritodrine,287.359,1.82,P08588,ADRB1R,Cerebral Palsy,0.0,0
+DB02010,Staurosporine,466.531,3.97,P43403,ZAP70,Cerebral Palsy,0.0,0
+DB16299,Poseltinib,470.533,4.76,Q06187,BTK,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,O14556,GAPDH2,Migraine Disorders,0.0,0
+DB12965,Silver,107.8682,-0.73,P07438,MT1B,Migraine Disorders,0.0,0
+DB06229,Ocaperidone,420.488,3.18,P18089,ADRA2L1,Cerebral Palsy,0.0,0
+DB03929,D-Serine,105.0926,-3.9,Q05586,NMDAR1,Cerebral Palsy,0.0,0
+DB03553,Glutaric Acid,132.1146,0.046,Q8TCC7,OAT3,Migraine Disorders,0.0,0
+DB01094,Hesperetin,302.2788,2.68,P35610,ACACT,Migraine Disorders,0.0,0
+DB01110,Miconazole,416.129,5.96,Q13698,CACH1,Cerebral Palsy,0.0,0
+DB03496,Alvocidib,401.84,2.09,P24941,CDK2,Cerebral Palsy,0.0,0
+DB02757,Pyrazole,68.0773,0.28,P00326,ADH1C,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P81605,DSEP,Cerebral Palsy,0.0,0
+DB00747,Scopolamine,303.3529,0.89,P17787,CHRNB2,Cerebral Palsy,0.0,0
+DB12742,Amuvatinib,447.51,3.52,P16234,PDGFR2,Migraine Disorders,0.0,0
+DB11755,Tetrahydrocannabivarin,286.415,5.06,O75762,TRPA1,Migraine Disorders,0.0,0
+DB00228,Enflurane,184.492,2.8,P54289,CCHL2A,Cerebral Palsy,0.0,0
+DB12306,Cipargamin,390.24,4.17,Q12809,HERG,Migraine Disorders,0.0,0
+DB03127,Benzamidine,121.1598,0.89,P07477,TRP1,Migraine Disorders,0.0,0
+DB03127,Benzamidine,121.1598,0.89,O00244,HAH1,Cerebral Palsy,0.0,0
+DB12651,Bardoxolone,491.672,6.4,P35228,NOS2,Migraine Disorders,0.0,0
+DB13243,Tiazofurine,260.267,-2.0,P20839,IMPDH1,Migraine Disorders,0.0,0
+DB08889,Carfilzomib,719.9099,4.2,P20618,PSMB1,Migraine Disorders,0.0,0
+DB08841,Tyramine,137.179,0.68,Q96RJ0,TRAR1,Migraine Disorders,0.0,0
+DB14001,alpha-Tocopherol succinate,530.79,10.24,O76054,KIAA1186,Migraine Disorders,0.0,0
+DB00313,Valproic acid,144.2114,2.8,Q01118,SCN7A,Cerebral Palsy,0.0,0
+DB00159,Icosapent,302.451,6.23,P09917,ALOX5,Cerebral Palsy,0.0,0
+DB13956,Estradiol valerate,356.4984,5.78,Q99527,CEPR,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,P15313,VATB,Migraine Disorders,0.0,0
+DB12965,Silver,107.8682,-0.73,P04732,MT1E,Migraine Disorders,0.0,0
+DB06217,Vernakalant,349.471,2.51,P22460,KCNA5,Cerebral Palsy,0.0,0
+DB01193,Acebutolol,336.4259,1.53,P08588,ADRB1,Migraine Disorders,0.0,0
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,Q9NR28,DIABLO,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P11177,PDHB,Migraine Disorders,0.0,0
+DB01108,Trilostane,329.4333,2.3,Q92731,NR3A2,Cerebral Palsy,0.0,0
+DB12218,Capivasertib,428.915,1.31,P31749,RAC,Cerebral Palsy,0.0,0
+DB00337,Pimecrolimus,810.46,6.81,P42345,FRAP,Cerebral Palsy,0.0,0
+DB15488,Echinacoside,786.733,-0.95,P10275,NR3C4,Cerebral Palsy,0.0,0
+DB03106,scyllo-inositol,180.1559,-3.8,O14735,CDIPT,Cerebral Palsy,0.0,0
+DB03923,Feruloyl Coenzyme A,959.702,-4.2,Q86VU5,COMTD1,Cerebral Palsy,0.0,0
+DB00629,Guanabenz,231.082,1.71,P08913,ADRAR,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q15139,PRKD1,Migraine Disorders,0.0,0
+DB00139,Succinic acid,118.088,-0.4,Q9BXA5,SUCNR1,Migraine Disorders,0.0,0
+DB00128,Aspartic acid,133.1027,-3.5,P08243,TS11,Cerebral Palsy,0.0,0
+DB01239,Chlorprothixene,315.86,5.07,P50406,HTR6,Migraine Disorders,0.0,0
+DB00622,Nicardipine,479.525,3.56,O00555,CACNL1A4,Cerebral Palsy,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P0DP25,CAMIII,Cerebral Palsy,0.0,0
+DB13955,Estradiol dienanthate,496.732,9.06,P03372,ESR,Migraine Disorders,0.0,0
+DB13061,MLN8054,476.862,6.07,O14965,AIK,Cerebral Palsy,0.0,0
+DB12193,Lenabasum,400.5509,6.61,P01375,TNFSF2,Cerebral Palsy,0.0,0
+DB00158,Folic acid,441.3975,-0.69,Q96NT5,G21,Migraine Disorders,0.0,0
+DB06694,Xylometazoline,244.3752,3.78,P08913,ADRA2A,Cerebral Palsy,0.0,0
+DB16825,Itanapraced,325.16,5.24,Q96BI3,PSF,Cerebral Palsy,0.0,0
+DB00171,ATP,507.181,-5.4,P00966,ASS,Migraine Disorders,0.0,0
+DB01215,Estazolam,294.738,2.9,P31644,GABRA5,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,P18825,ADRA2L2,Cerebral Palsy,0.0,0
+DB13182,Daidzein,254.241,2.73,P15121,ALDR1,Cerebral Palsy,0.0,0
+DB02383,Tolrestat,357.347,3.35,O60218,AKR1B11,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P19823,IGHEP2,Cerebral Palsy,0.0,0
+DB00926,Etretinate,354.4825,6.32,P13631,RARG,Migraine Disorders,0.0,0
+DB04786,Suramin,1297.28,5.58,Q9Y251,HPA1,Cerebral Palsy,0.0,0
+DB11869,Valspodar,1214.646,4.74,P00742,F10,Cerebral Palsy,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P34969,HTR7,Migraine Disorders,0.0,0
+DB16305,Xevinapant,561.727,2.25,Q13075,NAIP,Cerebral Palsy,0.0,0
+DB00897,Triazolam,343.21,3.63,Q9UN88,GABRQ,Migraine Disorders,0.0,0
+DB12635,Aleplasinin,425.528,7.24,P05120,SERPINB2,Migraine Disorders,0.0,0
+DB00313,Valproic acid,144.2114,2.8,Q9UKV0,HDAC7,Cerebral Palsy,0.0,0
+DB00228,Enflurane,184.492,2.8,Q9UQ05,KCNH4,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,P07550,ADRB2,Cerebral Palsy,0.0,0
+DB00759,Tetracycline,444.4346,-3.5,P04156,PRIP,Migraine Disorders,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q9BYV1,AGT2,Cerebral Palsy,0.0,0
+DB05383,Pimagedine,74.0851,-1.5,P41597,CMKBR2,Cerebral Palsy,0.0,0
+DB14028,Nordazepam,270.714,3.21,P28472,GABRB3,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P49840,GSK3A,Migraine Disorders,0.0,0
+DB14672,Oxazepam acetate,328.75,3.36,P47869,GABRA2,Migraine Disorders,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P09669,COX6C,Migraine Disorders,0.0,0
+DB09236,Lacidipine,455.551,4.19,Q01668,CACN4,Cerebral Palsy,0.0,0
+DB01852,Kaempherol,286.2363,2.46,P09917,ALOX5,Cerebral Palsy,0.0,0
+DB09078,Lenvatinib,426.86,2.52,P11362,CEK,Migraine Disorders,0.0,0
+DB02465,Methoxy arachidonyl fluorophosphonate,370.4815,6.83,O00519,FAAH1,Migraine Disorders,0.0,0
+DB01397,Magnesium salicylate,298.531,1.98,P23219,PTGS1,Cerebral Palsy,0.0,0
+DB01038,Carphenazine,425.59,3.35,P21918,DRD1L2,Cerebral Palsy,0.0,0
+DB00448,Lansoprazole,369.361,3.03,P10636,MAPTL,Migraine Disorders,0.0,0
+DB03575,Phencyclidine,243.3871,4.49,Q12879,GRIN2A,Migraine Disorders,0.0,0
+DB06195,Seliciclib,354.4493,2.89,P50613,CAK1,Migraine Disorders,0.0,0
+DB00397,Phenylpropanolamine,151.209,0.89,P07550,ADRB2R,Cerebral Palsy,0.0,0
+DB06832,Prinaberel,271.2432,3.62,Q15788,SRC1,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,P26439,HSD3B2,Migraine Disorders,0.0,0
+DB01373,Calcium,40.078,-0.57,P19801,AOC1,Cerebral Palsy,0.0,0
+DB00926,Etretinate,354.4825,6.32,P10826,HAP,Cerebral Palsy,0.0,0
+DB02482,Phosphonothreonine,199.0991,-2.7,P50613,CAK,Cerebral Palsy,0.0,0
+DB00690,Flurazepam,387.878,3.95,P78334,GABRE,Cerebral Palsy,0.0,0
+DB08811,Tofisopam,382.4528,3.83,Q14432,PDE3A,Cerebral Palsy,0.0,0
+DB13665,Fluanisone,356.441,3.67,P35348,ADRA1C,Migraine Disorders,0.0,0
+DB06148,Mianserin,264.3648,3.83,P31645,SLC6A4,Cerebral Palsy,0.0,0
+DB00622,Nicardipine,479.525,3.56,Q06432,CACNLG,Cerebral Palsy,0.0,0
+DB07767,Ferulic acid,194.184,1.67,Q16790,CA9,Cerebral Palsy,0.0,0
+DB01054,Nitrendipine,360.3612,2.17,P54289,CCHL2A,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P28845,HSD11L,Migraine Disorders,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q12879,NMDAR2A,Cerebral Palsy,0.0,0
+DB15565,Cilazaprilat,389.4455,-1.3,P12821,DCP,Cerebral Palsy,0.0,0
+DB05513,Atiprimod,336.608,5.37,P40763,APRF,Migraine Disorders,0.0,0
+DB08809,Dichloroacetic acid,128.942,1.06,Q15118,PDK1,Migraine Disorders,0.0,0
+DB00295,Morphine,285.3377,0.9,P41143,OPRD,Cerebral Palsy,0.0,0
+DB02852,Domoic Acid,311.3303,-1.8,Q13002,GLUR6,Cerebral Palsy,0.0,0
+DB06625,Vipadenant,321.344,2.22,P29274,ADORA2,Cerebral Palsy,0.0,0
+DB00653,Magnesium sulfate,120.368,-0.84,Q13698,CACN1,Migraine Disorders,0.0,0
+DB06641,Perifosine,461.668,3.15,P17252,PRKACA,Cerebral Palsy,0.0,0
+DB09196,Lubazodone,251.301,2.44,P31645,SLC6A4,Cerebral Palsy,0.0,0
+DB09235,Efonidipine,631.666,5.44,Q9P0X4,CACNA1I,Migraine Disorders,0.0,0
+DB11186,Pentoxyverine,333.472,3.97,Q99250,SCN2A1,Migraine Disorders,0.0,0
+DB11864,Preladenant,503.567,2.72,P29274,ADORA2,Cerebral Palsy,0.0,0
+DB00783,Estradiol,272.382,3.75,Q92731,NR3A2,Cerebral Palsy,0.0,0
+DB00875,Flupentixol,434.52,4.5,P28223,HTR2,Migraine Disorders,0.0,0
+DB01068,Clonazepam,315.711,3.15,Q99928,GABRG3,Migraine Disorders,0.0,0
+DB00534,Chlormerodrin,367.2,-0.86,P51649,ALDH5A1,Cerebral Palsy,0.0,0
+DB12843,Oleandrin,576.727,2.95,Q00653,NFKB2,Cerebral Palsy,0.0,0
+DB01238,Aripiprazole,448.385,4.9,Q05586,GRIN1,Cerebral Palsy,0.0,0
+DB01110,Miconazole,416.129,5.96,O15554,KCNN4,Cerebral Palsy,0.0,0
+DB03585,Oxyphenbutazone,324.3737,3.83,P02768,UNQ696/PRO1341,Cerebral Palsy,0.0,0
+DB11651,Dactolisib,469.548,5.65,P42345,FRAP2,Cerebral Palsy,0.0,0
+DB02366,CRA_10762,362.812,3.67,P07477,PRSS1,Migraine Disorders,0.0,0
+DB04216,Quercetin,302.2357,2.16,Q16678,CYP1B1,Cerebral Palsy,0.0,0
+DB00616,Candoxatril,515.6383,4.68,P08473,MME,Cerebral Palsy,0.0,0
+DB02733,Purvalanol,432.904,3.08,P13945,ADRB3R,Cerebral Palsy,0.0,0
+DB05767,Andrographolide,350.455,1.66,P01584,IL1B,Cerebral Palsy,0.0,0
+DB00149,Leucine,131.1729,-1.6,P54687,BCAT1,Cerebral Palsy,0.0,0
+DB16261,Odevixibat,740.93,6.28,Q12908,ASBT,Cerebral Palsy,0.0,0
+DB02846,L-thioproline,133.169,-2.7,P08758,ENX2,Migraine Disorders,0.0,0
+DB03777,Bisindolylmaleimide I,412.4837,2.58,P06493,CDC28A,Cerebral Palsy,0.0,0
+DB04066,p-Coumaric acid,164.158,1.83,Q14914,PTGR1,Cerebral Palsy,0.0,0
+DB15569,Sotorasib,560.606,4.74,P01116,RASK2,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,P38606,ATP6V1A1,Cerebral Palsy,0.0,0
+DB18267,Ferroheme,616.499,6.58,P09601,HO,Cerebral Palsy,0.0,0
+DB06119,Cenobamate,267.67,1.66,Q01118,SCN6A,Cerebral Palsy,0.0,0
+DB14715,Cinazepam,465.68,3.96,P14867,GABRA1,Cerebral Palsy,0.0,0
+DB03977,Trimethyllysine,189.2752,-6.2,P0DP24,CAMB,Migraine Disorders,0.0,0
+DB09256,Tegafur,200.169,0.024,P04818,TS,Cerebral Palsy,0.0,0
+DB01354,Heptabarbital,250.2936,1.91,P48169,GABRA4,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,O00444,SAK,Migraine Disorders,0.0,0
+DB03088,Pidolic acid,129.114,-0.89,P80075,MCP2,Migraine Disorders,0.0,0
+DB01577,Metamfetamine,149.2328,2.24,P23975,SLC6A5,Cerebral Palsy,0.0,0
+DB06486,Enzastaurin,515.617,3.96,O14965,IAK1,Migraine Disorders,0.0,0
+DB00151,Cysteine,121.158,-2.8,P35520,CBS,Cerebral Palsy,0.0,0
+DB09031,Miltefosine,407.576,2.25,P08183,PGY1,Cerebral Palsy,0.0,0
+DB05964,Amitifadine,228.12,2.75,Q01959,SLC6A3,Migraine Disorders,0.0,0
+DB02762,RU79072,250.1473,1.42,P12931,SRC1,Migraine Disorders,0.0,0
+DB06193,Pixantrone,325.372,0.35,P11388,TOP2A,Cerebral Palsy,0.0,0
+DB12843,Oleandrin,576.727,2.95,P50993,KIAA0778,Cerebral Palsy,0.0,0
+DB01421,Paromomycin,615.6285,-8.3,P08865,LAMR1,Migraine Disorders,0.0,0
+DB00583,Levocarnitine,161.1989,-4.9,O76082,OCTN2,Cerebral Palsy,0.0,0
+DB15233,Avapritinib,498.57,3.26,P16234,RHEPDGFRA,Cerebral Palsy,0.0,0
+DB04982,Talampanel,337.3725,2.33,P42263,GluA3,Cerebral Palsy,0.0,0
+DB00115,Cyanocobalamin,1355.3652,-3.2,Q99707,MTR,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P05109,CFAG,Cerebral Palsy,0.0,0
+DB01118,Amiodarone,645.3116,7.64,P08588,B1AR,Migraine Disorders,0.0,0
+DB05710,Gantacurium,993.58,-1.3,P32297,CHRNA3,Migraine Disorders,0.0,0
+DB12191,Obatoclax,317.392,3.14,Q07820,BCL2L3,Migraine Disorders,0.0,0
+DB00293,Raltitrexed,458.488,1.97,P04818,TS,Migraine Disorders,0.0,0
+DB06397,Nicaraven,284.319,-0.095,P09874,ADPRT,Migraine Disorders,0.0,0
+DB04787,Tanaproget,297.375,3.82,P06401,NR3C3,Migraine Disorders,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P0DP23,CAM,Cerebral Palsy,0.0,0
+DB12564,Gemcitabine elaidate,527.654,5.98,P31350,RRM2,Cerebral Palsy,0.0,0
+DB08846,Ellagic acid,302.1926,2.32,P00918,CA2,Cerebral Palsy,0.0,0
+DB01511,Delorazepam,305.159,3.82,P34903,GABRA3,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,P42261,GLUR1,Migraine Disorders,0.0,0
+DB16325,Selodenoson,376.417,-0.34,P30542,ADORA1,Cerebral Palsy,0.0,0
+DB01023,Felodipine,384.254,3.44,P54289,MHS3,Migraine Disorders,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,P35520,CBS,Migraine Disorders,0.0,0
+DB00237,Butabarbital,212.2456,1.45,Q9GZZ6,NACHRA10,Migraine Disorders,0.0,0
+DB06587,Mitemcinal,755.987,4.9,O43193,MTLR1,Migraine Disorders,0.0,0
+DB16826,Repotrectinib,355.373,2.17,P08922,ROS,Cerebral Palsy,0.0,0
+DB12141,Gilteritinib,552.724,2.79,Q9UM73,ALK,Cerebral Palsy,0.0,0
+DB00125,Arginine,174.201,-3.2,P78540,ARG2,Cerebral Palsy,0.0,0
+DB11617,Aclarubicin,811.878,3.98,P11388,TOP2,Cerebral Palsy,0.0,0
+DB02084,CRA_17312,472.4495,0.69,P07477,PRSS1,Cerebral Palsy,0.0,0
+DB13956,Estradiol valerate,356.4984,5.78,P62508,NR3B3,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,P17174,GOT1,Migraine Disorders,0.0,0
+DB00174,Asparagine,132.1179,-4.3,Q7L266,CRASH,Cerebral Palsy,0.0,0
+DB11977,Golvatinib,633.701,3.56,P08581,MET,Migraine Disorders,0.0,0
+DB01244,Bepridil,366.5396,5.49,Q9NY47,CACNA2D2,Migraine Disorders,0.0,0
+DB08486,Efaproxiral,341.4009,4.39,P68871,HBB,Migraine Disorders,0.0,0
+DB03777,Bisindolylmaleimide I,412.4837,2.58,Q16539,CSBP2,Migraine Disorders,0.0,0
+DB09221,Polaprezinc,289.6,-2.8,P01375,TNFSF2,Migraine Disorders,0.0,0
+DB04795,Thenoyltrifluoroacetone,222.184,2.8,P31040,SDHF,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q16620,TRKB,Cerebral Palsy,0.0,0
+DB15496,Didesmethylrocaglamide,477.513,1.94,Q99623,REA,Cerebral Palsy,0.0,0
+DB13025,Tiapride,328.427,0.46,P35368,ADRA1B,Cerebral Palsy,0.0,0
+DB00690,Flurazepam,387.878,3.95,Q99928,GABRG3,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,Q02252,MMSDH,Cerebral Palsy,0.0,0
+DB01428,Oxybenzone,228.2433,3.62,Q92731,NR3A2,Cerebral Palsy,0.0,0
+DB09221,Polaprezinc,289.6,-2.8,P08238,HSPC3,Migraine Disorders,0.0,0
+DB08080,Latrunculin B,395.513,3.79,Q969V6,MRTFA,Cerebral Palsy,0.0,0
+DB02341,"Mdl 101,146",632.6193,3.31,Q9UNI1,ELA1,Migraine Disorders,0.0,0
+DB02751,Glycocyamine,117.1066,-3.2,Q14353,GAMT,Migraine Disorders,0.0,0
+DB15348,Ampreloxetine,321.343,4.07,P23975,NET1,Migraine Disorders,0.0,0
+DB03756,Doconexent,328.4883,6.75,Q07869,PPARA,Cerebral Palsy,0.0,0
+DB01248,Docetaxel,807.8792,2.92,P10415,BCL2,Migraine Disorders,0.0,0
+DB09229,Aranidipine,388.376,1.62,P25100,ADRA1D,Cerebral Palsy,0.0,0
+DB01017,Minocycline,457.4764,-2.6,P09917,LOG5,Migraine Disorders,0.0,0
+DB12303,Motolimod,458.606,3.74,Q9NR97,TLR8,Cerebral Palsy,0.0,0
+DB08954,Ifenprodil,325.4446,3.57,Q05586,GRIN1,Migraine Disorders,0.0,0
+DB02116,Olomoucine,298.343,1.18,P06493,CDK1,Migraine Disorders,0.0,0
+DB06824,Triethylenetetramine,146.2339,-2.2,Q9ULX7,UNQ690/PRO1335,Cerebral Palsy,0.0,0
+DB15036,Sitravatinib,629.68,5.33,P07949,RET,Cerebral Palsy,0.0,0
+DB12072,Orantinib,310.3471,3.06,P11362,HBGFR,Cerebral Palsy,0.0,0
+DB18315,Zagociguat,362.292,3.54,Q02153,GUCSB3,Cerebral Palsy,0.0,0
+DB06230,Nalmefene,339.435,1.95,P41145,OPRK,Cerebral Palsy,0.0,0
+DB01002,Levobupivacaine,288.4277,4.52,Q9Y5Y9,SCN10A,Migraine Disorders,0.0,0
+DB06248,Amelubant,538.644,7.31,Q15722,LTB4R,Migraine Disorders,0.0,0
+DB01110,Miconazole,416.129,5.96,Q9Y6J6,KCNE2,Migraine Disorders,0.0,0
+DB08891,Arbaclofen,213.661,-0.78,O75899,GPR51,Migraine Disorders,0.0,0
+DB15449,Citarinostat,467.95,4.26,Q9UBN7,HDAC6,Cerebral Palsy,0.0,0
+DB00127,Spermine,202.3402,-1.5,Q16790,G250,Cerebral Palsy,0.0,0
+DB01558,Bromazepam,316.153,2.54,O14764,GABRD,Migraine Disorders,0.0,0
+DB00640,Adenosine,267.2413,-2.1,P29274,ADORA2,Migraine Disorders,0.0,0
+DB06347,Cenisertib,451.55,2.6,Q96GD4,STK5,Migraine Disorders,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,P00505,KYAT4,Cerebral Palsy,0.0,0
+DB01708,Prasterone,288.4244,3.36,O60391,GRIN3B,Migraine Disorders,0.0,0
+DB00228,Enflurane,184.492,2.8,O95259,EAG,Cerebral Palsy,0.0,0
+DB06751,Drotaverine,397.5072,4.19,P27815,PDE4A,Cerebral Palsy,0.0,0
+DB01262,Decitabine,228.2053,-2.2,P26358,DNMT1,Cerebral Palsy,0.0,0
+DB13775,Tertatolol,295.44,2.88,P08908,HTR1A,Cerebral Palsy,0.0,0
+DB13083,Talarozole,377.51,5.9,P21452,NK2R,Cerebral Palsy,0.0,0
+DB01579,Phendimetrazine,191.274,2.17,P23975,NAT1,Migraine Disorders,0.0,0
+DB00313,Valproic acid,144.2114,2.8,Q07869,NR1C1,Migraine Disorders,0.0,0
+DB03940,Oxamic Acid,89.0501,-1.1,P07195,LDHB,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,P56696,KCNQ4,Migraine Disorders,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P0DP25,CAMC,Cerebral Palsy,0.0,0
+DB16927,S-Apomorphine,267.328,2.88,P14416,DRD2,Migraine Disorders,0.0,0
+DB13953,Estradiol benzoate,376.488,5.71,P62508,ERR3,Migraine Disorders,0.0,0
+DB00783,Estradiol,272.382,3.75,P00846,ATPASE6,Migraine Disorders,0.0,0
+DB06726,Bufuralol,261.3593,2.99,P13945,ADRB3R,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P53779,JNK3A,Migraine Disorders,0.0,0
+DB13751,Glycyrrhizic acid,822.942,3.13,P01375,TNFSF2,Cerebral Palsy,0.0,0
+DB16474,Pam2csk4,1271.84,5.11,O60603,TLR2,Cerebral Palsy,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P00395,COXI,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P11021,HSPA5,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P04279,SEMG1,Migraine Disorders,0.0,0
+DB09211,Limaprost,380.525,4.32,P43115,PTGER3,Migraine Disorders,0.0,0
+DB16218,Lerociclib,474.613,3.51,Q00534,CDKN6,Migraine Disorders,0.0,0
+DB00343,Diltiazem,414.518,2.73,Q06432,CACNG1,Cerebral Palsy,0.0,0
+DB04564,Gluconolactone,178.14,-2.7,P09848,LCT,Cerebral Palsy,0.0,0
+DB01429,Aprindine,322.487,4.99,P0DP23,CAM1,Cerebral Palsy,0.0,0
+DB01553,Cloxazolam,349.211,4.13,O00591,GABRP,Migraine Disorders,0.0,0
+DB00907,Cocaine,303.3529,2.28,P23975,NET1,Migraine Disorders,0.0,0
+DB12571,Rimacalib,394.45,4.02,Q13554,CAMK2B,Migraine Disorders,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,P24298,GPT,Migraine Disorders,0.0,0
+DB07138,Neflamapimod,436.262,4.89,Q15759,PRKM11,Cerebral Palsy,0.0,0
+DB00559,Bosentan,551.614,4.94,P24530,ETRB,Cerebral Palsy,0.0,0
+DB01782,Pyrazolanthrone,220.2261,2.82,P53779,MAPK10,Cerebral Palsy,0.0,0
+DB08162,Fasudil,291.369,0.32,P61925,PKIA,Migraine Disorders,0.0,0
+DB09078,Lenvatinib,426.86,2.52,P11362,BFGFR,Cerebral Palsy,0.0,0
+DB15035,Zanubrutinib,471.561,3.42,P09769,SRC2,Migraine Disorders,0.0,0
+DB06558,Tezosentan,605.625,4.34,P25101,ETA,Cerebral Palsy,0.0,0
+DB02950,Hymenialdisine,324.133,0.057,P06493,CDKN1,Migraine Disorders,0.0,0
+DB16279,Pecavaptan,543.33,5.26,P30518,AVPR2,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,P29350,HCP,Cerebral Palsy,0.0,0
+DB02383,Tolrestat,357.347,3.35,P14550,AKR1A1,Migraine Disorders,0.0,0
+DB13746,Bioallethrin,302.414,4.06,Q8WXS5,CACNG6,Cerebral Palsy,0.0,0
+DB00412,Rosiglitazone,357.427,2.45,P37231,PPARG,Migraine Disorders,0.0,0
+DB01047,Fluocinonide,494.5249,2.05,P62508,NR3B3,Cerebral Palsy,0.0,0
+DB00907,Cocaine,303.3529,2.28,Q9NY72,SCN3B,Migraine Disorders,0.0,0
+DB11973,Tesevatinib,491.39,5.25,P54760,HTK,Migraine Disorders,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P37840,SNCA,Cerebral Palsy,0.0,0
+DB09093,Chlortetracycline,478.88,-2.9,P54762,ELK,Migraine Disorders,0.0,0
+DB11698,Ipragliflozin,404.45,2.46,P31639,SLC5A2,Migraine Disorders,0.0,0
+DB02424,Geldanamycin,560.6359,2.15,P14625,TRA1,Cerebral Palsy,0.0,0
+DB14672,Oxazepam acetate,328.75,3.36,Q8N1C3,GABRG1,Cerebral Palsy,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,P04181,OAT,Cerebral Palsy,0.0,0
+DB00243,Ranolazine,427.5365,2.83,P35498,NAC1,Cerebral Palsy,0.0,0
+DB00312,Pentobarbital,226.2722,1.89,P36544,CHRNA7,Migraine Disorders,0.0,0
+DB15048,Licogliflozin,416.47,1.78,P13866,SGLT1,Migraine Disorders,0.0,0
+DB13335,Pinazepam,308.762,3.3,P34903,GABRA3,Cerebral Palsy,0.0,0
+DB15456,Vericiguat,426.388,2.99,Q02846,GUCY2D,Migraine Disorders,0.0,0
+DB09238,Manidipine,610.711,5.19,Q13698,CACNL1A3,Migraine Disorders,0.0,0
+DB02530,gamma-Aminobutyric acid,103.1198,-2.9,P34903,GABRA3,Cerebral Palsy,0.0,0
+DB09238,Manidipine,610.711,5.19,Q9P0X4,CACNA1I,Cerebral Palsy,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,Q13936,CCHL1A1,Migraine Disorders,0.0,0
+DB01054,Nitrendipine,360.3612,2.17,Q02641,CACNB1,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,Q9UGI6,K3,Migraine Disorders,0.0,0
+DB12681,Salirasib,358.54,6.84,P42345,RAFT1,Cerebral Palsy,0.0,0
+DB13857,Demegestone,312.4458,3.96,P06401,PGR,Migraine Disorders,0.0,0
+DB01347,Saprisartan,611.431,3.53,P30556,AGTR1B,Cerebral Palsy,0.0,0
+DB00530,Erlotinib,393.4357,3.2,O75469,NR1I2,Migraine Disorders,0.0,0
+DB04844,Tetrabenazine,317.4226,3.4,Q05940,VMAT2,Cerebral Palsy,0.0,0
+DB01254,Dasatinib,488.006,4.01,P42684,ABL2,Cerebral Palsy,0.0,0
+DB00555,Lamotrigine,256.091,1.93,P21728,DRD1,Migraine Disorders,0.0,0
+DB00907,Cocaine,303.3529,2.28,Q99720,SIGMAR1,Cerebral Palsy,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,P11473,VDR,Cerebral Palsy,0.0,0
+DB09204,Arotinolol,371.53,2.54,P25100,ADRA1A,Migraine Disorders,0.0,0
+DB00311,Ethoxzolamide,258.317,1.6,P07451,CA3,Cerebral Palsy,0.0,0
+DB14054,Asiatic acid,488.6991,4.23,P11217,PYGM,Cerebral Palsy,0.0,0
+DB03317,Ferroheme C,684.65,1.54,P11712,CYP2C10,Cerebral Palsy,0.0,0
+DB00933,Mesoridazine,386.574,3.57,P28223,HTR2A,Cerebral Palsy,0.0,0
+DB03366,Imidazole,68.0773,-0.15,Q14565,LIM15,Cerebral Palsy,0.0,0
+DB00715,Paroxetine,329.3654,3.15,P08913,ADRAR,Cerebral Palsy,0.0,0
+DB00867,Ritodrine,287.359,1.82,P78508,KCNJ10,Cerebral Palsy,0.0,0
+DB00818,Propofol,178.2707,4.16,P18505,GABRB1,Migraine Disorders,0.0,0
+DB14770,Lanraplenib,443.515,1.12,P43405,SYK,Cerebral Palsy,0.0,0
+DB00904,Ondansetron,293.363,2.35,P46098,HTR3A,Migraine Disorders,0.0,0
+DB02081,Bis-Benzamidine,376.4946,4.02,P07477,TRY1,Cerebral Palsy,0.0,0
+DB00312,Pentobarbital,226.2722,1.89,P42262,GluA2,Migraine Disorders,0.0,0
+DB00161,Valine,117.1463,-2.0,P54687,BCT1,Migraine Disorders,0.0,0
+DB00325,Nitroprusside,215.938,0.071,Q02153,GUCY1B3,Migraine Disorders,0.0,0
+DB04892,Phenserine,337.4155,4.25,P05067,APP,Migraine Disorders,0.0,0
+DB01558,Bromazepam,316.153,2.54,Q99928,GABRG3,Migraine Disorders,0.0,0
+DB00320,Dihydroergotamine,583.6774,2.71,P28221,HTRL,Cerebral Palsy,0.0,0
+DB06230,Nalmefene,339.435,1.95,P35372,MOR1,Cerebral Palsy,0.0,0
+DB00264,Metoprolol,267.3639,1.76,P07550,ADRB2R,Cerebral Palsy,0.0,0
+DB02615,Compound 19,463.588,5.03,P03372,ESR,Migraine Disorders,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P08913,ADRA2R,Cerebral Palsy,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P24310,COX7AH,Migraine Disorders,0.0,0
+DB12961,Leukotriene B4,336.4657,4.13,Q07869,NR1C1,Migraine Disorders,0.0,0
+DB09235,Efonidipine,631.666,5.44,Q13698,CACN1,Migraine Disorders,0.0,0
+DB02587,Colforsin,410.5012,1.36,Q9H2S1,KCNN2,Cerebral Palsy,0.0,0
+DB03424,Ubenimex,308.3728,-1.1,P09960,LTA4H,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P31152,MAPK4,Cerebral Palsy,0.0,0
+DB01079,Tegaserod,301.394,2.95,P28335,HTR2C,Migraine Disorders,0.0,0
+DB02733,Purvalanol,432.904,3.08,P24941,CDK2,Migraine Disorders,0.0,0
+DB03088,Pidolic acid,129.114,-0.89,P80075,SCYA10,Migraine Disorders,0.0,0
+DB02977,PNU177836,605.7196,0.8,P18031,PTPN1,Migraine Disorders,0.0,0
+DB13020,Apratastat,414.49,0.54,P78536,ADAM17,Migraine Disorders,0.0,0
+DB00568,Cinnarizine,368.524,5.88,O60840,CACNA1F,Migraine Disorders,0.0,0
+DB04216,Quercetin,302.2357,2.16,Q92731,NR3A2,Migraine Disorders,0.0,0
+DB00734,Risperidone,410.4845,2.63,P21728,DRD1,Migraine Disorders,0.0,0
+DB07724,Indeglitazar,389.422,2.77,Q07869,PPAR,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P04406,OK/SW-cl.12,Migraine Disorders,0.0,0
+DB16407,Azvudine,286.223,-1.3,Q92887,CMOAT1,Migraine Disorders,0.0,0
+DB03461,Nicotinamide adenine dinucleotide phosphate,743.405,-11.0,P14550,ALDR1,Cerebral Palsy,0.0,0
+DB08954,Ifenprodil,325.4446,3.57,P48549,KCNJ3,Cerebral Palsy,0.0,0
+DB06486,Enzastaurin,515.617,3.96,O96017,RAD53,Migraine Disorders,0.0,0
+DB06603,Panobinostat,349.434,2.48,Q9UQL6,KIAA0600,Migraine Disorders,0.0,0
+DB09013,Befunolol,291.347,1.23,P08588,B1AR,Migraine Disorders,0.0,0
+DB01489,Camazepam,371.818,3.34,P31644,GABRA5,Migraine Disorders,0.0,0
+DB01110,Miconazole,416.129,5.96,Q92952,KCNN1,Cerebral Palsy,0.0,0
+DB00721,Procaine,236.3101,1.88,Q01959,DAT1,Migraine Disorders,0.0,0
+DB02482,Phosphonothreonine,199.0991,-2.7,P50613,STK1,Cerebral Palsy,0.0,0
+DB08597,Dorsomorphin,399.4882,3.44,Q04771,ACVR1,Migraine Disorders,0.0,0
+DB14979,Martinostat,354.494,3.0,Q9UKV0,MITR,Cerebral Palsy,0.0,0
+DB06461,Squalamine,627.97,3.24,O43915,VEGFD,Cerebral Palsy,0.0,0
+DB01110,Miconazole,416.129,5.96,Q86W47,KCNMB4,Migraine Disorders,0.0,0
+DB16700,Runcaciguat,488.33,6.44,Q02108,GUC1A3,Cerebral Palsy,0.0,0
+DB02633,Cibacron Blue,774.157,-0.75,O60760,PGDS,Cerebral Palsy,0.0,0
+DB13954,Estradiol cypionate,396.5622,6.49,Q99527,CMKRL2,Cerebral Palsy,0.0,0
+DB12155,Napabucasin,240.214,1.46,P40763,APRF,Migraine Disorders,0.0,0
+DB07780,Farnesyl diphosphate,382.33,3.62,P53611,RABGGTB,Cerebral Palsy,0.0,0
+DB12323,Radotinib,530.515,4.53,P00519,ABL1,Migraine Disorders,0.0,0
+DB01645,Genistein,270.2369,3.08,Q15596,BHLHE75,Cerebral Palsy,0.0,0
+DB16305,Xevinapant,561.727,2.25,P98170,IAP3,Cerebral Palsy,0.0,0
+DB09128,Brexpiprazole,433.57,4.65,P34969,HTR7,Cerebral Palsy,0.0,0
+DB01388,Mibefradil,495.6287,5.16,Q01668,CACN4,Cerebral Palsy,0.0,0
+DB00986,Glycopyrronium,318.4305,-1.4,P08173,CHRM4,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P04075,ALDOA,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,O15075,DCLK1,Migraine Disorders,0.0,0
+DB00367,Levonorgestrel,312.4458,3.66,P18405,SRD5A1,Migraine Disorders,0.0,0
+DB16133,Delgocitinib,310.361,0.65,P23458,JAK1A,Migraine Disorders,0.0,0
+DB06530,Resiquimod,314.3822,1.72,Q9NR97,TLR8,Cerebral Palsy,0.0,0
+DB00875,Flupentixol,434.52,4.5,P35462,DRD3,Cerebral Palsy,0.0,0
+DB11893,Avagacestat,520.88,3.96,Q8WW43,UNQ688/PRO1328,Migraine Disorders,0.0,0
+DB04630,Aldosterone,360.444,1.06,P08235,NR3C2,Migraine Disorders,0.0,0
+DB04297,Trichostatin A,302.3682,2.41,Q14790,MCH5,Cerebral Palsy,0.0,0
+DB00126,Ascorbic acid,176.1241,-1.9,O14832,PAHX,Migraine Disorders,0.0,0
+DB00865,Benzphetamine,239.3553,4.34,Q05940,SVMT,Cerebral Palsy,0.0,0
+DB01586,Ursodeoxycholic acid,392.572,3.71,Q9UGH3,YSPL2,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,P22001,KCNA3,Migraine Disorders,0.0,0
+DB03206,Duvoglustat,163.1717,-2.9,Q14697,GANAB,Migraine Disorders,0.0,0
+DB12072,Orantinib,310.3471,3.06,O14965,AIRK1,Cerebral Palsy,0.0,0
+DB03701,Vanoxerine,450.574,6.24,Q01959,DAT1,Cerebral Palsy,0.0,0
+DB04564,Gluconolactone,178.14,-2.7,P09848,LPH,Migraine Disorders,0.0,0
+DB00580,Valdecoxib,314.359,2.82,P07451,CA3,Migraine Disorders,0.0,0
+DB00171,ATP,507.181,-5.4,Q09428,SUR1,Cerebral Palsy,0.0,0
+DB00565,Cisatracurium,929.16,-0.96,P32297,NACHRA3,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P04637,TP53,Migraine Disorders,0.0,0
+DB02116,Olomoucine,298.343,1.18,P28482,MAPK1,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,Q05329,GAD2,Migraine Disorders,0.0,0
+DB13746,Bioallethrin,302.414,4.06,Q9P0X4,KIAA1120,Migraine Disorders,0.0,0
+DB15646,Fasitibant,764.78,-0.5,P30411,BDKRB2,Cerebral Palsy,0.0,0
+DB12635,Aleplasinin,425.528,7.24,P05121,PAI1,Migraine Disorders,0.0,0
+DB00455,Loratadine,382.883,4.55,Q12809,ERG,Cerebral Palsy,0.0,0
+DB01645,Genistein,270.2369,3.08,P13569,ABCC7,Migraine Disorders,0.0,0
+DB06786,Halcinonide,454.96,3.3,P62508,ERRG2,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,Q13303,KCNK2,Migraine Disorders,0.0,0
+DB00960,Pindolol,248.3208,1.69,P13945,ADRB3,Migraine Disorders,0.0,0
+DB01130,Prednicarbate,488.577,3.83,P62508,ESRRG,Cerebral Palsy,0.0,0
+DB15488,Echinacoside,786.733,-0.95,P10275,AR,Migraine Disorders,0.0,0
+DB01069,Promethazine,284.419,4.29,P0DP23,CALM1,Migraine Disorders,0.0,0
+DB12742,Amuvatinib,447.51,3.52,P10721,KIT,Cerebral Palsy,0.0,0
+DB01403,Methotrimeprazine,328.472,4.25,P35368,ADRA1B,Cerebral Palsy,0.0,0
+DB04209,Dequalinium,456.6654,-3.6,Q04759,PRKCQ,Migraine Disorders,0.0,0
+DB00143,Glutathione,307.323,-4.9,P28161,GST4,Cerebral Palsy,0.0,0
+DB12565,Abexinostat,397.431,1.43,Q92769,HDAC2,Cerebral Palsy,0.0,0
+DB12008,Prexasertib,365.397,0.73,O14757,CHK1,Cerebral Palsy,0.0,0
+DB08837,Tetraethylammonium,130.2511,-2.5,P22001,HGK5,Cerebral Palsy,0.0,0
+DB12116,Epigallocatechin gallate,458.3717,3.08,P21980,TGM2,Cerebral Palsy,0.0,0
+DB04695,Farnesyl thiopyrophosphate,398.392,4.11,O95749,GGPS1,Cerebral Palsy,0.0,0
+DB03384,Fica,238.281,1.61,P55210,MCH3,Cerebral Palsy,0.0,0
+DB13182,Daidzein,254.241,2.73,P03372,NR3A1,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q00537,PCTAIRE2,Cerebral Palsy,0.0,0
+DB00131,Adenosine phosphate,347.2212,-4.7,Q08828,ADCY1,Cerebral Palsy,0.0,0
+DB00116,Tetrahydrofolic acid,445.4292,-3.4,P11586,MTHFD,Cerebral Palsy,0.0,0
+DB07950,Indoleacetic acid,175.184,1.71,P63208,SKP1A,Migraine Disorders,0.0,0
+DB11629,Laropiprant,435.89,3.87,Q9Y5Y4,CRTH2,Migraine Disorders,0.0,0
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,P56385,ATP5ME,Cerebral Palsy,0.0,0
+DB01161,Chloroprocaine,270.755,2.48,Q99250,SCN2A1,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P04217,A1BG,Cerebral Palsy,0.0,0
+DB07767,Ferulic acid,194.184,1.67,O43570,CA12,Migraine Disorders,0.0,0
+DB11845,Lucitanib,443.503,2.97,P16234,RHEPDGFRA,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q8N5S9,CAMKK1,Migraine Disorders,0.0,0
+DB00182,Amphetamine,135.2062,1.8,Q01959,SLC6A3,Cerebral Palsy,0.0,0
+DB05414,Pipendoxifene,456.576,5.82,P03372,ESR,Cerebral Palsy,0.0,0
+DB01946,Bisindolylmaleimide VIII,398.4571,1.69,Q09013,DM1PK,Cerebral Palsy,0.0,0
+DB02056,Prostaglandin D2,352.4651,3.23,P43115,PTGER3,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,Q9UI32,GA,Cerebral Palsy,0.0,0
+DB08080,Latrunculin B,395.513,3.79,Q969V6,MKL1,Migraine Disorders,0.0,0
+DB12108,Taselisib,460.542,2.67,P48736,PIK3CG,Cerebral Palsy,0.0,0
+DB16101,Baicalein,270.24,2.71,P14151,SELL,Migraine Disorders,0.0,0
+DB04105,N-Heptylformamide,143.2267,1.8,P00325,ADH1B,Migraine Disorders,0.0,0
+DB11798,Tanzisertib,448.4415,2.94,P45984,SAPK1A,Cerebral Palsy,0.0,0
+DB01017,Minocycline,457.4764,-2.6,Q8TD08,ERK7,Cerebral Palsy,0.0,0
+DB01254,Dasatinib,488.006,4.01,Q06187,BPK,Cerebral Palsy,0.0,0
+DB12041,Mapracorat,462.489,5.05,P04150,NR3C1,Cerebral Palsy,0.0,0
+DB02587,Colforsin,410.5012,1.36,Q12791,KCNMA,Migraine Disorders,0.0,0
+DB06151,Acetylcysteine,163.195,-0.71,O15399,GluN2D,Cerebral Palsy,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,Q9UBV8,PEF1,Cerebral Palsy,0.0,0
+DB12752,Bucindolol,363.461,3.49,P07550,ADRB2R,Cerebral Palsy,0.0,0
+DB01017,Minocycline,457.4764,-2.6,P15692,VEGF,Migraine Disorders,0.0,0
+DB03345,Mercaptoethanol,78.133,-0.11,P01009,PRO2209,Cerebral Palsy,0.0,0
+DB09231,Benidipine,505.571,4.02,P54284,CACNLB3,Migraine Disorders,0.0,0
+DB06155,Rimonabant,463.787,5.91,P21554,CNR,Migraine Disorders,0.0,0
+DB00783,Estradiol,272.382,3.75,P03372,ESR,Cerebral Palsy,0.0,0
+DB02789,Pregnenolone,316.4776,3.58,O75469,NR1I2,Migraine Disorders,0.0,0
+DB16160,Tolinapant,539.696,2.62,P98170,BIRC4,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P25713,MT3,Cerebral Palsy,0.0,0
+DB06786,Halcinonide,454.96,3.3,P62508,NR3B3,Cerebral Palsy,0.0,0
+DB03408,gamma-Glutamylcysteine,250.272,-3.8,P48637,GSS,Migraine Disorders,0.0,0
+DB04870,Oleoyl-estrone,534.8122,11.23,Q14416,GPRC1B,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P14061,SDR28C1,Cerebral Palsy,0.0,0
+DB06786,Halcinonide,454.96,3.3,O95718,NR3B2,Cerebral Palsy,0.0,0
+DB05575,Motesanib,373.4509,3.33,P35968,VEGFR2,Migraine Disorders,0.0,0
+DB12463,Semagacestat,361.442,0.39,Q92542,UNQ1874/PRO4317,Migraine Disorders,0.0,0
+DB11093,Calcium citrate,498.432,-1.3,P0DP24,CAM2,Migraine Disorders,0.0,0
+DB04879,Vatalanib,346.813,4.15,P17948,FLT1,Cerebral Palsy,0.0,0
+DB14973,Abrocitinib,323.42,0.83,P52333,JAK3,Cerebral Palsy,0.0,0
+DB06346,Fiboflapon,637.84,7.92,P20292,ALOX5AP,Migraine Disorders,0.0,0
+DB12931,Fenobam,266.69,0.98,P41594,MGLUR5,Migraine Disorders,0.0,0
+DB15498,BOS172722,446.559,3.52,P33981,TTK,Cerebral Palsy,0.0,0
+DB11828,Neratinib,557.05,4.47,P04626,MLN19,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P53004,BLVRA,Cerebral Palsy,0.0,0
+DB11838,Revamilast,440.18,2.52,P27815,PDE4A,Cerebral Palsy,0.0,0
+DB00473,Hexylcaine,261.3593,3.83,Q14524,SCN5A,Cerebral Palsy,0.0,0
+DB01593,Zinc,65.409,0.16,P01019,SERPINA8,Cerebral Palsy,0.0,0
+DB01559,Clotiazepam,318.821,4.11,Q99928,GABRG3,Cerebral Palsy,0.0,0
+DB12116,Epigallocatechin gallate,458.3717,3.08,P08246,ELA2,Cerebral Palsy,0.0,0
+DB01068,Clonazepam,315.711,3.15,P78334,GABRE,Cerebral Palsy,0.0,0
+DB08822,Azilsartan medoxomil,568.5336,6.03,P30556,AGTR1B,Cerebral Palsy,0.0,0
+DB15012,Farampator,231.255,1.47,P42261,GLUA1,Migraine Disorders,0.0,0
+DB14128,Nadide,663.4251,-11.0,P12268,IMPDH2,Cerebral Palsy,0.0,0
+DB04629,Aplyronine A,1076.4449,7.72,P68133,ACTA,Cerebral Palsy,0.0,0
+DB09361,Evans blue,960.79,-2.7,P02768,PRO0903,Migraine Disorders,0.0,0
+DB00721,Procaine,236.3101,1.88,O15554,KCA4,Cerebral Palsy,0.0,0
+DB12483,Copanlisib,480.529,0.32,O00329,PIK3CD,Cerebral Palsy,0.0,0
+DB09017,Brotizolam,393.689,3.9,Q8N1C3,GABRG1,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P29323,EPHB2,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P62807,H2BC10,Cerebral Palsy,0.0,0
+DB14975,Voxelotor,337.379,3.54,P69905,HBA2,Migraine Disorders,0.0,0
+DB16066,Ilacirnon,495.86,4.01,P41597,CMKBR2,Migraine Disorders,0.0,0
+DB09147,Ferric pyrophosphate,745.21,-1.4,P69905,HBA2,Cerebral Palsy,0.0,0
+DB06157,Istaroxime,360.498,2.64,P16615,ATP2B,Migraine Disorders,0.0,0
+DB00863,Ranitidine,314.4,0.99,P25021,HRH2,Migraine Disorders,0.0,0
+DB00237,Butabarbital,212.2456,1.45,P17787,CHRNB2,Cerebral Palsy,0.0,0
+DB01094,Hesperetin,302.2788,2.68,O75907,DGAT,Cerebral Palsy,0.0,0
+DB04552,Niflumic acid,282.218,3.21,P35354,PTGS2,Migraine Disorders,0.0,0
+DB12961,Leukotriene B4,336.4657,4.13,Q15722,P2RY7,Migraine Disorders,0.0,0
+DB14805,Piflufolastat F 18,441.403,-0.32,Q04609,PSMA,Migraine Disorders,0.0,0
+DB08836,Temocapril,476.609,2.04,P12821,ACE,Migraine Disorders,0.0,0
+DB00499,Flutamide,276.2118,3.27,P10275,DHTR,Cerebral Palsy,0.0,0
+DB04395,Phosphoaminophosphonic Acid-Adenylate Ester,506.1963,-6.0,Q06609,RAD51A,Cerebral Palsy,0.0,0
+DB01068,Clonazepam,315.711,3.15,Q16445,GABRA6,Migraine Disorders,0.0,0
+DB03247,Flavin mononucleotide,456.3438,-1.0,P30043,SCAN,Cerebral Palsy,0.0,0
+DB07348,Brefeldin A,280.3594,2.01,Q99418,PSCD2,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P36955,PIG35,Migraine Disorders,0.0,0
+DB11682,Daprodustat,393.44,1.4,Q96KS0,EIT6,Cerebral Palsy,0.0,0
+DB02746,Phthalic Acid,166.1308,1.29,P19793,RXRA,Cerebral Palsy,0.0,0
+DB01353,Butobarbital,212.2456,1.61,P43681,CHRNA4,Migraine Disorders,0.0,0
+DB03929,D-Serine,105.0926,-3.9,P29508,SCCA1,Cerebral Palsy,0.0,0
+DB09214,Dexketoprofen,254.2806,3.61,P23219,COX1,Migraine Disorders,0.0,0
+DB00830,Phenmetrazine,177.2429,1.79,P23975,NAT1,Cerebral Palsy,0.0,0
+DB02998,Metribolone,284.3927,2.53,Q15596,NCOA2,Cerebral Palsy,0.0,0
+DB05100,Prinomastat,423.506,1.2,P09237,MPSL1,Migraine Disorders,0.0,0
+DB12114,Poziotinib,491.34,4.5,P04626,HER2,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P52564,MKK6,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P68104,EEF1A1,Migraine Disorders,0.0,0
+DB01708,Prasterone,288.4244,3.36,P28472,GABRB3,Cerebral Palsy,0.0,0
+DB00867,Ritodrine,287.359,1.82,P13945,B3AR,Cerebral Palsy,0.0,0
+DB06151,Acetylcysteine,163.195,-0.71,O15399,GRIN2D,Migraine Disorders,0.0,0
+DB03461,Nicotinamide adenine dinucleotide phosphate,743.405,-11.0,P30043,BLVRB,Migraine Disorders,0.0,0
+DB04325,Phenethylamine,121.1796,1.39,P07477,TRYP1,Migraine Disorders,0.0,0
+DB18213,Idroxioleic acid,298.467,5.91,Q86VZ5,MOB,Cerebral Palsy,0.0,0
+DB12445,Nitroaspirin,331.28,3.17,P23219,COX1,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,O14556,HSD35,Cerebral Palsy,0.0,0
+DB00397,Phenylpropanolamine,151.209,0.89,P08588,ADRB1,Cerebral Palsy,0.0,0
+DB09238,Manidipine,610.711,5.19,O00555,CACN3,Cerebral Palsy,0.0,0
+DB00393,Nimodipine,418.4403,2.54,P35869,BHLHE76,Cerebral Palsy,0.0,0
+DB00228,Enflurane,184.492,2.8,Q14721,KCNB1,Migraine Disorders,0.0,0
+DB01169,Arsenic trioxide,197.84,1.07,Q16881,TXNRD1,Cerebral Palsy,0.0,0
+DB00653,Magnesium sulfate,120.368,-0.84,Q13936,CCHL1A1,Cerebral Palsy,0.0,0
+DB00129,Ornithine,132.161,-3.7,Q9BXI2,ORNT2,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,Q9BY41,HDACL1,Migraine Disorders,0.0,0
+DB02655,D-Aspartic Acid,133.1027,-3.5,Q05586,GRIN1,Migraine Disorders,0.0,0
+DB15496,Didesmethylrocaglamide,477.513,1.94,P35232,PHB,Cerebral Palsy,0.0,0
+DB02255,Ilomastat,388.4607,1.15,P16112,MSK16,Migraine Disorders,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P28335,HTR2C,Migraine Disorders,0.0,0
+DB12180,Apitolisib,498.601,1.52,P42345,MTOR,Migraine Disorders,0.0,0
+DB02624,Homoserine Lactone,101.1039,-0.9,P19634,APNH1,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P06396,GSN,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q13131,AMPK1,Migraine Disorders,0.0,0
+DB00050,Cetrorelix,1431.038,-1.7,P22888,LCGR,Migraine Disorders,0.0,0
+DB13930,Ulixertinib,433.33,3.62,P27361,PRKM3,Cerebral Palsy,0.0,0
+DB00734,Risperidone,410.4845,2.63,P28221,HTR1D,Migraine Disorders,0.0,0
+DB00818,Propofol,178.2707,4.16,P31644,GABRA5,Migraine Disorders,0.0,0
+DB04166,Anthranilic acid,137.136,1.45,Q96RQ9,UNQ636/PRO1265,Migraine Disorders,0.0,0
+DB12540,Lecozotan,483.572,3.85,P08908,ADRB2RL1,Migraine Disorders,0.0,0
+DB04147,Dodecyldimethylamine N-oxide,229.402,3.95,P60981,DSN,Migraine Disorders,0.0,0
+DB11986,Entrectinib,560.65,5.4,Q9UM73,ALK,Cerebral Palsy,0.0,0
+DB02189,"2',3'-Dideoxyadenosine triphosphate",475.1822,-3.8,P04053,DNTT,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P62807,H2BC6,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,Q86YZ3,HRNR,Migraine Disorders,0.0,0
+DB09462,Glycerin,92.0938,-1.8,Q14643,INSP3R1,Cerebral Palsy,0.0,0
+DB08807,Bopindolol,380.48,4.67,P08908,ADRBRL1,Cerebral Palsy,0.0,0
+DB13953,Estradiol benzoate,376.488,5.71,P00846,ATP6,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P36897,SKR4,Migraine Disorders,0.0,0
+DB12239,Balicatib,411.55,2.34,P43235,CTSO,Migraine Disorders,0.0,0
+DB08954,Ifenprodil,325.4446,3.57,Q9UNI1,ELA1,Migraine Disorders,0.0,0
+DB00669,Sumatriptan,295.4,0.74,P28222,HTR1DB,Cerebral Palsy,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P16152,CRN,Migraine Disorders,0.0,0
+DB03010,Patupilone,507.683,4.12,Q9NY65,TUBA8,Cerebral Palsy,0.0,0
+DB17034,Dacinostat,379.46,2.05,Q13547,RPD3L1,Cerebral Palsy,0.0,0
+DB04216,Quercetin,302.2357,2.16,P36542,ATP5CL1,Migraine Disorders,0.0,0
+DB09061,Cannabidiol,314.469,6.33,P21796,VDAC,Cerebral Palsy,0.0,0
+DB00477,Chlorpromazine,318.864,4.54,P19652,AGP2,Cerebral Palsy,0.0,0
+DB04350,Argadin,674.7054,-5.9,Q13231,CHIT1,Cerebral Palsy,0.0,0
+DB00688,Mycophenolate mofetil,433.4947,3.47,P12268,IMPDH2,Migraine Disorders,0.0,0
+DB06151,Acetylcysteine,163.195,-0.71,O15111,CHUK,Cerebral Palsy,0.0,0
+DB13746,Bioallethrin,302.414,4.06,Q99250,SCN2A2,Cerebral Palsy,0.0,0
+DB09481,Magnesium carbonate,84.314,0.25,Q14957,GRIN2C,Cerebral Palsy,0.0,0
+DB00757,Dolasetron,324.38,2.33,P46098,5HT3R,Migraine Disorders,0.0,0
+DB06704,Iobenguane,275.0896,1.64,P23975,SLC6A5,Migraine Disorders,0.0,0
+DB03310,Glutathione disulfide,612.631,-10.0,Q96SL4,GPX6,Cerebral Palsy,0.0,0
+DB00307,Bexarotene,348.4779,6.94,P19793,NR2B1,Cerebral Palsy,0.0,0
+DB15489,Mexazolam,363.238,5.27,Q99928,GABRG3,Cerebral Palsy,0.0,0
+DB13953,Estradiol benzoate,376.488,5.71,P03372,ESR,Cerebral Palsy,0.0,0
+DB13182,Daidzein,254.241,2.73,Q92731,ESR2,Cerebral Palsy,0.0,0
+DB01380,Cortisone acetate,402.4807,2.1,P11474,NR3B1,Migraine Disorders,0.0,0
+DB00116,Tetrahydrofolic acid,445.4292,-3.4,O75891,FTHFD,Migraine Disorders,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P00395,MT-CO1,Migraine Disorders,0.0,0
+DB12752,Bucindolol,363.461,3.49,P07550,ADRB2,Migraine Disorders,0.0,0
+DB00306,Talbutal,224.2563,1.59,P14867,GABRA1,Cerebral Palsy,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P16050,LOG15,Cerebral Palsy,0.0,0
+DB00591,Fluocinolone acetonide,452.4882,1.6,P07355,ANXA2,Migraine Disorders,0.0,0
+DB12645,Givinostat,421.497,3.51,Q9UKV0,HDRP,Cerebral Palsy,0.0,0
+DB13955,Estradiol dienanthate,496.732,9.06,Q15596,TIF2,Migraine Disorders,0.0,0
+DB11886,Infigratinib,560.475,4.78,P11362,FLT2,Cerebral Palsy,0.0,0
+DB01133,Tiludronic acid,318.608,1.32,Q05209,PTPN12,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,Q9Y6M9,NDUFB9,Cerebral Palsy,0.0,0
+DB04066,p-Coumaric acid,164.158,1.83,P23280,CA6,Cerebral Palsy,0.0,0
+DB12610,Ebselen,274.192,2.65,P02768,PRO0903,Cerebral Palsy,0.0,0
+DB00952,Naratriptan,335.464,1.44,P08908,ADRB2RL1,Migraine Disorders,0.0,0
+DB01483,Barbital,184.1925,0.72,P43681,NACRA4,Cerebral Palsy,0.0,0
+DB06902,p-Cumylphenol,212.2869,4.35,P62508,ERRG2,Cerebral Palsy,0.0,0
+DB03801,Lysine Nz-Carboxylic Acid,190.1971,-2.8,P24941,CDK2,Cerebral Palsy,0.0,0
+DB00966,Telmisartan,514.6169,6.13,P30556,AT2R1,Cerebral Palsy,0.0,0
+DB00565,Cisatracurium,929.16,-0.96,P08172,CHRM2,Migraine Disorders,0.0,0
+DB01113,Papaverine,339.385,3.08,Q13370,PDE3B,Migraine Disorders,0.0,0
+DB16134,Denagliptin,373.379,2.4,P27487,CD26,Migraine Disorders,0.0,0
+DB01023,Felodipine,384.254,3.44,P0DP25,CALML2,Migraine Disorders,0.0,0
+DB02528,Tetrazolyl Histidine,207.1927,-1.8,P02144,MB,Migraine Disorders,0.0,0
+DB01622,Thioproperazine,446.629,2.83,P35348,ADRA1C,Cerebral Palsy,0.0,0
+DB00131,Adenosine phosphate,347.2212,-4.7,Q07343,PDE4B,Cerebral Palsy,0.0,0
+DB05861,Tasquinimod,406.361,2.31,P06702,S100A9,Cerebral Palsy,0.0,0
+DB02452,Thymidine 5'-triphosphate,482.1683,-2.1,O00142,TK2,Cerebral Palsy,0.0,0
+DB09017,Brotizolam,393.689,3.9,P48169,GABRA4,Migraine Disorders,0.0,0
+DB16849,Mivavotinib,344.394,0.87,P36888,CD135,Migraine Disorders,0.0,0
+DB00144,Phosphatidyl serine,792.089,11.27,P48651,PTDSS1,Cerebral Palsy,0.0,0
+DB02482,Phosphonothreonine,199.0991,-2.7,O14965,STK15,Migraine Disorders,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,P04003,C4BP,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P02647,APOA1,Migraine Disorders,0.0,0
+DB13495,Paraoxon,275.195,2.43,P21554,CNR1,Cerebral Palsy,0.0,0
+DB01403,Methotrimeprazine,328.472,4.25,P08913,ADRAR,Cerebral Palsy,0.0,0
+DB09088,Amylocaine,235.327,3.22,Q9UI33,SCN12A,Cerebral Palsy,0.0,0
+DB01354,Heptabarbital,250.2936,1.91,P36544,CHRNA7,Cerebral Palsy,0.0,0
+DB09229,Aranidipine,388.376,1.62,P08913,ADRA2R,Migraine Disorders,0.0,0
+DB06795,Mafenide,186.232,-0.52,Q9ULX7,CA14,Cerebral Palsy,0.0,0
+DB06233,Ridaforolimus,990.222,7.25,P42345,RAFT1,Cerebral Palsy,0.0,0
+DB06920,Eribaxaban,484.907,3.02,P00742,F10,Migraine Disorders,0.0,0
+DB13746,Bioallethrin,302.414,4.06,Q9NY47,CACNA2D2,Migraine Disorders,0.0,0
+DB06751,Drotaverine,397.5072,4.19,O60840,CACNAF1,Migraine Disorders,0.0,0
+DB12441,Tavilermide,580.551,-4.8,P04629,TRK,Cerebral Palsy,0.0,0
+DB06819,Phenylbutyric acid,164.2011,2.5,Q13547,HDAC1,Migraine Disorders,0.0,0
+DB06641,Perifosine,461.668,3.15,P31749,PKB,Migraine Disorders,0.0,0
+DB01244,Bepridil,366.5396,5.49,P54750,PDE1A,Migraine Disorders,0.0,0
+DB06486,Enzastaurin,515.617,3.96,Q96Q40,PFTK2,Migraine Disorders,0.0,0
+DB01075,Diphenhydramine,255.3547,3.65,P50135,HNMT,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,Q99714,SCHAD,Cerebral Palsy,0.0,0
+DB01118,Amiodarone,645.3116,7.64,Q13936,CACN2,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,O60285,ARK5,Cerebral Palsy,0.0,0
+DB08846,Ellagic acid,302.1926,2.32,Q16790,G250,Migraine Disorders,0.0,0
+DB03559,Cyclohexylformamide,127.1842,0.94,P08319,ADH2,Cerebral Palsy,0.0,0
+DB00149,Leucine,131.1729,-1.6,O15382,ECA40,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P13995,NMDMC,Cerebral Palsy,0.0,0
+DB09283,Trapidil,205.265,1.25,Q01064,PDE1B,Cerebral Palsy,0.0,0
+DB15624,Halicin,261.29,1.93,P45984,MAPK9,Cerebral Palsy,0.0,0
+DB05412,Talmapimod,513.004,3.9,P01375,TNF,Cerebral Palsy,0.0,0
+DB04339,Carbocisteine,179.194,-3.3,Q14145,KEAP1,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q06418,DTK,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,Q06830,PAGB,Cerebral Palsy,0.0,0
+DB06420,Annamycin,640.379,2.65,P11388,TOP2,Cerebral Palsy,0.0,0
+DB14916,Selonsertib,445.502,4.1,Q99683,MAP3K5,Migraine Disorders,0.0,0
+DB01686,"N,N-dimethylarginine",202.2541,-2.7,P35228,NOS2,Migraine Disorders,0.0,0
+DB03461,Nicotinamide adenine dinucleotide phosphate,743.405,-11.0,Q7Z4W1,SDR20C1,Migraine Disorders,0.0,0
+DB09304,Setiptiline,261.368,3.98,P18825,ADRA2L2,Cerebral Palsy,0.0,0
+DB05408,Emricasan,569.51,3.42,P29466,IL1BC,Migraine Disorders,0.0,0
+DB14801,Lanifibranor,434.91,4.04,Q03181,PPARD,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P46736,BRCC36,Migraine Disorders,0.0,0
+DB01215,Estazolam,294.738,2.9,O00591,GABRP,Migraine Disorders,0.0,0
+DB09236,Lacidipine,455.551,4.19,Q13936,CACNA1C,Migraine Disorders,0.0,0
+DB13345,Dihydroergocristine,611.743,3.83,P28566,HTR1E,Migraine Disorders,0.0,0
+DB16288,Peoniflorin,480.466,-0.39,P30542,ADORA1,Cerebral Palsy,0.0,0
+DB13746,Bioallethrin,302.414,4.06,O00555,CACNL1A4,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9BVS4,RIO2,Migraine Disorders,0.0,0
+DB03900,tert-butanol,74.1216,0.54,P0DP25,CALM3,Cerebral Palsy,0.0,0
+DB04846,Celiprolol,379.501,1.5,P13945,ADRB3R,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P09601,HO1,Migraine Disorders,0.0,0
+DB01069,Promethazine,284.419,4.29,O15547,P2RXL1,Cerebral Palsy,0.0,0
+DB00143,Glutathione,307.323,-4.9,P07203,GPX1,Migraine Disorders,0.0,0
+DB12147,Erdafitinib,446.555,3.52,P10721,KIT,Cerebral Palsy,0.0,0
+DB00126,Ascorbic acid,176.1241,-1.9,Q9GZT9,EGLN1,Migraine Disorders,0.0,0
+DB12847,Pyroxamide,265.313,0.79,Q8WUI4,HDAC7,Migraine Disorders,0.0,0
+DB12270,Losmapimod,383.467,3.68,Q16539,CSBP,Cerebral Palsy,0.0,0
+DB11836,Sapanisertib,309.333,1.64,P42345,RAFT1,Cerebral Palsy,0.0,0
+DB02587,Colforsin,410.5012,1.36,Q02817,SMUC,Cerebral Palsy,0.0,0
+DB04930,Permethrin,391.288,5.7,P35498,SCN1A,Migraine Disorders,0.0,0
+DB09401,Isosorbide,146.1412,-1.4,Q02108,GUC1A3,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P01019,SERPINA8,Cerebral Palsy,0.0,0
+DB01445,Bufotenine,204.2682,1.29,P28221,HTRL,Migraine Disorders,0.0,0
+DB12830,Cebranopadol,378.491,4.74,P35372,OPRM1,Cerebral Palsy,0.0,0
+DB16315,Rivenprost,450.59,2.61,P35408,PTGER2,Cerebral Palsy,0.0,0
+DB02110,Protoporphyrin Ix Containing Co,619.5755,7.37,P23219,COX1,Migraine Disorders,0.0,0
+DB02587,Colforsin,410.5012,1.36,Q8TD08,ERK7,Cerebral Palsy,0.0,0
+DB01244,Bepridil,366.5396,5.49,Q12809,KCNH2,Cerebral Palsy,0.0,0
+DB13581,Rociverine,339.52,3.99,P08173,CHRM4,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P11362,FLG,Migraine Disorders,0.0,0
+DB11763,Momelotinib,414.469,2.7,P36888,FLT3,Cerebral Palsy,0.0,0
+DB08059,Wortmannin,428.4319,1.44,P27986,PIK3R1,Cerebral Palsy,0.0,0
+DB00313,Valproic acid,144.2114,2.8,Q9UKV0,HDAC9,Migraine Disorders,0.0,0
+DB18213,Idroxioleic acid,298.467,5.91,Q86VZ5,SGMS1,Migraine Disorders,0.0,0
+DB04896,Milnacipran,246.354,1.42,Q14957,GRIN2C,Cerebral Palsy,0.0,0
+DB01191,Dexfenfluramine,231.2573,3.47,P28335,HTR2C,Migraine Disorders,0.0,0
+DB15822,Pralsetinib,533.612,3.65,P21802,KSAM,Cerebral Palsy,0.0,0
+DB00228,Enflurane,184.492,2.8,Q9BQ31,KCNS3,Migraine Disorders,0.0,0
+DB00122,Choline,104.1708,-4.7,P49585,PCYT1A,Migraine Disorders,0.0,0
+DB00774,Hydroflumethiazide,331.292,-0.3,P22748,CA4,Cerebral Palsy,0.0,0
+DB00936,Salicylic acid,138.1207,1.98,P00918,CA2,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P04731,MT1A,Cerebral Palsy,0.0,0
+DB00161,Valine,117.1463,-2.0,P54687,BCAT1,Migraine Disorders,0.0,0
+DB12463,Semagacestat,361.442,0.39,Q8WW43,UNQ688/PRO1328,Migraine Disorders,0.0,0
+DB01054,Nitrendipine,360.3612,2.17,Q9Y691,KCNMB2,Cerebral Palsy,0.0,0
+DB13955,Estradiol dienanthate,496.732,9.06,Q14457,BECN1,Migraine Disorders,0.0,0
+DB05383,Pimagedine,74.0851,-1.5,P15121,ALR2,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q8WU08,YANK1,Migraine Disorders,0.0,0
+DB01254,Dasatinib,488.006,4.01,P07947,YES1,Migraine Disorders,0.0,0
+DB06741,Gavestinel,375.21,4.45,O60391,GRIN3B,Migraine Disorders,0.0,0
+DB00824,Enprofylline,194.1906,-0.11,P30542,ADORA1,Migraine Disorders,0.0,0
+DB01483,Barbital,184.1925,0.72,Q16445,GABRA6,Migraine Disorders,0.0,0
+DB08868,Fingolimod,307.4708,4.06,Q9H228,S1PR5,Migraine Disorders,0.0,0
+DB01017,Minocycline,457.4764,-2.6,P42574,CASP3,Cerebral Palsy,0.0,0
+DB09273,Doxofylline,266.257,-0.49,P07550,B2AR,Migraine Disorders,0.0,0
+DB12843,Oleandrin,576.727,2.95,P10145,IL8,Migraine Disorders,0.0,0
+DB05521,Telaprevir,679.8493,2.58,O94956,OATPB,Migraine Disorders,0.0,0
+DB00172,Proline,115.1305,-2.6,P45877,CYPC,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P02795,CES1,Migraine Disorders,0.0,0
+DB11823,Esketamine,237.73,3.35,Q14957,NMDAR2C,Cerebral Palsy,0.0,0
+DB03222,dATP,491.1816,-4.5,P06746,POLB,Migraine Disorders,0.0,0
+DB08901,Ponatinib,532.5595,4.97,P11362,FLG,Cerebral Palsy,0.0,0
+DB17166,Tapotoclax,613.21,5.95,Q07820,BCL2L3,Migraine Disorders,0.0,0
+DB12965,Silver,107.8682,-0.73,P02768,ALB,Cerebral Palsy,0.0,0
+DB12147,Erdafitinib,446.555,3.52,P10721,SCFR,Migraine Disorders,0.0,0
+DB11893,Avagacestat,520.88,3.96,P49768,AD3,Cerebral Palsy,0.0,0
+DB00132,alpha-Linolenic acid,278.4296,6.06,Q96RI1,BAR,Migraine Disorders,0.0,0
+DB04522,Dexfosfoserine,185.0725,-3.2,O15530,PDK1,Migraine Disorders,0.0,0
+DB09093,Chlortetracycline,478.88,-2.9,P54762,EPHB1,Migraine Disorders,0.0,0
+DB16652,Avotaciclib,281.279,1.14,P06493,P34CDC2,Migraine Disorders,0.0,0
+DB00497,Oxycodone,315.3636,1.03,P41143,OPRD,Cerebral Palsy,0.0,0
+DB09238,Manidipine,610.711,5.19,Q01668,CACH3,Migraine Disorders,0.0,0
+DB08807,Bopindolol,380.48,4.67,P08908,HTR1A,Cerebral Palsy,0.0,0
+DB07477,Felbinac,212.2439,3.26,P23219,COX1,Migraine Disorders,0.0,0
+DB09286,Pipamperone,375.488,1.87,P21917,DRD4,Cerebral Palsy,0.0,0
+DB03977,Trimethyllysine,189.2752,-6.2,P99999,CYCS,Migraine Disorders,0.0,0
+DB03800,Deoxyuridine monophosphate,308.1819,-1.6,P04818,TYMS,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,Q969S2,NEIL2,Migraine Disorders,0.0,0
+DB02955,Ricinoleic acid,298.467,5.4,P34972,CNR2,Migraine Disorders,0.0,0
+DB00530,Erlotinib,393.4357,3.2,P00533,HER1,Cerebral Palsy,0.0,0
+DB15624,Halicin,261.29,1.93,P45983,SAPK1,Cerebral Palsy,0.0,0
+DB00786,Marimastat,331.4079,-0.059,P03956,MMP1,Migraine Disorders,0.0,0
+DB01589,Quazepam,386.794,5.06,P34903,GABRA3,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P13995,MTHFD2,Cerebral Palsy,0.0,0
+DB01142,Doxepin,279.3761,3.84,P31645,SLC6A4,Cerebral Palsy,0.0,0
+DB06582,Dextofisopam,382.46,3.83,P30536,TSPO,Cerebral Palsy,0.0,0
+DB00997,Doxorubicin,543.5193,0.54,O14746,TRT,Cerebral Palsy,0.0,0
+DB00897,Triazolam,343.21,3.63,P34903,GABRA3,Migraine Disorders,0.0,0
+DB00867,Ritodrine,287.359,1.82,P23634,MXRA1,Cerebral Palsy,0.0,0
+DB15495,Rocaglamide,505.567,2.39,P35232,PHB,Migraine Disorders,0.0,0
+DB04953,Ezogabine,303.3314,2.7,P56696,KCNQ4,Migraine Disorders,0.0,0
+DB06413,Armodafinil,273.35,1.53,P25100,ADRA1A,Migraine Disorders,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,Q9Y600,CSD,Cerebral Palsy,0.0,0
+DB00243,Ranolazine,427.5365,2.83,Q9UI33,SNS2,Migraine Disorders,0.0,0
+DB00306,Talbutal,224.2563,1.59,O14764,GABRD,Migraine Disorders,0.0,0
+DB01134,Desoxycorticosterone pivalate,414.586,5.57,P08235,MLR,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9H4B4,PLK3,Cerebral Palsy,0.0,0
+DB00627,Niacin,123.1094,-0.17,P40261,NNMT,Cerebral Palsy,0.0,0
+DB00358,Mefloquine,378.3122,4.11,P29274,ADORA2A,Migraine Disorders,0.0,0
+DB01956,Taurine,125.147,-2.6,Q8N1C3,GABRG1,Migraine Disorders,0.0,0
+DB00151,Cysteine,121.158,-2.8,Q9Y697,HUSSY-08,Migraine Disorders,0.0,0
+DB12836,Grapiprant,491.61,2.27,P35408,PTGER4,Migraine Disorders,0.0,0
+DB04953,Ezogabine,303.3314,2.7,O43526,KCNQ2,Migraine Disorders,0.0,0
+DB11778,Danusertib,474.565,2.52,O14965,STK6,Migraine Disorders,0.0,0
+DB13345,Dihydroergocristine,611.743,3.83,P35348,ADRA1C,Migraine Disorders,0.0,0
+DB09061,Cannabidiol,314.469,6.33,P37231,PPARG,Cerebral Palsy,0.0,0
+DB04331,Monastrol,292.353,1.83,P52732,KNSL1,Migraine Disorders,0.0,0
+DB14844,Dordaviprone,386.499,3.05,P14416,DRD2,Cerebral Palsy,0.0,0
+DB00555,Lamotrigine,256.091,1.93,P18505,GABRB1,Migraine Disorders,0.0,0
+DB08839,Serotonin,176.2151,0.48,P28335,HTR1C,Migraine Disorders,0.0,0
+DB01593,Zinc,65.409,0.16,P30101,GRP58,Cerebral Palsy,0.0,0
+DB05479,CZEN 002,1664.884,-8.9,Q01726,MSHR,Migraine Disorders,0.0,0
+DB14635,Curcumin sulfate,448.44,3.65,P37231,NR1C3,Migraine Disorders,0.0,0
+DB01069,Promethazine,284.419,4.29,Q9UI33,SCN12A,Migraine Disorders,0.0,0
+DB00404,Alprazolam,308.765,3.02,P28472,GABRB3,Migraine Disorders,0.0,0
+DB13955,Estradiol dienanthate,496.732,9.06,P03372,NR3A1,Migraine Disorders,0.0,0
+DB04326,Dihydroxyacetone phosphate,170.0578,-1.7,P05062,ALDOB,Migraine Disorders,0.0,0
+DB04216,Quercetin,302.2357,2.16,P67870,G5A,Cerebral Palsy,0.0,0
+DB03466,BMS184394,388.4987,6.26,P13631,RARG,Cerebral Palsy,0.0,0
+DB12183,Sapitinib,473.93,2.81,P04626,NGL,Cerebral Palsy,0.0,0
+DB00509,Dextrothyroxine,776.87,3.73,P07202,TPO,Migraine Disorders,0.0,0
+DB00697,Tizanidine,253.711,2.02,P35348,ADRA1A,Cerebral Palsy,0.0,0
+DB00398,Sorafenib,464.825,4.34,P11362,FGFBR,Migraine Disorders,0.0,0
+DB00171,ATP,507.181,-5.4,O14727,KIAA0413,Cerebral Palsy,0.0,0
+DB03017,Lauric acid,200.3178,4.48,P02788,LTF,Cerebral Palsy,0.0,0
+DB13481,Tenidap,320.75,2.32,P09917,LOG5,Cerebral Palsy,0.0,0
+DB01151,Desipramine,266.3807,3.9,P08588,ADRB1,Migraine Disorders,0.0,0
+DB11949,Vestipitant,491.454,5.33,P25103,TAC1R,Cerebral Palsy,0.0,0
+DB12965,Silver,107.8682,-0.73,P04733,PRO0376,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P12931,SRC1,Cerebral Palsy,0.0,0
+DB04005,Uridine 5'-triphosphate,484.1411,-3.4,Q96G91,P2RY11,Migraine Disorders,0.0,0
+DB09204,Arotinolol,371.53,2.54,P35368,ADRA1B,Cerebral Palsy,0.0,0
+DB06819,Phenylbutyric acid,164.2011,2.5,Q969S8,HDAC10,Migraine Disorders,0.0,0
+DB00151,Cysteine,121.158,-2.8,Q9Y697,NIFS,Cerebral Palsy,0.0,0
+DB05667,Levoketoconazole,531.431,4.19,P15538,S11BH,Cerebral Palsy,0.0,0
+DB01268,Sunitinib,398.4738,2.93,P10721,SCFR,Migraine Disorders,0.0,0
+DB15323,Trelagliptin,357.389,1.3,P27487,ADCP2,Migraine Disorders,0.0,0
+DB13120,Deferitazole,399.46,2.51,P69905,HBA1;,Cerebral Palsy,0.0,0
+DB11259,Diosmetin,300.2629,2.55,Q16678,CYP1B1,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P01591,JCHAIN,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,O60674,JAK2,Migraine Disorders,0.0,0
+DB00237,Butabarbital,212.2456,1.45,P39086,GLUR5,Migraine Disorders,0.0,0
+DB11478,Zeranol,322.401,4.45,P04278,SHBG,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P31948,STIP1,Cerebral Palsy,0.0,0
+DB00683,Midazolam,325.767,3.97,P31644,GABRA5,Migraine Disorders,0.0,0
+DB00311,Ethoxzolamide,258.317,1.6,P22748,CA4,Cerebral Palsy,0.0,0
+DB04522,Dexfosfoserine,185.0725,-3.2,P29508,SCCA1,Migraine Disorders,0.0,0
+DB00228,Enflurane,184.492,2.8,Q9Y698,CACNG2,Migraine Disorders,0.0,0
+DB00605,Sulindac,356.411,2.93,Q03181,PPARB,Migraine Disorders,0.0,0
+DB11750,Clobetasol,410.907,3.04,P04054,PLA2G1B,Cerebral Palsy,0.0,0
+DB00159,Icosapent,302.451,6.23,O15540,MRG,Cerebral Palsy,0.0,0
+DB13083,Talarozole,377.51,5.9,P21452,TACR2,Cerebral Palsy,0.0,0
+DB06144,Sertindole,440.941,4.15,Q12809,KCNH2,Cerebral Palsy,0.0,0
+DB11752,Bryostatin 1,905.044,5.04,P01375,TNFA,Migraine Disorders,0.0,0
+DB00555,Lamotrigine,256.091,1.93,P42261,GLUR1,Migraine Disorders,0.0,0
+DB00334,Olanzapine,312.432,3.39,P21918,DRD1L2,Cerebral Palsy,0.0,0
+DB01785,Dimethylallyl Diphosphate,246.0921,0.3,P14324,FDPS,Migraine Disorders,0.0,0
+DB01136,Carvedilol,406.4742,3.42,P07550,ADRB2R,Migraine Disorders,0.0,0
+DB00555,Lamotrigine,256.091,1.93,P29274,ADORA2,Cerebral Palsy,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,Q02221,COX6AH,Cerebral Palsy,0.0,0
+DB05420,Gallium maltolate,445.032,0.55,P31350,RRM2,Cerebral Palsy,0.0,0
+DB01776,M-Cresol,108.1378,2.18,P01308,INS,Cerebral Palsy,0.0,0
+DB01992,Coenzyme A,767.534,-5.9,Q92830,GCN5L2,Migraine Disorders,0.0,0
+DB01586,Ursodeoxycholic acid,392.572,3.71,Q9UGH3,SVCT2,Migraine Disorders,0.0,0
+DB03044,Doramapimod,527.6572,6.37,P08631,HCK,Cerebral Palsy,0.0,0
+DB11837,Osilodrostat,227.242,2.11,P15538,CYP11B1,Migraine Disorders,0.0,0
+DB12116,Epigallocatechin gallate,458.3717,3.08,P26358,AIM,Migraine Disorders,0.0,0
+DB00834,Mifepristone,429.5937,5.13,P06401,NR3C3,Migraine Disorders,0.0,0
+DB05412,Talmapimod,513.004,3.9,P01584,IL1F2,Cerebral Palsy,0.0,0
+DB04464,N-Formylmethionine,177.221,-0.16,P15954,COX7C,Cerebral Palsy,0.0,0
+DB11769,Funapide,429.351,3.45,Q15858,SCN9A,Cerebral Palsy,0.0,0
+DB04395,Phosphoaminophosphonic Acid-Adenylate Ester,506.1963,-6.0,P29317,EPHA2,Migraine Disorders,0.0,0
+DB02451,B-nonylglucoside,306.3951,1.26,P08100,RHO,Migraine Disorders,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,O94925,GLS1,Cerebral Palsy,0.0,0
+DB12540,Lecozotan,483.572,3.85,P28221,HTRL,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P01023,A2M,Migraine Disorders,0.0,0
+DB00622,Nicardipine,479.525,3.56,P0DP23,CAM,Migraine Disorders,0.0,0
+DB00466,Picrotoxin,602.5832,-1.1,P23415,GLRA1,Cerebral Palsy,0.0,0
+DB12733,Dipraglurant,265.291,2.95,P41594,GPRC1E,Cerebral Palsy,0.0,0
+DB14487,Zinc acetate,183.497,-0.22,Q14624,IHRP,Migraine Disorders,0.0,0
+DB06429,Talnetant,382.4544,6.25,P29371,NK3R,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,Q96PD5,PGRPL,Cerebral Palsy,0.0,0
+DB09300,Butylscopolamine,360.473,-1.9,P20309,CHRM3,Migraine Disorders,0.0,0
+DB00565,Cisatracurium,929.16,-0.96,P30532,NACHRA5,Cerebral Palsy,0.0,0
+DB06127,Bisegliptin,351.422,0.8,P27487,CD26,Migraine Disorders,0.0,0
+DB00241,Butalbital,224.2563,1.59,P14867,GABRA1,Migraine Disorders,0.0,0
+DB08222,METHOXYUNDECYLPHOSPHINIC ACID,250.3147,3.57,P04118,CLPS,Migraine Disorders,0.0,0
+DB02322,Heparin Disaccharide I-S,573.438,-9.7,P13501,SCYA5,Migraine Disorders,0.0,0
+DB00622,Nicardipine,479.525,3.56,Q01668,CACN4,Cerebral Palsy,0.0,0
+DB13995,Ferric pyrophosphate citrate,1321.571,-1.3,P02792,FTL,Cerebral Palsy,0.0,0
+DB01577,Metamfetamine,149.2328,2.24,Q96RJ0,TAR1,Migraine Disorders,0.0,0
+DB06726,Bufuralol,261.3593,2.99,P08588,ADRB1,Cerebral Palsy,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9UF33,EHK2,Migraine Disorders,0.0,0
+DB04014,Alsterpaullone,293.2768,2.68,P24941,CDK2,Cerebral Palsy,0.0,0
+DB13478,Meptazinol,233.355,3.07,P06276,BCHE,Migraine Disorders,0.0,0
+DB01393,Bezafibrate,361.819,3.99,P28702,RXRB,Migraine Disorders,0.0,0
+DB00867,Ritodrine,287.359,1.82,Q86W47,KCNMB4,Migraine Disorders,0.0,0
+DB11148,Butamben,193.246,2.47,P78508,KCNJ10,Cerebral Palsy,0.0,0
+DB01593,Zinc,65.409,0.16,O75636,FCN3,Cerebral Palsy,0.0,0
+DB02709,Resveratrol,228.2433,3.4,P37840,PARK1,Cerebral Palsy,0.0,0
+DB00867,Ritodrine,287.359,1.82,P07550,B2AR,Cerebral Palsy,0.0,0
+DB01242,Clomipramine,314.852,4.88,P28223,HTR2,Cerebral Palsy,0.0,0
+DB11992,Omarigliptin,398.43,0.1,P27487,ADCP2,Migraine Disorders,0.0,0
+DB00866,Alprenolol,249.3486,2.69,P07550,B2AR,Migraine Disorders,0.0,0
+DB17832,Tinlarebant,456.417,2.52,P02753,PRO2222,Cerebral Palsy,0.0,0
+DB02546,Vorinostat,264.3202,2.0,Q9UBN7,JM21,Migraine Disorders,0.0,0
+DB00140,Riboflavin,376.3639,-0.92,P30043,FLR,Cerebral Palsy,0.0,0
+DB01963,Phenylethane Boronic Acid,149.983,1.99,P17538,CTRB1,Migraine Disorders,0.0,0
+DB06603,Panobinostat,349.434,2.48,Q13547,RPD3L1,Cerebral Palsy,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q14032,BAAT,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P10909,APOJ,Cerebral Palsy,0.0,0
+DB06712,Nilvadipine,385.3707,2.24,Q01668,CACNA1D,Migraine Disorders,0.0,0
+DB01812,"Adenosine 3',5'-diphosphate",427.2011,-5.2,P52848,HSST1,Cerebral Palsy,0.0,0
+DB12353,Ulodesine,264.285,-1.8,P00491,PNP,Migraine Disorders,0.0,0
+DB00216,Eletriptan,382.519,3.77,P28221,HTR1DA,Cerebral Palsy,0.0,0
+DB04821,Nomifensine,238.3275,2.62,Q01959,DAT1,Cerebral Palsy,0.0,0
+DB08808,Bupranolol,271.783,2.99,P07550,B2AR,Migraine Disorders,0.0,0
+DB06433,Tezacitabine,257.2184,-1.9,P23921,RR1,Cerebral Palsy,0.0,0
+DB00228,Enflurane,184.492,2.8,Q9H252,ERG2,Migraine Disorders,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,Q9Y698,CACNG2,Cerebral Palsy,0.0,0
+DB00656,Trazodone,371.864,3.13,P35348,ADRA1C,Migraine Disorders,0.0,0
+DB17299,p-Toluenesulfonamide,171.21,1.09,Q16790,MN,Cerebral Palsy,0.0,0
+DB01186,Pergolide,314.488,4.23,P28221,HTRL,Cerebral Palsy,0.0,0
+DB11783,Imidapril,405.4449,-0.23,P12821,DCP1,Cerebral Palsy,0.0,0
+DB02285,Protoporphyrin,562.6582,6.58,O60760,PGDS,Migraine Disorders,0.0,0
+DB14977,Padsevonil,432.79,2.52,Q7L0J3,PSEC0174,Cerebral Palsy,0.0,0
+DB09232,Cilnidipine,492.528,4.1,Q01668,CACH3,Cerebral Palsy,0.0,0
+DB11904,Flumatinib,562.601,3.66,P00519,JTK7,Migraine Disorders,0.0,0
+DB09235,Efonidipine,631.666,5.44,O00555,CACNL1A4,Cerebral Palsy,0.0,0
+DB01255,Lisdexamfetamine,263.3785,1.14,Q96RJ0,TAAR1,Migraine Disorders,0.0,0
+DB02546,Vorinostat,264.3202,2.0,Q9UKV0,HDAC7B,Migraine Disorders,0.0,0
+DB06731,Seproxetine,295.305,3.74,P23975,SLC6A5,Cerebral Palsy,0.0,0
+DB08905,Formestane,302.4079,3.41,P11511,CYP19A1,Cerebral Palsy,0.0,0
+DB09078,Lenvatinib,426.86,2.52,P35916,FLT4,Migraine Disorders,0.0,0
+DB00157,NADH,665.441,-6.0,P09622,LAD,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,P51957,STK2,Cerebral Palsy,0.0,0
+DB12843,Oleandrin,576.727,2.95,P54709,ATP1B3,Cerebral Palsy,0.0,0
+DB16157,Ensifentrine,477.565,3.27,Q13370,PDE3B,Migraine Disorders,0.0,0
+DB17056,Spiperone,395.478,3.07,P14416,DRD2,Migraine Disorders,0.0,0
+DB12188,Zicronapine,354.92,5.03,P21728,DRD1,Cerebral Palsy,0.0,0
+DB09130,Copper,63.546,0.16,P56537,EIF6,Migraine Disorders,0.0,0
+DB00402,Eszopiclone,388.808,0.52,P30536,TSPO,Migraine Disorders,0.0,0
+DB13025,Tiapride,328.427,0.46,P18089,ADRA2RL1,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P06733,MBPB1,Cerebral Palsy,0.0,0
+DB09241,Methylene blue,319.85,2.61,P33402,GUCSA2,Cerebral Palsy,0.0,0
+DB11660,Latanoprostene bunod,507.624,3.79,P43088,PTGFR,Cerebral Palsy,0.0,0
+DB13746,Bioallethrin,302.414,4.06,O43497,KIAA1123,Cerebral Palsy,0.0,0
+DB02999,Quisqualic acid,189.1262,-3.7,P41594,MGLUR5,Cerebral Palsy,0.0,0
+DB02938,Heptanoic acid,130.1849,2.26,P04054,PLA2G1B,Cerebral Palsy,0.0,0
+DB01380,Cortisone acetate,402.4807,2.1,P04083,ANXA1,Migraine Disorders,0.0,0
+DB02669,RB106,412.502,2.64,P09874,ADPRT,Migraine Disorders,0.0,0
+DB14568,Ivosidenib,582.97,3.01,O75874,IDH1,Cerebral Palsy,0.0,0
+DB00142,Glutamic acid,147.1293,-3.2,O00222,GPRC1H,Migraine Disorders,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P02751,FN,Migraine Disorders,0.0,0
+DB09215,Droxicam,357.34,1.23,P35354,PTGS2,Cerebral Palsy,0.0,0
+DB13122,Trabodenoson,380.361,0.26,P30542,ADORA1,Cerebral Palsy,0.0,0
+DB09116,Calcium carbimide,80.103,-0.25,P00352,ALDC,Cerebral Palsy,0.0,0
+DB00934,Maprotiline,277.4033,4.37,P18089,ADRA2B,Migraine Disorders,0.0,0
+DB11577,Indigotindisulfonic acid,422.389,1.01,P18825,ADRA2L2,Migraine Disorders,0.0,0
+DB01593,Zinc,65.409,0.16,P49908,SEPP1,Migraine Disorders,0.0,0
+DB03310,Glutathione disulfide,612.631,-10.0,P46439,GSTM5,Migraine Disorders,0.0,0
+DB08604,Triclosan,289.542,4.98,P37231,NR1C3,Migraine Disorders,0.0,0
+DB13495,Paraoxon,275.195,2.43,P00918,CA2,Migraine Disorders,0.0,0
+DB03044,Doramapimod,527.6572,6.37,Q16539,MAPK14,Migraine Disorders,0.0,0
+DB00149,Leucine,131.1729,-1.6,P54687,ECA39,Migraine Disorders,0.0,0
+DB05885,Seletracetam,232.2272,0.091,Q7L0J3,KIAA0736,Migraine Disorders,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,Q13698,CACNL1A3,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q9UBF8,PIK4CB,Cerebral Palsy,0.0,0
+DB00412,Rosiglitazone,357.427,2.45,O60488,ACSL4,Cerebral Palsy,0.0,0
+DB14072,Reversin 121,641.762,4.84,P08183,PGY1,Migraine Disorders,0.0,0
+DB01262,Decitabine,228.2053,-2.2,Q13547,HDAC1,Cerebral Palsy,0.0,0
+DB01017,Minocycline,457.4764,-2.6,P53779,JNK3,Cerebral Palsy,0.0,0
+DB00398,Sorafenib,464.825,4.34,P11362,FLT2,Cerebral Palsy,0.0,0
+DB01069,Promethazine,284.419,4.29,Q8TDN1,KCNG3,Migraine Disorders,0.0,0
+DB00683,Midazolam,325.767,3.97,Q16445,GABRA6,Migraine Disorders,0.0,0
+DB03255,Phenol,94.1112,1.67,P02768,UNQ696/PRO1341,Cerebral Palsy,0.0,0
+DB00197,Troglitazone,441.54,5.5,P05121,PLANH1,Cerebral Palsy,0.0,0
+DB09235,Efonidipine,631.666,5.44,Q13698,CACH1,Migraine Disorders,0.0,0
+DB04862,Merimepodib,452.4599,1.94,P00533,ERBB1,Cerebral Palsy,0.0,0
+DB00132,alpha-Linolenic acid,278.4296,6.06,Q96RI1,HRR1,Cerebral Palsy,0.0,0
+DB06191,Zosuquidar,527.616,4.82,P08183,PGY1,Migraine Disorders,0.0,0
+DB04434,Naphthyridine Inhibitor,289.3345,1.51,P36897,ALK5,Cerebral Palsy,0.0,0
+DB03173,CRA_10433,335.3996,3.01,P07477,PRSS1,Cerebral Palsy,0.0,0
+DB06144,Sertindole,440.941,4.15,P35348,ADRA1A,Cerebral Palsy,0.0,0
+DB01388,Mibefradil,495.6287,5.16,O43497,CACNA1G,Migraine Disorders,0.0,0
+DB01915,S-Hydroxycysteine,137.158,-3.2,Q9BWD1,ACAT2,Migraine Disorders,0.0,0
+DB02646,Nitrosoethane,59.0672,0.32,P02144,MB,Cerebral Palsy,0.0,0
+DB14715,Cinazepam,465.68,3.96,P34903,GABRA3,Migraine Disorders,0.0,0
+DB14128,Nadide,663.4251,-11.0,P04035,HMGCR,Cerebral Palsy,0.0,0
+DB04861,Nebivolol,405.435,3.21,P07550,B2AR,Migraine Disorders,0.0,0
+DB16267,Olutasidenib,354.79,1.89,O75874,PICD,Cerebral Palsy,0.0,0
+DB00470,Dronabinol,314.4617,5.94,P34972,CB2A,Cerebral Palsy,0.0,0
+DB00243,Ranolazine,427.5365,2.83,Q9NY72,KIAA1158,Cerebral Palsy,0.0,0
+DB00475,Chlordiazepoxide,299.755,0.19,P18507,GABRG2,Migraine Disorders,0.0,0
+DB12005,Nirogacestat,489.656,5.5,P49768,PSEN1,Migraine Disorders,0.0,0
+DB13874,Enasidenib,473.383,4.59,O75874,PICD,Cerebral Palsy,0.0,0
+DB00656,Trazodone,371.864,3.13,P08908,ADRBRL1,Migraine Disorders,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,O15382,BCAT2,Cerebral Palsy,0.0,0
+DB00120,Phenylalanine,165.1891,-1.2,Q9Y285,FARSLA,Cerebral Palsy,0.0,0
+DB00171,ATP,507.181,-5.4,P00519,ABL1,Migraine Disorders,0.0,0
+DB00145,Glycine,75.0666,-3.4,Q9P0Z9,LPIPOX,Migraine Disorders,0.0,0
+DB09130,Copper,63.546,0.16,P05543,SERPINA7,Migraine Disorders,0.0,0
+DB01536,Androstenedione,286.4085,3.93,P42330,PGFS,Migraine Disorders,0.0,0
+DB09235,Efonidipine,631.666,5.44,O00555,CACH4,Cerebral Palsy,0.0,0
+DB13952,Estradiol acetate,314.4186,3.66,Q92731,ESR2,Migraine Disorders,0.0,0
+DB16239,Molibresib,423.9,2.57,O60885,HUNK1,Cerebral Palsy,0.0,0
+DB00774,Hydroflumethiazide,331.292,-0.3,P05023,ATP1A1,Migraine Disorders,0.0,0
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,P09493,C15orf13,Migraine Disorders,0.0,0
+DB00153,Ergocalciferol,396.6484,7.05,O00555,CACN3,Cerebral Palsy,0.0,0
+DB03461,Nicotinamide adenine dinucleotide phosphate,743.405,-11.0,Q14914,LTB4DH,Cerebral Palsy,0.0,0
+DB15189,Birabresib,491.99,5.19,P25440,KIAA9001,Migraine Disorders,0.0,0
+DB06347,Cenisertib,451.55,2.6,O14965,AURKA,Cerebral Palsy,0.0,0
+DB11790,Radafaxine,255.74,2.9,P23975,SLC6A5,Cerebral Palsy,0.0,0
+DB00114,Pyridoxal phosphate,247.1419,-2.1,P80404,ABAT,Cerebral Palsy,0.0,0
+DB05524,Pelitinib,467.93,4.18,P00533,ERBB,Cerebral Palsy,0.0,0
+DB16825,Itanapraced,325.16,5.24,Q96BI3,CGI-78,Migraine Disorders,0.0,0
+DB03424,Ubenimex,308.3728,-1.1,P09960,LTA4,Migraine Disorders,0.0,0
+DB00151,Cysteine,121.158,-2.8,Q9Y600,CSAD,Cerebral Palsy,0.0,0
+DB00157,NADH,665.441,-6.0,P48163,ME1,Migraine Disorders,0.0,0
+DB03758,Radicicol,364.777,3.68,P14625,TRA1,Cerebral Palsy,0.0,0
+DB04690,Camptothecin,348.352,1.22,P11387,TOP1,Migraine Disorders,0.0,0
+DB03758,Radicicol,364.777,3.68,P14625,GRP94,Cerebral Palsy,0.0,0
+DB01759,Kojic acid,142.1094,-0.5,P14679,TYR,Migraine Disorders,0.0,0
+DB14672,Oxazepam acetate,328.75,3.36,P34903,GABRA3,Migraine Disorders,0.0,0
+DB12010,Fostamatinib,580.4595,1.46,Q14289,RAFTK,Migraine Disorders,0.0,0
+DB12682,Mubritinib,468.48,5.96,P04626,ERBB2,Cerebral Palsy,0.0,0
+DB11800,Tivozanib,454.863,4.22,P08581,MET,Cerebral Palsy,0.0,0
+DB00371,Meprobamate,218.2502,0.93,P47869,GABRA2,Cerebral Palsy,0.0,0
+DB14028,Nordazepam,270.714,3.21,P18507,GABRG2,Migraine Disorders,0.0,0
+DB02553,Glutathionylspermidine disulfide,867.092,-13.0,P00390,GSR,Migraine Disorders,0.0,0
+DB01023,Felodipine,384.254,3.44,P63316,TNNC1,Migraine Disorders,0.0,0
+DB04891,Becocalcidiol,344.5307,4.43,P11473,VDR,Migraine Disorders,0.0,0
+DB01593,Zinc,65.409,0.16,P07237,PO4DB,Cerebral Palsy,0.0,0
+DB03588,Diphenylacetic acid,212.2439,3.29,P07858,CPSB,Migraine Disorders,0.0,0
+DB04738,Motuporin,767.921,2.57,P36873,PPP1CC,Migraine Disorders,0.0,0
+DB08653,Tryptamine,160.2157,1.49,P28223,HTR2,Migraine Disorders,0.0,0
+DB07780,Farnesyl diphosphate,382.33,3.62,P49354,FNTA,Cerebral Palsy,0.0,0
+DB14533,Zinc chloride,136.315,0.61,P01009,AAT,Migraine Disorders,0.0,0
+DB07873,Lauryl alcohol diphosphonic acid,346.294,2.07,O95749,GGPS1,Cerebral Palsy,0.0,0
+DB00935,Oxymetazoline,260.3746,3.03,P18825,ADRA2C,Cerebral Palsy,0.0,0
+DB12695,Phenethyl Isothiocyanate,163.239,3.08,P54578,USP14,Cerebral Palsy,0.0,0
+DB12866,Pradigastat,455.481,5.28,O75907,DGAT1,Cerebral Palsy,0.0,0
+DB16160,Tolinapant,539.696,2.62,P98170,IAP3,Migraine Disorders,0.0,0
+DB02377,Guanine,151.1261,-0.59,P30793,GCH1,Cerebral Palsy,0.0,0
+DB16279,Pecavaptan,543.33,5.26,P30518,V2R,Cerebral Palsy,0.0,0
+DB00627,Niacin,123.1094,-0.17,Q96PD7,HMFN1045,Cerebral Palsy,0.0,0
+DB00006,Bivalirudin,2180.2853,-14.0,P00734,F2,Migraine Disorders,0.0,0
+DB13020,Apratastat,414.49,0.54,P78536,TACE,Cerebral Palsy,0.0,0
+DB09061,Cannabidiol,314.469,6.33,Q14330,GPR18,Migraine Disorders,0.0,0
+DB05944,Varlitinib,466.94,4.67,P00533,ERBB,Cerebral Palsy,0.0,0
